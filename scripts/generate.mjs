@@ -209,7 +209,7 @@ const renderers = {
 await writeFile("public/theme.js", await readFile("src/theme.ts"));
 await mkdir(".generated/src", { recursive: true });
 await Promise.all(
-  ["style.css", "main.ts"].map((name) =>
+  ["style.css", "refresh.css", "main.ts"].map((name) =>
     copyFile(`src/${name}`, `.generated/src/${name}`),
   ),
 );

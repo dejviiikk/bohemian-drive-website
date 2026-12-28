@@ -14,31 +14,73 @@ export function homePage(ctx) {
     date,
     number,
     news,
-    newsCard,
     media,
     socialLinks,
     socialNames,
     esc,
     arrow,
   } = ctx;
+  const t =
+    lang === "cs"
+      ? {
+          about: "České silnice. Vlastní trasa.",
+          intro:
+            "Bohemian Drive je nezávislý automobilový simulátor od Dejvax. Projeď smyšlené Javorovsko, vystup z auta a rozhlédni se. Trasu i tempo si vybíráš sám.",
+          world: "Kam dneska?",
+          city: "Javorov",
+          forest: "Lesní cesty",
+          drive: "Za volantem",
+          see: "Více o hře",
+          shots: "Vybrat herní záběr",
+          shotLabels: ["Krajina", "Javorov", "Noc"],
+          news: "Co přibylo ve hře",
+          all: "Celý changelog",
+          support: "Potřebuješ s něčím pomoct?",
+          help: "Instalace, spuštění, logy a hlášení chyby.",
+          watch: "Záběry ze hry",
+          prototype: "Vývojový prototyp. Skutečné herní záběry.",
+          free: "Nezávislý český simulátor. Zdarma pro Windows 10 / 11 x64.",
+        }
+      : {
+          about: "Czech roads. Your own route.",
+          intro:
+            "Bohemian Drive is an independent driving simulator by Dejvax. Drive through fictional Javorovsko, leave the car and look around. Choose your own route and pace.",
+          world: "Where to today?",
+          city: "Javorov",
+          forest: "Forest roads",
+          drive: "Behind the wheel",
+          see: "More about the game",
+          shots: "Choose an in-game screenshot",
+          shotLabels: ["Countryside", "Javorov", "Night"],
+          news: "New in the game",
+          all: "Full changelog",
+          support: "Need a hand?",
+          help: "Installation, launch problems, logs and bug reports.",
+          watch: "From the game",
+          prototype: "Development prototype. Actual gameplay screenshots.",
+          free: "Independent Czech driving simulator. Free for Windows 10 / 11 x64.",
+        };
   const primary =
     canDownload && verifiedInstaller
       ? link(esc(verifiedInstaller.url), c.download, "button primary")
       : link(r.download, c.download, "button primary");
-  return `<section class="hero">
-    <div class="hero-heading wrap"><div><p class="hero-byline">${c.freeWindows}</p><h1>BOHEMIAN DRIVE</h1></div><p class="hero-summary">${c.summary}</p></div>
-    <div class="hero-scene">${image("landscape", lang, { eager: true })}<div class="download-ticket"><p class="ticket-title">${c.tagline}</p><p>${c.intro}</p><div class="actions">${primary}${link(r.about, c.explore, "text-link")}</div><p class="platform-note">${c.mobilePlatform}</p></div></div>
-    <div class="hero-bottom wrap"><p>${c.screenshot} / ${ctx.images.landscape.version} DEV</p><div class="hero-status">${source.version} DEV <span>Windows x64</span></div>${verifiedInstaller ? `<p class="hero-release">${c.published}: ${date(release.publishedAt, lang)} <span>${number(verifiedInstaller.size, lang)} ${c.bytes}</span></p>` : ""}</div>
+  const shotNames = ["landscape", "town", "night"];
+  return `<section class="hero front-hero">
+    <div class="front-scene">${image("landscape", lang, { eager: true, cls: "front-scene-image" })}<div class="front-wordmark"><h1><span>BOHEMIAN</span><span>DRIVE</span></h1></div><div class="front-shot-controls" role="group" aria-label="${t.shots}">${shotNames.map((name, i) => `<button type="button" class="scene-choice" data-scene="${name}" data-scene-alt="${esc(c.imageNames[name])}" data-scene-version="${ctx.images[name].version}" aria-pressed="${i === 0}">${t.shotLabels[i]}</button>`).join("")}</div><p class="front-shot-caption"><span data-scene-caption>${ctx.images.landscape.version} DEV</span> / ${c.screenshot}</p></div>
+    <div class="front-launch wrap"><div><p class="front-tagline">${c.tagline}</p><p class="front-platform">${t.free}</p></div><div class="front-download">${primary}${link(r.download, c.endLink, "front-release-link")}</div></div>
+    <div class="front-release wrap"><span class="hero-status">${source.version} DEV</span>${verifiedInstaller ? `<span class="hero-release">${c.published}: ${date(release.publishedAt, lang)} / ${number(verifiedInstaller.size, lang)} ${c.bytes}</span>` : ""}<span>${c.mobilePlatform}</span></div>
   </section>
-  <section class="city-story section wrap"><div class="story-photo">${photo("town", lang)}</div><div class="story-copy"><h2>${c.cityHeading}</h2><p>${c.cityIntro}</p><p class="city-detail">${c.districtText.replace("{buildings}", source.stats.javorovBuildings)}</p>${link(r.about, c.worldLink, "text-link")}</div></section>
-  <section class="country-story"><div class="country-copy"><h2>${c.countryHeading}</h2><p>${c.countryIntro}</p><p class="country-distance">${number(source.stats.tracksKm, lang)} km <span>${c.statsLabels[2]}</span></p></div>${photo("forest", lang)}</section>
-  <section class="driving-story section wrap"><div><h2>${c.drivingHeading}</h2><p class="driving-intro">${c.carsText}</p><dl class="activities">${c.activities.map(([title, text]) => `<div><dt>${title}</dt><dd>${text}</dd></div>`).join("")}</dl>${link(r.about + "#gallery", c.gallery, "text-link")}</div><div class="driving-photo">${photo("cockpit", lang)}<p class="fine-print">${c.prototype}</p></div></section>
-  <section class="updates-section section"><div class="wrap updates-layout"><div><h2>${c.latest}</h2>${link(r.news, c.allNews, "text-link")}</div><div class="news-grid">${news
+  <section class="front-intro wrap"><h2>${t.about}</h2><div><p>${t.intro}</p>${link(r.about, t.see, "text-link")}</div></section>
+  <section class="front-places wrap" aria-label="${t.world}"><div class="front-location front-location-town">${photo("town", lang)}<div><h2>${t.city}</h2><p>${c.cityIntro}</p></div></div><div class="front-location front-location-forest">${photo("forest", lang)}<div><h2>${t.forest}</h2><p>${c.countryIntro}</p></div></div><div class="front-location front-location-drive">${photo("cockpit", lang)}<div><h2>${t.drive}</h2><p>${c.carsText}</p></div></div></section>
+  <section class="front-activities wrap"><dl>${c.activities.map(([title, text]) => `<div><dt>${title}</dt><dd>${text}</dd></div>`).join("")}</dl><p>${c.prototype}</p></section>
+  <section class="front-news"><div class="wrap"><div class="front-section-head"><h2>${t.news}</h2>${link(r.news, t.all, "text-link")}</div><div class="front-news-list">${news
     .slice(0, 3)
-    .map((entry, i) => newsCard(entry, lang, i))
+    .map(
+      (entry, i) =>
+        `<a href="${r.news}#v${entry.version}" class="front-news-entry"><span>${entry.version} DEV</span><h3>${esc(entry.name[lang])}</h3><time datetime="${entry.date}">${date(entry.date, lang)}</time>${arrow}</a>`,
+    )
     .join("")}</div></div></section>
-  <section class="media-section section wrap" id="media"><div class="media-intro"><h2>${c.mediaHeading}</h2><p>${c.mediaIntro}</p></div><div class="media-layout"><div class="video-list">${media.videos.map((video) => `<article class="video-feature"><a class="video-link" href="${esc(video.url)}">${image("landscape", lang)}<span class="video-action">${c.watchVideo}${arrow}</span></a><h3><a href="${esc(video.url)}">${esc(video.title)}</a></h3><p class="fine-print">${c.videoImageNote}</p></article>`).join("")}</div><nav class="social-directory" aria-label="${c.socialTitle}">${socialLinks.map(([key, url]) => `<a href="${esc(url)}"><strong>${socialNames[key]}</strong><span>${c.socialDescriptions[key]}</span>${arrow}</a>`).join("")}</nav></div></section>
-  <section class="home-help"><div class="wrap"><h2>${c.supportLead}</h2><p>${c.supportIntro}</p>${link(r.support, c.supportTitle, "button secondary")}</div></section>`;
+  <section class="front-media wrap"><div class="front-video"><h2>${t.watch}</h2>${media.videos.map((video) => `<a class="front-video-link" href="${esc(video.url)}">${image("landscape", lang)}<span>${c.watchVideo}${arrow}</span></a><p class="front-video-title">${esc(video.title)}</p><p class="fine-print">${c.videoImageNote}</p>`).join("")}</div><div class="front-social"><p>${c.mediaIntro}</p><nav aria-label="${c.socialTitle}">${socialLinks.map(([key, url]) => `<a href="${esc(url)}">${socialNames[key]}${arrow}</a>`).join("")}</nav><div class="front-help"><h2>${t.support}</h2><p>${t.help}</p>${link(r.support, c.supportTitle, "text-link")}</div></div></section>`;
 }
 
 export function aboutPage(ctx) {

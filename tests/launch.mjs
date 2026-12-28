@@ -51,12 +51,6 @@ try {
         const text = await page.locator(".hero").innerText();
         assert.ok(text.includes(source.version));
         assert.ok(text.replace(/[\s,]/g, "").includes(String(installer.size)));
-        assert.ok(
-          await page
-            .locator("main")
-            .innerText()
-            .then((x) => x.includes(String(source.stats.javorovBuildings))),
-        );
         await page.screenshot({
           path: `test-results/launch-${width}-${path === "/" ? "cs" : "en"}.png`,
         });
@@ -79,6 +73,13 @@ try {
       }
     }
   }
+  await page.goto(base + "/novinky/");
+  await page.goto(base + "/o-hre/");
+  assert.ok(
+    (await page.locator("main").innerText()).includes(
+      String(source.stats.javorovBuildings),
+    ),
+  );
   await page.goto(base + "/novinky/");
   assert.equal(await page.locator('[id="v0.1.9"], [id="v0.1.10"]').count(), 2);
   await page.goto(base + "/podpora/");

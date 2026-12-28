@@ -1,17 +1,46 @@
 export {};
+import "./refresh.css";
 document.documentElement.classList.add("js");
-const themeButton = document.querySelector<HTMLButtonElement>('.theme-toggle');
+const themeButton = document.querySelector<HTMLButtonElement>(".theme-toggle");
 function syncThemeButton() {
   if (!themeButton) return;
-  const dark = document.documentElement.dataset.theme !== 'light';
-  themeButton.setAttribute('aria-pressed',String(dark));
-  themeButton.setAttribute('aria-label',(dark ? themeButton.dataset.labelLight : themeButton.dataset.labelDark)!);
+  const dark = document.documentElement.dataset.theme !== "light";
+  themeButton.setAttribute("aria-pressed", String(dark));
+  themeButton.setAttribute(
+    "aria-label",
+    (dark ? themeButton.dataset.labelLight : themeButton.dataset.labelDark)!,
+  );
 }
 syncThemeButton();
-themeButton?.addEventListener('click',()=>{
-  const next = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light';
+document
+  .querySelectorAll<HTMLButtonElement>("[data-scene]")
+  .forEach((button) => {
+    button.addEventListener("click", () => {
+      const name = button.dataset.scene!;
+      const img =
+        document.querySelector<HTMLImageElement>(".front-scene-image");
+      if (!img) return;
+      img.srcset = `/images/${name}-640.webp 640w, /images/${name}.webp 1280w`;
+      img.src = `/images/${name}.webp`;
+      img.alt = button.dataset.sceneAlt!;
+      const caption = document.querySelector("[data-scene-caption]");
+      if (caption) caption.textContent = `${button.dataset.sceneVersion} DEV`;
+      document
+        .querySelectorAll("[data-scene]")
+        .forEach((choice) =>
+          choice.setAttribute("aria-pressed", String(choice === button)),
+        );
+    });
+  });
+themeButton?.addEventListener("click", () => {
+  const next =
+    document.documentElement.dataset.theme === "light" ? "dark" : "light";
   document.documentElement.dataset.theme = next;
-  try { localStorage.setItem('bd-theme',next); } catch { /* Optional storage. */ }
+  try {
+    localStorage.setItem("bd-theme", next);
+  } catch {
+    /* Optional storage. */
+  }
   syncThemeButton();
 });
 const menu = document.querySelector<HTMLButtonElement>(".menu-toggle");

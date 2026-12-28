@@ -59,18 +59,38 @@ try {
   );
   await page.goto(base + "/");
   assert.ok(
-    (await page.locator(".platform-note").innerText()).includes("Windows"),
+    (await page.locator(".front-release").innerText()).includes("Windows"),
   );
   assert.equal(
-    await page.locator(`.video-list a[href="${media.videos[0].url}"]`).count(),
-    2,
+    await page.locator(`.front-video a[href="${media.videos[0].url}"]`).count(),
+    1,
   );
   assert.equal(await page.locator("iframe").count(), 0);
   assert.equal(
-    await page.locator(".download-ticket a.button").getAttribute("href"),
+    await page.locator(".front-download a.button").getAttribute("href"),
     JSON.parse(await readFile("public/release.json", "utf8")).files.find(
       (file) => file.name === config.installerName,
     ).url,
+  );
+  await page.locator('[data-scene="night"]').click();
+  assert.equal(
+    await page.locator('[data-scene="night"]').getAttribute("aria-pressed"),
+    "true",
+  );
+  assert.equal(
+    await page.locator("[data-scene-caption]").textContent(),
+    "0.0.6 DEV",
+  );
+  await page.locator(".front-scene-image").evaluate((img) => img.decode());
+  assert.ok(
+    (await page.locator(".front-scene-image").getAttribute("src")).includes(
+      "night.webp",
+    ),
+  );
+  await page.locator('[data-scene="landscape"]').click();
+  assert.equal(
+    await page.locator('[data-scene="landscape"]').getAttribute("aria-pressed"),
+    "true",
   );
   await browser.close();
   console.log(
