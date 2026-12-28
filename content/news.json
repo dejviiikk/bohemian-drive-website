@@ -1,5 +1,83 @@
 [
   {
+    "version": "0.1.10",
+    "date": "2026-12-28",
+    "name": {
+      "cs": "Otevřená cesta",
+      "en": "Open Road"
+    },
+    "notes": {
+      "cs": {
+        "new": [
+          "Hra je volně ke stažení na github.com/dejviiikk/bohemian-drive-downloads.",
+          "Firmy a další vlastníci práv tam mohou požádat o úpravu nebo odstranění svého obsahu."
+        ],
+        "improved": [
+          "Aktualizace se stahují z veřejného místa a nepotřebují žádný klíč. Přechod proběhne sám, nic znovu neinstaluješ."
+        ],
+        "fixed": [],
+        "optimized": []
+      },
+      "en": {
+        "new": [
+          "The game can be downloaded freely at github.com/dejviiikk/bohemian-drive-downloads.",
+          "Companies and other rights holders can ask there for a change or removal of their content."
+        ],
+        "improved": [
+          "Updates come from a public place and need no key. The move happens by itself, there is nothing to install again."
+        ],
+        "fixed": [],
+        "optimized": []
+      }
+    }
+  },
+  {
+    "version": "0.1.9",
+    "date": "2026-12-28",
+    "name": {
+      "cs": "Javorov se rozrůstá",
+      "en": "Javorov Expansion"
+    },
+    "notes": {
+      "cs": {
+        "new": [
+          "Nová městská čtvrť Javorov – Za Parkem na svahu za městským parkem: ulice Za Parkem, Slunečná a Sadová.",
+          "14 rodinných domů se zahradami a 3 bytové domy, chodníky, přechody, osvětlení, dvě parkoviště a autobusová zastávka.",
+          "Prodejna ROSSMANN s vlastní budovou, parkovištěm a cílem pro navigaci.",
+          "Dětské hřiště, lavičky, stromy a dvě pěšiny mezi domy."
+        ],
+        "improved": [
+          "Ulice Na Stráni pokračuje novou čtvrtí až na silnici II/187.",
+          "Název čtvrti ukazuje jízda, velká mapa i popisek pod minimapou. Staré Město a obchodní zóna se teď hlásí jako Javorov.",
+          "Když na místě uloženého auta mezitím vyrostl dům, pokračuješ z nejbližší silnice."
+        ],
+        "fixed": [
+          "Auta v provozu už nezůstávají stát před uzavírkou a neblokují cestu za sebou.",
+          "Novinky v hlavní nabídce po rozkliknutí verze neodskočí jinam a touchpad je posouvá normální rychlostí."
+        ],
+        "optimized": []
+      },
+      "en": {
+        "new": [
+          "A new quarter, Javorov – Za Parkem, on the slope behind the town park: the streets Za Parkem, Slunečná and Sadová.",
+          "14 family houses with gardens and 3 blocks of flats, pavements, crossings, street lamps, two car parks and a bus stop.",
+          "A ROSSMANN drugstore with its own building, car park and navigation goal.",
+          "A playground, benches, trees and two footpaths between the houses."
+        ],
+        "improved": [
+          "The street Na Stráni goes on through the new quarter to the road II/187.",
+          "The name of the quarter is shown over the drive, on the big map and under the minimap. The Old Town and the shopping zone now count as Javorov.",
+          "If a house has been built where your car was saved, you go on from the nearest road."
+        ],
+        "fixed": [
+          "Cars of the traffic no longer stop for good before a closed road and block the way behind them.",
+          "The news in the main menu no longer jump away when a version is opened, and a touchpad scrolls them at a normal speed."
+        ],
+        "optimized": []
+      }
+    }
+  },
+  {
     "version": "0.1.8",
     "date": "2026-12-28",
     "name": {

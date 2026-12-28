@@ -1,5 +1,35 @@
 # Changelog
 
+## 0.1.10 DEV - Open Road (2026-12-28)
+
+### Added
+- Public repository `bohemian-drive-downloads` with the finished game and a form in which rights holders can ask for a change or removal.
+- Packaging searches every file for keys, the user name of the computer and the e-mail of the author.
+
+### Changed
+- Updates come from the public repository without any key. Versions 0.1.1 to 0.1.9 move to it by themselves with this version.
+
+### Removed
+- The key for the updates; the game and the installer also delete the one of an older version.
+
+## 0.1.9 DEV - Javorov Expansion (2026-12-28)
+
+### Added
+- Quarter Za Parkem of Javorov on the slope east of the park: the streets Za Parkem, Slunečná and Sadová, which go on from Na Stráni and lead to II/187.
+- 18 buildings: 14 family houses with gardens, 3 blocks of flats and a ROSSMANN drugstore with an own model, a car park with two gates, a pylon and a pin on the maps.
+- Two residential car parks, a playground, a bus stop, two footpaths, crossings, lamps, signs, trees, benches and containers.
+- Pavements along III/1875 and II/187 up to the quarter.
+- Kind of a place `quarter`; its name stands over the drive, on the big map and under the minimap.
+- Two regional drives through the quarter and a test that it belongs to the town.
+
+### Changed
+- The area of Javorov covers the Old Town and the zones too. The sign of the town on II/187 stands behind the quarter.
+- A saved car that would stand in a new building or under the ground continues from the nearest road.
+
+### Fixed
+- Cars of the traffic no longer end their way before a closed road, where they stood and held everybody behind them.
+- The list of the news stays in its place when a version is opened or closed and when the mouse moves over it; a touchpad scrolls it at a normal speed.
+
 ## 0.1.8 DEV - Weekend Drives (2026-12-28)
 
 ### Added

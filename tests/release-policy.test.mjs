@@ -5,6 +5,7 @@ import {
   eligibleAsset,
   eligibleRelease,
   validateRelease,
+  downloadsEnabled,
 } from "../scripts/release-policy.mjs";
 const release = {
   draft: false,
@@ -18,6 +19,25 @@ const file = {
   state: "uploaded",
   browser_download_url: `https://github.com/${config.downloadsRepo}/releases/download/v0.1.8/${config.installerName}`,
 };
+test("downloads require explicit owner approval for the exact release", () => {
+  const data = { available: true, tag: "v0.1.10" };
+  const approved = {
+    downloadRightsApproval: { tag: "v0.1.10", confirmedAt: "2026-12-28" },
+  };
+  assert.equal(downloadsEnabled(data, approved), true);
+  assert.equal(downloadsEnabled(data, {}), false);
+  assert.equal(downloadsEnabled({ ...data, tag: "v0.1.11" }, approved), false);
+  assert.equal(
+    downloadsEnabled({ ...data, available: false }, approved),
+    false,
+  );
+  assert.equal(
+    downloadsEnabled(data, {
+      downloadRightsApproval: { tag: "v0.1.10", confirmedAt: "" },
+    }),
+    false,
+  );
+});
 test("only published releases in a public configured repository are eligible", () => {
   assert.ok(eligibleRelease({ private: false }, release, config));
   assert.ok(!eligibleRelease({ private: true }, release, config));

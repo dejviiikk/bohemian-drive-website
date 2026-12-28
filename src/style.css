@@ -54,6 +54,35 @@
   --font: Manrope, Arial, sans-serif;
   --display: "Barlow Condensed", "Arial Narrow", sans-serif;
 }
+.hero-release {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px 16px;
+  max-width: 440px;
+  margin-top: 17px;
+  color: var(--cream);
+  font-size: 11px;
+}
+.hero-release-note {
+  max-width: 440px;
+  margin-top: 10px;
+  font-size: 10px;
+  line-height: 1.75;
+}
+.download-panel .portable-download {
+  margin-top: 12px;
+}
+.download-panel .release-notice {
+  padding-top: 18px;
+  border-top: 1px solid var(--border);
+  font-size: 11px;
+}
+.footer-top .social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 22px;
+  margin-top: 18px;
+}
 * {
   box-sizing: border-box;
 }

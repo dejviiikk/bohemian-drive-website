@@ -10,7 +10,19 @@ export default {
   plannedInstallerUrl:
     "https://github.com/dejviiikk/bohemian-drive-downloads/releases/latest/download/BohemianDrive-Setup.exe",
   rightsEmail: "",
-  // Public issue tracker for website and game reports until a separate tracker is available.
+  // Only an actual owner-approved private channel may be configured here.
+  rightsPrivateUrl: "",
+  rightsRequestUrl:
+    "https://github.com/dejviiikk/bohemian-drive-downloads/issues/new?template=rights-request.yml",
+  gameIssuesUrl:
+    "https://github.com/dejviiikk/bohemian-drive-downloads/issues/new",
+  // Explicit approval applies only to this exact public release tag.
+  downloadRightsApproval: { tag: "v0.1.10", confirmedAt: "2026-12-28" },
+  social: {
+    youtube: "https://www.youtube.com/channel/UCBF6-xyccgWNuhYjcy7Zbfw",
+    instagram: "https://www.instagram.com/bohemian_drive/",
+    tiktok: "https://www.tiktok.com/@bohemian.drive",
+  },
   issuesUrl: "https://github.com/dejviiikk/bohemian-drive-website/issues",
   sourceContentApproved: true,
 };

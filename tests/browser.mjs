@@ -2,6 +2,10 @@ import { chromium } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 import { mkdir, writeFile } from "node:fs/promises";
 import assert from "node:assert/strict";
+import { downloadsEnabled } from "../scripts/release-policy.mjs";
+import config from "../site.config.mjs";
+import { readFile } from "node:fs/promises";
+const release = JSON.parse(await readFile("public/release.json", "utf8"));
 const base = process.env.TEST_URL || "http://127.0.0.1:4173";
 const browser = await chromium.launch({
   headless: true,
@@ -39,12 +43,15 @@ try {
     for (const path of paths) {
       await page.goto(base + path);
       await page.evaluate(() => document.fonts.ready);
-      await page.locator('main img').evaluateAll(async images => {
-        await Promise.all(images.map(async image => {
-          image.loading = 'eager';
-          await image.decode();
-          if (!image.naturalWidth) throw new Error(`Image did not load: ${image.src}`);
-        }));
+      await page.locator("main img").evaluateAll(async (images) => {
+        await Promise.all(
+          images.map(async (image) => {
+            image.loading = "eager";
+            await image.decode();
+            if (!image.naturalWidth)
+              throw new Error(`Image did not load: ${image.src}`);
+          }),
+        );
       });
       assert.equal(await page.locator("h1").count(), 1, `${path} has one H1`);
       assert.ok(
@@ -115,18 +122,19 @@ try {
   await page.locator('[data-lang="cs"]').click();
   await page.waitForURL(base + "/");
   await page.goto(base + "/stazeni/");
-  assert.ok(
-    await page
-      .getByRole("button", { name: "Stáhnout pro Windows" })
-      .isDisabled(),
-  );
+  if (!downloadsEnabled(release, config))
+    assert.ok(
+      await page
+        .getByRole("button", { name: "Stáhnout pro Windows" })
+        .isDisabled(),
+    );
   assert.equal(
     await page
       .locator(
         'a[href*="/releases/download/"],a[href*="/releases/latest/download/"]',
       )
       .count(),
-    0,
+    downloadsEnabled(release, config) ? release.files.length + 1 + Number(release.files.some(file => file.name.endsWith('.zip'))) : 0,
   );
   await page.goto(base + "/novinky/#v0.0.1");
   assert.equal(

@@ -39,7 +39,8 @@ const region = readme.match(/region of (\d+) x (\d+) km/);
 const paved = readme.match(/([\d.]+) km of paved/);
 const tracks = readme.match(/([\d.]+) km of forest and field roads/);
 const paths = readme.match(/([\d.]+) km of footpaths/);
-if (!region || !paved || !tracks || !paths)
+const buildings = readme.match(/Javorov with (\d+) buildings/);
+if (!region || !paved || !tracks || !paths || !buildings)
   throw new Error(
     "Map statistics need manual review: README structure changed.",
   );
@@ -61,6 +62,7 @@ await writeFile(
         pavedRoadKm: Number(paved[1]),
         tracksKm: Number(tracks[1]),
         footpathsKm: Number(paths[1]),
+        javorovBuildings: Number(buildings[1]),
         cars: 3,
         tours: 3,
       },
@@ -73,6 +75,13 @@ await writeFile(
   ) + "\n",
 );
 // Pictures retain their original framing and HUD; WebP conversion is a separate asset step.
+// Routine text/release updates reuse approved optimised images; LFS is opt-in.
+if (!process.argv.includes("--images")) {
+  console.log(
+    `Imported ${news.length} bilingual news entries at ${tree.sha}; game ${version}; map statistics parsed from README.`,
+  );
+  process.exit(0);
+}
 const pictures = {
   landscape: "0.1.0/landscape.jpg",
   village: "0.1.0/hradek.jpg",

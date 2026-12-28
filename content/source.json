@@ -1,15 +1,16 @@
 {
   "repository": "dejviiikk/bohemian-drive",
-  "commit": "975bfb6be458e486df3f266eb22fee9514c4fe46",
-  "version": "0.1.8",
-  "checkedAt": "2026-12-28T14:21:35.721Z",
+  "commit": "b9f7427647c42888a2f86f80d6ed589354749c8f",
+  "version": "0.1.10",
+  "checkedAt": "2026-12-28T17:46:54.389Z",
   "status": "development-prototype",
   "stats": {
     "regionWidthKm": 4,
     "regionHeightKm": 3,
-    "pavedRoadKm": 36.6,
+    "pavedRoadKm": 37.1,
     "tracksKm": 15.8,
-    "footpathsKm": 2.4,
+    "footpathsKm": 2.5,
+    "javorovBuildings": 189,
     "cars": 3,
     "tours": 3
   },

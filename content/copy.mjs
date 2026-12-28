@@ -99,7 +99,16 @@ export const copy = {
     downloadLead: "Další cesta začíná tady.",
     downloadIntro: "Bohemian Drive pro Windows 10 / 11, 64 bitů.",
     pendingText:
-      "Veřejný instalátor zatím není k dispozici. Vývojová verze hry existuje, ale její soukromé balíčky zde nenabízíme ke stažení.",
+      "Ověřený veřejný instalátor zatím není k dispozici. Zkus se vrátit později.",
+    rightsPending:
+      "Soubory jsou ověřené. Zpřístupnění stažení čeká na potvrzení vlastníka projektu k právům pro tuto verzi.",
+    releaseNotice:
+      "Bezplatná vývojová verze. Instalátor není digitálně podepsaný, Windows proto může zobrazit varování. Před spuštěním ověř původ souboru a jeho SHA-256.",
+    privateContact: "Neveřejný kontakt pro firmy",
+    socialTitle: "Sleduj Bohemian Drive",
+    districtTitle: "Javorov – Za Parkem",
+    districtText:
+      "Na svahu za městským parkem přibyly ulice Za Parkem, Slunečná a Sadová: 14 rodinných domů se zahradami, 3 bytové domy, hřiště, dvě parkoviště a autobusová zastávka. Na Stráni pokračuje až na silnici II/187. Javorov má podle aktuálních dat {buildings} budov.",
     releaseVersion: "Veřejná verze",
     releaseDate: "Datum vydání",
     installerSize: "Velikost instalátoru",
@@ -112,7 +121,7 @@ export const copy = {
       "Výkon závisí na sestavení a ovladači. Podporu konkrétní grafické karty, volantu ani gamepadu zatím nelze zaručit. Implementované ovládání přes XInput a volant nebylo ověřeno na skutečném hardwaru.",
     installTitle: "Jak hru nainstalovat",
     installSteps: [
-      "Po zveřejnění stáhni instalátor z této stránky a porovnej jeho SHA-256.",
+      "Stáhni instalátor z této stránky a porovnej jeho SHA-256.",
       "Spusť BohemianDrive-Setup.exe a dokonči instalaci. Nevyžaduje práva správce.",
       "Spusť hru přes zástupce. Případný přenosný ZIP rozbal do vlastní složky a spusť BohemianDrive.exe.",
     ],
@@ -120,7 +129,7 @@ export const copy = {
       "Tento postup popisuje připravené balení hry. Ke stažení ho nabídneme až s ověřeným veřejným vydáním.",
     updatesTitle: "Aktualizace před jízdou",
     updatesText:
-      "Vývojová verze kontroluje aktualizace při spuštění. Nový balíček stáhne, ověří a nainstaluje před jízdou. Bez připojení se spustí, pokud už neví o novější verzi. Veřejný aktualizační kanál zatím není dostupný.",
+      "Hra kontroluje aktualizace při spuštění z veřejného GitHub repozitáře bohemian-drive-downloads, bez přístupového klíče. Nový balíček stáhne, ověří a nainstaluje před jízdou. Dosavadní hráči přejdou automaticky, bez nové instalace. Bez připojení se hra spustí, pokud už neví o novější verzi.",
     integrity: "Ověření souborů",
     integrityPending:
       "Přesná velikost a SHA-256 se zobrazí až po ověření skutečných veřejných souborů. Žádné kontrolní součty zatím nejsou vydané.",
@@ -163,7 +172,7 @@ export const copy = {
       ],
       [
         "Automatická aktualizace se nedokončí",
-        "Ověř připojení k internetu a možnost zápisu do adresáře hry. Přerušená výměna souborů se při dalším spuštění vrátí zpět. Pokud hra už ví o novější verzi, starší verzi nespustí. Současný distribuční kanál je soukromý; veřejné balíčky zatím nejsou vydané.",
+        "Ověř připojení k internetu a možnost zápisu do adresáře hry. Přerušená výměna souborů se při dalším spuštění vrátí zpět. Pokud hra už ví o novější verzi, starší verzi nespustí. Od 0.1.10 se aktualizuje z veřejného repozitáře bez přístupového klíče. Při potížích přilož log k hlášení chyby hry.",
       ],
       [
         "Kde jsou logy a uložená data?",
@@ -172,7 +181,7 @@ export const copy = {
     ],
     reportTitle: "Nenašel jsi řešení?",
     reportText:
-      "Nahlas problém přes GitHub Issues webu. Uveď verzi hry, verzi Windows, grafickou kartu, ovladač a postup, jak problém zopakovat. Přilož relevantní log bez osobních údajů, uživatelských cest nebo přístupových údajů. GitHub účet je potřeba.",
+      "Herní chybu nahlas přes GitHub Issues v bohemian-drive-downloads. Uveď verzi hry, verzi Windows, grafickou kartu, ovladač a postup zopakování. Přilož relevantní log bez osobních údajů, uživatelských cest nebo klíčů. Problémy samotného webu patří do jeho vlastních Issues. Žádosti vlastníků práv mají samostatný formulář na stránce práv. GitHub účet je potřeba.",
     reportLink: "Nahlásit chybu",
     rightsLead: "Nezávislý projekt. Respekt k právům.",
     rightsParagraphs: [
@@ -182,7 +191,8 @@ export const copy = {
     ],
     rightsContact: "Kontakt pro vlastníky práv",
     noEmail:
-      "Kontaktní e-mail pro vlastníky práv zatím není zveřejněný. Žádost lze předat přes GitHub Issues webu. Citlivé dokumenty a osobní údaje do veřejného hlášení nevkládejte.",
+      "Použijte samostatný formulář pro vlastníky práv v bohemian-drive-downloads. Žádost je veřejná a vyžaduje účet GitHub; nevkládejte do ní důvěrné dokumenty ani osobní údaje.",
+    noPrivateContact: "Neveřejný kontakt zatím není zveřejněný.",
     rightsLink: "Předat žádost přes GitHub",
     copyright:
       "Texty, značka Bohemian Drive a herní snímky: © 2026 Dejvax. Všechna práva vyhrazena. Snímky pocházejí ze skutečných vývojových verzí a jsou zveřejněné se souhlasem vývojáře. Licence použitých písem jsou součástí webu.",
@@ -198,7 +208,7 @@ export const copy = {
       ],
       [
         "Externí odkazy a soubory",
-        "Písma a obrázky se načítají ze stejného webu. GitHub kontaktuješ až otevřením externího odkazu nebo stažením hry. Na GitHubu platí jeho zásady soukromí. Samotná hra má vlastní fungování; tento text popisuje pouze web.",
+        "Písma a obrázky se načítají ze stejného webu. GitHub, YouTube, Instagram nebo TikTok kontaktuješ až otevřením jejich odkazu nebo stažením hry. Na externích službách platí jejich vlastní zásady soukromí. Web nevkládá sociální widgety. Samotná hra má vlastní fungování; tento text popisuje pouze web.",
       ],
       [
         "Jak smazat volbu jazyka",
@@ -211,7 +221,7 @@ export const copy = {
     rightsShort: "Ochranné známky a práva",
     privacyShort: "Soukromí",
     madeBy: "Hru i její svět tvoří Dejvax.",
-    websiteVersion: "Web 0.0.1",
+    websiteVersion: "Web 0.0.2",
   },
   en: {
     nav: ["Home", "About", "Download", "News", "Support"],
@@ -314,7 +324,16 @@ export const copy = {
     downloadLead: "Your next drive starts here.",
     downloadIntro: "Bohemian Drive for Windows 10 / 11, 64 bit.",
     pendingText:
-      "A public installer is not available yet. The game has a development version, but its private packages are not offered for download here.",
+      "A verified public installer is not available yet. Please check back later.",
+    rightsPending:
+      "The files are verified. Downloads await the project owner's confirmation of content rights for this version.",
+    releaseNotice:
+      "Free development version. The installer is not digitally signed, so Windows may display a warning. Verify the file's source and SHA-256 before running it.",
+    privateContact: "Private contact for companies",
+    socialTitle: "Follow Bohemian Drive",
+    districtTitle: "Javorov – Za Parkem",
+    districtText:
+      "On the slope behind the town park, Za Parkem, Slunečná and Sadová streets add 14 family houses with gardens, 3 blocks of flats, a playground, two car parks and a bus stop. Na Stráni now continues to road II/187. Current data lists {buildings} buildings in Javorov.",
     releaseVersion: "Public version",
     releaseDate: "Release date",
     installerSize: "Installer size",
@@ -327,7 +346,7 @@ export const copy = {
       "Performance depends on the build and driver. Compatibility with a particular graphics card, wheel or gamepad is not guaranteed. The implemented XInput and steering wheel controls have not been tested with real hardware.",
     installTitle: "How to install",
     installSteps: [
-      "Once released, download the installer from this page and compare its SHA-256.",
+      "Download the installer from this page and compare its SHA-256.",
       "Run BohemianDrive-Setup.exe and complete the installation. Administrator rights are not required.",
       "Launch the game using its shortcut. For an optional portable ZIP, extract it to a folder and run BohemianDrive.exe.",
     ],
@@ -335,7 +354,7 @@ export const copy = {
       "These steps describe the game’s prepared packaging. Downloads will be offered after a public release has been verified.",
     updatesTitle: "Updates before you drive",
     updatesText:
-      "The development version checks for updates on launch. It downloads, verifies and installs a new package before driving. Offline play starts if the game does not already know about a newer version. A public update channel is not available yet.",
+      "The game checks for updates on launch from the public bohemian-drive-downloads GitHub repository, without an access key. It downloads, verifies and installs new packages before driving. Existing players move automatically without reinstalling. Offline play starts if the game does not already know about a newer version.",
     integrity: "File verification",
     integrityPending:
       "Exact sizes and SHA-256 checksums will appear once actual public files are verified. No checksums have been published yet.",
@@ -378,7 +397,7 @@ export const copy = {
       ],
       [
         "An automatic update does not finish",
-        "Check your internet connection and write access to the game folder. An interrupted file replacement is rolled back on the next launch. If the game already knows about a newer version, it will not launch the older one. The current distribution channel is private; public packages have not been released yet.",
+        "Check your internet connection and write access to the game folder. An interrupted file replacement is rolled back on the next launch. If the game already knows about a newer version, it will not launch the older one. From 0.1.10, updates use the public repository without an access key. Include the relevant log when reporting a game bug.",
       ],
       [
         "Where are logs and saved data?",
@@ -387,7 +406,7 @@ export const copy = {
     ],
     reportTitle: "Still need help?",
     reportText:
-      "Report the problem using the website’s GitHub Issues. Include the game version, Windows version, GPU, driver and steps to reproduce it. Attach relevant logs after removing personal data, user paths and credentials. A GitHub account is required.",
+      "Report game bugs in bohemian-drive-downloads GitHub Issues. Include the game version, Windows version, GPU, driver and steps to reproduce it. Remove personal data, user paths and credentials from logs. Website problems belong in the website's own Issues. Rights-holder requests have a separate form on the rights page. A GitHub account is required.",
     reportLink: "Report a bug",
     rightsLead: "An independent project. Respect for rights.",
     rightsParagraphs: [
@@ -397,7 +416,8 @@ export const copy = {
     ],
     rightsContact: "Contact for rights holders",
     noEmail:
-      "A contact email for rights holders has not been published yet. Requests can be submitted through the website’s GitHub Issues. Do not include sensitive documents or personal information in a public issue.",
+      "Use the dedicated rights-holder form in bohemian-drive-downloads. Requests are public and require a GitHub account; do not include confidential documents or personal information.",
+    noPrivateContact: "A private contact channel has not been published yet.",
     rightsLink: "Submit a request on GitHub",
     copyright:
       "Text, the Bohemian Drive brand and in-game screenshots: © 2026 Dejvax. All rights reserved. Screenshots come from actual development builds and are published with the developer’s permission. Font licences are included with the website.",
@@ -413,7 +433,7 @@ export const copy = {
       ],
       [
         "External links and files",
-        "Fonts and images load from this website. GitHub is contacted only when you open an external link or download the game. GitHub’s privacy policies then apply. The game operates separately; this notice only describes the website.",
+        "Fonts and images load from this website. GitHub, YouTube, Instagram or TikTok is contacted only when you open its link or download the game. External services apply their own privacy policies. This website does not embed social widgets. The game operates separately; this notice only describes the website.",
       ],
       [
         "How to remove your language preference",
@@ -426,6 +446,6 @@ export const copy = {
     rightsShort: "Trademarks and rights",
     privacyShort: "Privacy",
     madeBy: "Game and world created by Dejvax.",
-    websiteVersion: "Website 0.0.1",
+    websiteVersion: "Website 0.0.2",
   },
 };

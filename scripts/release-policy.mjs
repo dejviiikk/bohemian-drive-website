@@ -8,6 +8,14 @@ export function eligibleRelease(repo, release, config) {
       `https://github.com/${config.downloadsRepo}/releases/tag/${encodeURIComponent(release.tag_name)}`
   );
 }
+// Technical availability and the owner's rights confirmation are independent.
+export function downloadsEnabled(data, config) {
+  return (
+    data.available === true &&
+    config.downloadRightsApproval?.tag === data.tag &&
+    Number.isFinite(Date.parse(config.downloadRightsApproval?.confirmedAt))
+  );
+}
 export function eligibleAsset(asset, release, config) {
   const expected = `https://github.com/${config.downloadsRepo}/releases/download/${encodeURIComponent(release.tag_name)}/${encodeURIComponent(asset.name)}`;
   return (

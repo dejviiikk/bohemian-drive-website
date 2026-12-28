@@ -15,7 +15,7 @@ const pending = () => ({
 });
 const headers = {
   Accept: "application/vnd.github+json",
-  "User-Agent": "BohemianDriveWebsite/0.0.1",
+  "User-Agent": "BohemianDriveWebsite/0.0.2",
 };
 async function github(path) {
   // Deliberately anonymous: an owner token must never turn a private release into a public download.
