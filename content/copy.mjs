@@ -168,7 +168,7 @@ export const copy = {
       ],
       [
         "Safe Mode",
-        "Spusť Start-Safe-Mode.bat nebo BohemianDrive.exe --safe-mode. Nouzové spuštění pomáhá při potížích s grafikou. Nepředstavuje záruku kompatibility nepodporované karty.",
+        "Otevři složku, ve které je hra nainstalovaná, a dvakrát klikni na Start-Safe-Mode.bat. Hra se zkusí spustit v bezpečném režimu pro potíže s grafikou. Pro zkušenější: stejný režim zapne BohemianDrive.exe --safe-mode. Ani bezpečný režim nezaručuje podporu nekompatibilní grafické karty.",
       ],
       [
         "Automatická aktualizace se nedokončí",
@@ -200,11 +200,11 @@ export const copy = {
     privacySections: [
       [
         "Co ukládá tento web",
-        "Web nemá účet, formuláře, reklamy, analytické ani marketingové trackery. Nepoužívá cookies. V localStorage prohlížeče ukládá pouze volbu jazyka pod klíčem bd-language. Volba zůstává v prohlížeči a nikam se neposílá.",
+        "Web nemá účet, formuláře, reklamy, analytické ani marketingové trackery. Nepoužívá cookies. V localStorage prohlížeče ukládá volbu jazyka (bd-language) a barevného režimu (bd-theme). Výchozí režim je tmavý. Tyto volby zůstávají v prohlížeči a nikam se neposílají. Vymazáním dat webu v prohlížeči odstraníš obě volby.",
       ],
       [
         "Hosting na Cloudflare",
-        "Web je připravený pro Cloudflare Pages. Po nasazení Cloudflare při doručení stránek zpracovává technické údaje, například IP adresu a údaje HTTP požadavku, podle vlastních zásad a nastavení služby. Web nepřidává Cloudflare Web Analytics ani sledovací skripty.",
+        "Web běží na Cloudflare Pages. Cloudflare při doručení stránek zpracovává technické údaje, například IP adresu a údaje HTTP požadavku, podle vlastních zásad a nastavení služby. Web nepřidává Cloudflare Web Analytics ani sledovací skripty.",
       ],
       [
         "Externí odkazy a soubory",
@@ -221,7 +221,7 @@ export const copy = {
     rightsShort: "Ochranné známky a práva",
     privacyShort: "Soukromí",
     madeBy: "Hru i její svět tvoří Dejvax.",
-    websiteVersion: "Web 0.0.2",
+    websiteVersion: "Web 0.0.3",
   },
   en: {
     nav: ["Home", "About", "Download", "News", "Support"],
@@ -393,7 +393,7 @@ export const copy = {
       ],
       [
         "Safe Mode",
-        "Run Start-Safe-Mode.bat or BohemianDrive.exe --safe-mode. Safe Mode helps with graphics problems. It does not guarantee compatibility with an unsupported card.",
+        "Open the folder where the game is installed and double-click Start-Safe-Mode.bat. The game will try to launch in Safe Mode to help with graphics problems. Advanced users can also run BohemianDrive.exe --safe-mode. Safe Mode does not guarantee compatibility with an unsupported graphics card.",
       ],
       [
         "An automatic update does not finish",
@@ -425,11 +425,11 @@ export const copy = {
     privacySections: [
       [
         "What this website stores",
-        "The website has no accounts, forms, advertising, analytics or marketing trackers. It does not use cookies. It only stores your language preference in browser localStorage under bd-language. This preference stays in your browser and is not transmitted.",
+        "The website has no accounts, forms, advertising, analytics or marketing trackers. It does not use cookies. It stores your language (bd-language) and colour theme (bd-theme) in browser localStorage. Dark mode is the default. These preferences stay in your browser and are not transmitted. Clear this website's browser data to remove both preferences.",
       ],
       [
         "Cloudflare hosting",
-        "The website is prepared for Cloudflare Pages. Once deployed, Cloudflare processes technical data such as IP addresses and HTTP request details to deliver pages, subject to its own policies and service settings. This website does not add Cloudflare Web Analytics or tracking scripts.",
+        "The website runs on Cloudflare Pages. Cloudflare processes technical data such as IP addresses and HTTP request details to deliver pages, subject to its own policies and service settings. This website does not add Cloudflare Web Analytics or tracking scripts.",
       ],
       [
         "External links and files",
@@ -446,6 +446,6 @@ export const copy = {
     rightsShort: "Trademarks and rights",
     privacyShort: "Privacy",
     madeBy: "Game and world created by Dejvax.",
-    websiteVersion: "Website 0.0.2",
+    websiteVersion: "Website 0.0.3",
   },
 };

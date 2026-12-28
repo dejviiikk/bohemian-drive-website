@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.1.11 DEV - First Journey (2026-12-28)
+
+### Added
+- Optional trip *First journey* for new players with one short hint at each stop (`core/tours.rs`). It uses the usual trips, navigation and discoveries.
+- Card with ideas during a free drive (`ui/suggest.rs`): the first journey, the closest job, the closest unknown place, a trip. The key J accepts it or asks for another one; during a trip or a job it leads the navigation back.
+- Rest place Nad Javorovou at the road III/3521 with a car park, a shelter, benches and a view of the river.
+- Around 155 family houses: bins, meter pillars, vegetable beds, greenhouses, firewood, flower beds and bushes; bicycle racks in Javorov. Seven own prototype models (`create_rest.py`).
+- Esc, System: diagnostic values, a report for the clipboard without personal data and a link to the public form for bug reports.
+- Setting for the ideas in Driving.
+
+### Changed
+- The places of trees in the forests have moved, because the generator places them around the new rest place again.
+
 ## 0.1.10 DEV - Open Road (2026-12-28)
 
 ### Added

@@ -1,5 +1,41 @@
 [
   {
+    "version": "0.1.11",
+    "date": "2026-12-28",
+    "name": {
+      "cs": "První cesta",
+      "en": "First Journey"
+    },
+    "notes": {
+      "cs": {
+        "new": [
+          "První cesta: nepovinná projížďka Javorovem pro nové hráče. Ukáže výhled na řeku, mapu, tankování i práci a skončit ji můžeš kdykoli.",
+          "Při volné jízdě se občas objeví nápad: práce poblízku, výlet nebo místo, které ještě neznáš. Klávesou J se tam vydáš, nebo si řekneš o další.",
+          "Odpočívka Nad Javorovou s parkovištěm, přístřeškem, lavičkami a výhledem do údolí.",
+          "Diagnostická zpráva ke zkopírování a odkaz na veřejný formulář pro hlášení chyb (Esc, Systém). Hra sama nic neodesílá."
+        ],
+        "improved": [
+          "Kolem rodinných domů jsou popelnice, pilířky s elektroměry, záhony, skleníky, dřevo a keře, v Javorově stojany na kola."
+        ],
+        "fixed": [],
+        "optimized": []
+      },
+      "en": {
+        "new": [
+          "First journey: an optional drive through Javorov for new players. It shows the view of the river, the map, refuelling and jobs, and you can leave it at any time.",
+          "During a free drive an idea appears now and then: a job nearby, a trip or a place you do not know yet. J takes you there or asks for another one.",
+          "Rest place Nad Javorovou with a car park, a shelter, benches and a view of the valley.",
+          "A diagnostic report to copy and a link to the public form for bug reports (Esc, System). The game itself sends nothing."
+        ],
+        "improved": [
+          "Bins, meter pillars, vegetable beds, greenhouses, firewood and bushes stand around the family houses, and bicycle racks in Javorov."
+        ],
+        "fixed": [],
+        "optimized": []
+      }
+    }
+  },
+  {
     "version": "0.1.10",
     "date": "2026-12-28",
     "name": {

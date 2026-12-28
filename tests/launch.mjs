@@ -6,6 +6,10 @@ import config from "../site.config.mjs";
 import { downloadsEnabled } from "../scripts/release-policy.mjs";
 const base = process.env.TEST_URL || "http://127.0.0.1:4173";
 const release = JSON.parse(await readFile("public/release.json", "utf8"));
+const source = JSON.parse(await readFile("content/source.json", "utf8"));
+const installer = release.files.find(
+  (file) => file.name === config.installerName,
+);
 const enabled = downloadsEnabled(release, config);
 const browser = await chromium.launch({ channel: "chromium", headless: true });
 await mkdir("test-results", { recursive: true });
@@ -45,15 +49,13 @@ try {
         assert.ok(await page.locator(`a[href="${url}"]`).count());
       if (path === "/" || path === "/en/") {
         const text = await page.locator(".hero").innerText();
-        assert.ok(text.includes("0.1.10"));
-        assert.ok(
-          text.includes("78") && text.includes("377") && text.includes("632"),
-        );
+        assert.ok(text.includes(source.version));
+        assert.ok(text.replace(/[\s,]/g, "").includes(String(installer.size)));
         assert.ok(
           await page
             .locator("main")
             .innerText()
-            .then((x) => x.includes("189")),
+            .then((x) => x.includes(String(source.stats.javorovBuildings))),
         );
         await page.screenshot({
           path: `test-results/launch-${width}-${path === "/" ? "cs" : "en"}.png`,

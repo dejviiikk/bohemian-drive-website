@@ -2,6 +2,10 @@ import { mkdir, readFile, writeFile, copyFile } from "node:fs/promises";
 import { resolve } from "node:path";
 import config from "../site.config.mjs";
 import { copy } from "../content/copy.mjs";
+import { editorial } from "../content/editorial.mjs";
+import { homePage, aboutPage, supportPage } from "./presentation.mjs";
+for (const lang of ["cs", "en"]) Object.assign(copy[lang], editorial[lang]);
+const media = JSON.parse(await readFile("content/media.json", "utf8"));
 import { validateRelease, downloadsEnabled } from "./release-policy.mjs";
 
 const json = async (path) => JSON.parse(await readFile(path, "utf8"));
@@ -84,7 +88,7 @@ const arrow =
 const windows =
   '<svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m3 5 8-1v7H3zm10-1 8-1v8h-8zM3 13h8v7l-8-1zm10 0h8v8l-8-1z"/></svg>';
 const image = (name, lang, { eager = false, cls = "" } = {}) =>
-  `<img class="${cls}" src="/images/${name}.webp" srcset="/images/${name}-640.webp 640w, /images/${name}.webp 1280w" sizes="(max-width: 700px) 100vw, 65vw" width="1280" height="720" alt="${esc(copy[lang].imageNames[name])}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`;
+  `<img class="${cls}" src="/images/${name}.webp" srcset="/images/${name}-640.webp 640w, /images/${name}.webp 1280w" sizes="${eager ? "100vw" : "(max-width: 700px) 100vw, 65vw"}" width="1280" height="720" alt="${esc(copy[lang].imageNames[name])}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`;
 const photo = (name, lang, extra = "") =>
   `<figure class="photo ${extra}"><button class="photo-button" data-photo="/images/${name}.webp" data-caption="${esc(copy[lang].imageNames[name])} · ${images[name].version} DEV" aria-label="${esc(copy[lang].enlarge)}: ${esc(copy[lang].imageNames[name])}">${image(name, lang)}<span class="zoom" aria-hidden="true">＋</span></button><figcaption><span>${esc(copy[lang].imageNames[name])}</span><span>${images[name].version} DEV</span></figcaption></figure>`;
 const link = (href, label, cls = "") =>
@@ -101,25 +105,41 @@ function newsCard(entry, lang, index) {
   const c = copy[lang];
   return `<a class="news-card" href="${routes[lang].news}#v${entry.version}"><div class="news-card-top"><span>${entry.version} DEV</span><time datetime="${entry.date}">${date(entry.date, lang)}</time></div><h3>${esc(entry.name[lang])}</h3><p>${esc(Object.values(entry.notes[lang]).flat()[0])}</p><span class="text-link">${c.fullEntry}${arrow}</span></a>`;
 }
+function context(lang) {
+  return {
+    c: copy[lang],
+    r: routes[lang],
+    lang,
+    source,
+    release,
+    canDownload,
+    verifiedInstaller,
+    images,
+    news,
+    media,
+    socialLinks,
+    socialNames,
+    config,
+    image,
+    photo,
+    link,
+    date,
+    number,
+    esc,
+    newsCard,
+    arrow,
+    stats,
+    pageHead,
+  };
+}
 function home(lang) {
-  const c = copy[lang],
-    r = routes[lang];
-  return `<section class="hero"><div class="hero-visual">${image("landscape", lang, { eager: true })}<span class="hero-caption">${c.screenshot} / 0.1.0 DEV</span></div><div class="hero-copy wrap"><p class="hero-byline">${lang === "cs" ? "Hra od Dejvax" : "A game by Dejvax"}</p><h1>BOHEMIAN<br>DRIVE<span class="title-dot">.</span></h1><p class="hero-tagline">${c.tagline}</p><p class="hero-intro">${c.intro}</p><div class="actions">${link(r.download, windows + c.download, "button primary")}${link(r.about, c.explore + arrow, "button secondary")}</div><div class="hero-status"><span class="status-dot"></span><span>${source.version} DEV</span><span>${c.dev}</span><span>Windows x64</span></div>${verifiedInstaller ? `<div class="hero-release"><span>${esc(release.version)} DEV</span><span>${c.published}: ${date(release.publishedAt, lang)}</span><span>${c.installerSize}: ${number(verifiedInstaller.size, lang)} ${c.bytes}</span></div><p class="hero-release-note">${c.releaseNotice}</p>` : ""}</div></section>
-  <section class="world-section section wrap"><div class="world-copy"><p class="section-label">Javorovsko</p><h2>${c.homeWorld}</h2><p>${c.worldText}</p><p>${c.districtText.replace("{buildings}", source.stats.javorovBuildings)}</p>${link(r.about, c.worldLink + arrow, "text-link")}</div><div class="world-photo">${photo("village", lang)}<span class="place-tag">Hrádek / Javorovsko</span></div></section>
-  <section class="region-strip"><div class="wrap">${stats(lang)}<p class="fine-print">${c.statsNote.replace("{version}", source.version + " DEV")}</p></div></section>
-  <section class="section wrap"><div class="section-heading"><div><h2>${c.gameplay}</h2><p>${c.gameplayText}</p></div>${link(r.about + "#gallery", c.gallery + arrow, "text-link")}</div><div class="gallery home-gallery">${photo("forest", lang)}${photo("town", lang)}</div></section>
-  <section class="news-section section"><div class="wrap"><div class="section-heading"><div><h2>${c.latest}</h2><p>${c.latestText}</p></div>${link(r.news, c.allNews + arrow, "text-link")}</div><div class="news-grid">${news
-    .slice(0, 3)
-    .map((n, i) => newsCard(n, lang, i))
-    .join("")}</div></div></section>
-  <section class="end-section wrap"><div>${mark}<h2>${canDownload ? c.releaseReady : c.endTitle}</h2><p>${canDownload ? `${esc(release.version)} · ${c.published}: ${date(release.publishedAt, lang)}.` : c.endText}</p></div>${link(r.download, (canDownload ? c.download : c.endLink) + arrow, "button secondary")}</section>`;
+  return homePage(context(lang));
 }
 function pageHead(label, heading, intro) {
-  return `<div class="page-head wrap"><p class="section-label">${label}</p><h1>${heading}</h1>${intro ? `<p class="page-intro">${intro}</p>` : ""}</div>`;
+  return `<div class="page-head wrap"><h1>${heading}</h1>${intro ? `<p class="page-intro">${intro}</p>` : ""}</div>`;
 }
 function about(lang) {
-  const c = copy[lang];
-  return `${pageHead(c.aboutTitle, c.aboutLead, c.aboutIntro)}<div class="wrap wide-picture">${photo("landscape", lang)}<p class="fine-print">${c.prototype}</p></div><section class="section wrap"><div class="feature-grid">${[[c.districtTitle, c.districtText.replace("{buildings}", source.stats.javorovBuildings)], ...c.features].map(([title, text]) => `<article class="feature"><h2>${title}</h2><p>${text}</p></article>`).join("")}</div></section><section class="region-strip"><div class="wrap"><h2>${c.regionTitle}</h2>${stats(lang)}<p class="fine-print">${c.statsNote.replace("{version}", source.version + " DEV")}</p></div></section><section class="section wrap" id="gallery"><div class="section-heading"><div><h2>${c.gallery}</h2><p>${c.gameplayText}</p></div></div><div class="gallery">${["town", "forest", "cockpit", "character", "night", "map"].map((n) => photo(n, lang)).join("")}</div><p class="technology">${c.technology}</p></section>`;
+  return aboutPage(context(lang));
 }
 function download(lang) {
   const c = copy[lang];
@@ -148,8 +168,7 @@ function updates(lang) {
     )}<p><a href="/changelog.txt">${c.sourceArchive}</a></p><p class="fine-print">${lang === "cs" ? "Zdroj: assets/news a CHANGELOG.md hry." : "Source: the game’s assets/news and CHANGELOG.md."} ${c.checked}: ${date(source.checkedAt, lang)}.</p></div></div>`;
 }
 function support(lang) {
-  const c = copy[lang];
-  return `${pageHead(c.supportTitle, c.supportLead, c.supportIntro)}<div class="wrap support-layout"><div class="faq-list">${c.faqs.map(([q, a], i) => `<details class="faq" ${i === 0 ? "open" : ""}><summary>${q}<span aria-hidden="true">＋</span></summary><p>${esc(a)}</p></details>`).join("")}</div><aside class="help-panel"><h2>${c.reportTitle}</h2><p>${c.reportText}</p>${link(config.gameIssuesUrl, c.reportLink + arrow, "button secondary")}<p>${link(config.issuesUrl, lang === "cs" ? "Nahlásit chybu webu" : "Report a website bug", "text-link")}</p></aside></div>`;
+  return supportPage(context(lang));
 }
 function rights(lang) {
   const c = copy[lang];
@@ -176,7 +195,7 @@ function layout(lang, page, body) {
             : c.intro));
   const canonical = config.siteUrl + r[page];
   const nav = ["home", "about", "download", "news", "support"];
-  return `<!doctype html><html lang="${lang}" data-page="${page}"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#191d1b"><title>${esc(title)}</title><meta name="description" content="${esc(description)}"><meta name="robots" content="index,follow"><link rel="canonical" href="${canonical}"><link rel="alternate" hreflang="cs" href="${config.siteUrl + routes.cs[page]}"><link rel="alternate" hreflang="en" href="${config.siteUrl + routes.en[page]}"><link rel="alternate" hreflang="x-default" href="${config.siteUrl + routes.cs[page]}"><meta property="og:type" content="website"><meta property="og:site_name" content="Bohemian Drive"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${canonical}"><meta property="og:locale" content="${lang === "cs" ? "cs_CZ" : "en_GB"}"><meta property="og:image" content="${config.siteUrl}/images/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Bohemian Drive — ${c.dev}"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="preload" href="/fonts/barlow-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/src/style.css"><script type="module" src="/src/main.ts"></script></head><body><a class="skip-link" href="#main">${c.skip}</a><header class="site-header"><div class="nav-wrap wrap"><a class="brand" href="${r.home}" aria-label="Bohemian Drive — ${c.nav[0]}">${mark}<span>BOHEMIAN<br>DRIVE</span></a><button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="${c.menu}"><span></span><span></span></button><nav id="main-nav" class="main-nav" aria-label="${lang === "cs" ? "Hlavní navigace" : "Main navigation"}">${nav.map((key, i) => `<a href="${r[key]}"${page === key ? ' aria-current="page"' : ""}>${c.nav[i]}</a>`).join("")}</nav><div class="language-switch" aria-label="${lang === "cs" ? "Jazyk" : "Language"}"><a href="${routes.cs[page]}" lang="cs" hreflang="cs" data-lang="cs"${lang === "cs" ? ' aria-current="true"' : ""}>CZ</a><span>/</span><a href="${routes.en[page]}" lang="en" hreflang="en" data-lang="en"${lang === "en" ? ' aria-current="true"' : ""}>EN</a></div></div></header><main id="main" tabindex="-1">${body}</main><footer class="site-footer"><div class="wrap footer-top"><div><a class="brand" href="${r.home}">${mark}<span>BOHEMIAN<br>DRIVE</span></a><p>${c.footerText}</p>${socialLinks.length ? `<nav class="social-links" aria-label="${c.socialTitle}">${socialLinks.map(([key, url]) => link(esc(url), socialNames[key])).join("")}</nav>` : ""}</div><nav aria-label="${lang === "cs" ? "Další odkazy" : "More links"}">${link(r.rights, c.rightsShort)}${link(r.privacy, c.privacyShort)}${link(config.websiteRepo, "GitHub")}${link(r.support, c.supportTitle)}</nav></div><div class="wrap footer-bottom"><span>© 2026 Dejvax. ${c.madeBy}</span><span>${c.websiteVersion}</span></div></footer><dialog class="lightbox" aria-label="${c.gallery}"><button class="lightbox-close" aria-label="${c.close}">×</button><img width="1280" height="720" alt=""><p></p></dialog></body></html>`;
+  return `<!doctype html><html lang="${lang}" data-page="${page}" data-theme="dark"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#202321"><title>${esc(title)}</title><meta name="description" content="${esc(description)}"><meta name="robots" content="index,follow"><link rel="canonical" href="${canonical}"><link rel="alternate" hreflang="cs" href="${config.siteUrl + routes.cs[page]}"><link rel="alternate" hreflang="en" href="${config.siteUrl + routes.en[page]}"><link rel="alternate" hreflang="x-default" href="${config.siteUrl + routes.cs[page]}"><meta property="og:type" content="website"><meta property="og:site_name" content="Bohemian Drive"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${canonical}"><meta property="og:locale" content="${lang === "cs" ? "cs_CZ" : "en_GB"}"><meta property="og:image" content="${config.siteUrl}/images/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Bohemian Drive — ${c.dev}"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="preload" href="/fonts/barlow-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin><script src="/theme.js"></script><link rel="stylesheet" href="/src/style.css"><script type="module" src="/src/main.ts"></script></head><body><a class="skip-link" href="#main">${c.skip}</a><header class="site-header"><div class="nav-wrap wrap"><a class="brand" href="${r.home}" aria-label="Bohemian Drive — ${c.nav[0]}">${mark}<span>BOHEMIAN DRIVE</span></a><button class="theme-toggle" aria-pressed="true" aria-label="${lang === "cs" ? "Přepnout na světlý režim" : "Switch to light mode"}" data-label-light="${lang === "cs" ? "Přepnout na světlý režim" : "Switch to light mode"}" data-label-dark="${lang === "cs" ? "Přepnout na tmavý režim" : "Switch to dark mode"}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></svg></button><button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="${c.menu}"><span></span><span></span></button><nav id="main-nav" class="main-nav" aria-label="${lang === "cs" ? "Hlavní navigace" : "Main navigation"}">${nav.map((key, i) => `<a href="${r[key]}"${page === key ? ' aria-current="page"' : ""}>${c.nav[i]}</a>`).join("")}</nav><div class="language-switch" aria-label="${lang === "cs" ? "Jazyk" : "Language"}"><a href="${routes.cs[page]}" lang="cs" hreflang="cs" data-lang="cs"${lang === "cs" ? ' aria-current="true"' : ""}>CZ</a><span>/</span><a href="${routes.en[page]}" lang="en" hreflang="en" data-lang="en"${lang === "en" ? ' aria-current="true"' : ""}>EN</a></div></div></header><main id="main" tabindex="-1">${body}</main><footer class="site-footer"><div class="wrap footer-top"><div><a class="brand" href="${r.home}">${mark}<span>BOHEMIAN DRIVE</span></a><p>${c.footerText}</p>${socialLinks.length ? `<nav class="social-links" aria-label="${c.socialTitle}">${socialLinks.map(([key, url]) => link(esc(url), socialNames[key])).join("")}</nav>` : ""}</div><nav aria-label="${lang === "cs" ? "Další odkazy" : "More links"}">${link(r.rights, c.rightsShort)}${link(r.privacy, c.privacyShort)}${link(config.websiteRepo, "GitHub")}${link(r.support, c.supportTitle)}</nav></div><div class="wrap footer-bottom"><span>© 2026 Dejvax. ${c.madeBy}</span><span>${c.websiteVersion}</span></div></footer><dialog class="lightbox" aria-label="${c.gallery}"><button class="lightbox-close" aria-label="${c.close}">×</button><img width="1280" height="720" alt=""><p></p></dialog></body></html>`;
 }
 const renderers = {
   home,
@@ -187,6 +206,7 @@ const renderers = {
   rights,
   privacy,
 };
+await writeFile("public/theme.js", await readFile("src/theme.ts"));
 await mkdir(".generated/src", { recursive: true });
 await Promise.all(
   ["style.css", "main.ts"].map((name) =>
@@ -203,7 +223,7 @@ for (const lang of ["cs", "en"]) {
     );
   }
 }
-await copyFile("content/CHANGELOG.md", "public/changelog.txt");
+await writeFile("public/changelog.txt", await readFile("content/CHANGELOG.md"));
 await writeFile(
   "public/robots.txt",
   `User-agent: *\nAllow: /\nSitemap: ${config.siteUrl}/sitemap.xml\n`,

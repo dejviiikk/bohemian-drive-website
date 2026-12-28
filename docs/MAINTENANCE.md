@@ -1,4 +1,4 @@
-# Bohemian Drive — Official Website 0.0.2
+# Bohemian Drive — Official Website 0.0.3
 
 Oficiální statický web hry od Dejvax. Čeština a angličtina, 14 předgenerovaných stránek, TypeScript a Vite. Bez backendu, analytiky, cookies a GitHub Actions. Cloudflare Pages je propojené s GitHubem. Push do main spouští automatické produkční nasazení; jeho výsledek se ověřuje přes Cloudflare Pages check v GitHubu a veřejný web.
 
@@ -44,12 +44,12 @@ Alternativa Workers Static Assets: použij tentýž `dist/` jako assets director
 
 ## Co je skutečně ověřené
 
-- Snapshot zdrojové větve `main`: `b9f7427647c42888a2f86f80d6ed589354749c8f`, hra **0.1.10 DEV**. Podrobnosti jsou v `content/source.json`.
-- Dvacet novinek pochází přímo z dvojjazyčných `assets/news/*.json`; úplný `CHANGELOG.md` je archivován v `content/CHANGELOG.md` a dostupný jako `/changelog.txt`. Zahrnuje i zvukový hotfix 0.0.3.
+- Snapshot zdrojové větve `main`: `61c7319264233656c1391cce9354e52f8f721151`, hra **0.1.11 DEV**. Podrobnosti jsou v `content/source.json`.
+- Dvacet jedna novinek pochází přímo z dvojjazyčných `assets/news/*.json`; úplný `CHANGELOG.md` je archivován v `content/CHANGELOG.md` a dostupný jako `/changelog.txt`. Zahrnuje i zvukový hotfix 0.0.3.
 - Mapa a obsah jsou ověřené proti README/changelogu, nikoli odhadnuté z obrázků. Neuvádíme neověřený výkon ani smyšlené minimální HW požadavky.
 - Osm skutečných screenshotů z verzí 0.0.6–0.1.3. Verze je uvedená u každého snímku. Převod WebP mění pouze kompresi a rozlišení; netvoří nový gameplay. Zdrojové cesty jsou v `content/images.json`.
 - Vlastník dne 28. 12. 2026 schválil zveřejnění vybraných screenshotů a informací ze soukromého repozitáře. Zdrojový kód hry se nekopíruje.
-- Veřejný repozitář `bohemian-drive-downloads` obsahuje ověřené vydání 0.1.10. SHA-256 a velikosti jsou v `public/release.json`. Soukromé release se nepoužívají. Vlastník výslovně potvrdil vyřešená práva a povolil přímá tlačítka pro `v0.1.10` dne 28. 12. 2026.
+- Veřejný repozitář `bohemian-drive-downloads` obsahuje ověřené vydání 0.1.11. SHA-256 a velikosti jsou v `public/release.json`. Soukromé release se nepoužívají. Vlastník výslovně potvrdil vyřešená práva a povolil přímá tlačítka pro `v0.1.11` dne 28. 12. 2026.
 
 ## Synchronizace novinek při aktualizaci hry
 

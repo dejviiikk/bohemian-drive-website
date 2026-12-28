@@ -1,5 +1,19 @@
 export {};
 document.documentElement.classList.add("js");
+const themeButton = document.querySelector<HTMLButtonElement>('.theme-toggle');
+function syncThemeButton() {
+  if (!themeButton) return;
+  const dark = document.documentElement.dataset.theme !== 'light';
+  themeButton.setAttribute('aria-pressed',String(dark));
+  themeButton.setAttribute('aria-label',(dark ? themeButton.dataset.labelLight : themeButton.dataset.labelDark)!);
+}
+syncThemeButton();
+themeButton?.addEventListener('click',()=>{
+  const next = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light';
+  document.documentElement.dataset.theme = next;
+  try { localStorage.setItem('bd-theme',next); } catch { /* Optional storage. */ }
+  syncThemeButton();
+});
 const menu = document.querySelector<HTMLButtonElement>(".menu-toggle");
 const nav = document.querySelector<HTMLElement>(".main-nav");
 function closeMenu() {
