@@ -1,0 +1,12 @@
+Copyright (c) 2026 Dejvax. All rights reserved.
+
+No permission to use, copy, modify or redistribute this website's original
+source code, text, Bohemian Drive branding or game screenshots is granted
+without the copyright holder's permission.
+
+Third-party trademarks belong to their respective owners. Their presence
+does not imply endorsement, sponsorship or a licence to use those marks.
+
+Manrope and Barlow Condensed fonts are distributed under their respective
+SIL Open Font Licenses included in public/fonts/. Those licences govern
+the font files and are not restricted by this notice.

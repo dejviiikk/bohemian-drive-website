@@ -1,0 +1,732 @@
+[
+  {
+    "version": "0.1.8",
+    "date": "2026-12-28",
+    "name": {
+      "cs": "Víkendové výlety",
+      "en": "Weekend Drives"
+    },
+    "notes": {
+      "cs": {
+        "new": [
+          "Tři výlety na mapě (klávesa M, Výlety): Výlet do kopců, Lesní dobrodružství a Poznáváme Javorov.",
+          "Navigace vede od zastávky k zastávce a karta vpravo nahoře ukazuje, kolik jich máš za sebou. Bez časového limitu a bez trestů.",
+          "Klávesa U skryje panely pro klidnou jízdu a zase je vrátí. Důležitá upozornění zůstanou vidět.",
+          "Klávesa P uloží snímek obrazovky do složky %APPDATA%\\BohemianDrive\\screenshots."
+        ],
+        "improved": [
+          "Seznam míst na mapě ukazuje, co už jsi objevil a co ještě ne, a kolik výletů máš projetých.",
+          "Rozjetá zakázka během výletu počká a navigace se k ní potom vrátí.",
+          "Když si cestou zajedeš jinam, třeba natankovat, navigace tě pak vrátí na výlet.",
+          "Výlety se ukládají s jízdou. Starší uložené jízdy pokračují dál."
+        ],
+        "fixed": [],
+        "optimized": []
+      },
+      "en": {
+        "new": [
+          "Three trips on the map (key M, Trips): Trip to the hills, Forest adventure and Getting to know Javorov.",
+          "The navigation leads from stop to stop and a card in the upper right corner shows how many are behind you. No time limit and no penalties.",
+          "The key U hides the panels for a calm drive and brings them back. Important warnings stay.",
+          "The key P saves a screenshot to %APPDATA%\\BohemianDrive\\screenshots."
+        ],
+        "improved": [
+          "The list of places on the map shows what you have discovered and what not yet, and how many trips you have completed.",
+          "A running job waits during a trip and the navigation returns to it afterwards.",
+          "If you drive somewhere else on the way, to refuel for example, the navigation then leads you back to the trip.",
+          "Trips are saved with the drive. Older saved drives go on."
+        ],
+        "fixed": [],
+        "optimized": []
+      }
+    }
+  },
+  {
+    "version": "0.1.7",
+    "date": "2026-12-28",
+    "name": {
+      "cs": "Palivo a život auta",
+      "en": "Fuel & Car Life"
+    },
+    "notes": {
+      "cs": {
+        "new": [
+          "Auta spotřebovávají palivo. Octavia, Fabia i Focus mají vlastní nádrž a spotřebu podle motoru a stylu jízdy.",
+          "Na stanicích ORLEN, Shell, OMV, MOL a EuroOil natankuješ: zastav u stojanů, stiskni klávesu pro vystoupení, vyber množství a zaplať.",
+          "Ukazatel u rychloměru hlídá nádrž, rezervu a dojezd v kilometrech.",
+          "S prázdnou nádrží přivolá klávesa motoru pomoc s kanystrem, i když nemáš peníze.",
+          "Každé auto počítá najeté kilometry. Najdeš je v nabídce Moje auto."
+        ],
+        "improved": [
+          "Spotřebu paliva vypneš v Nastavení, Jízda, pokud se chceš jen projíždět.",
+          "Palivo a kilometry se ukládají s jízdou. Starší uložené jízdy pokračují dál."
+        ],
+        "fixed": [
+          "Okno má po změně mezi 720p a 1080p přesně zvolenou velikost."
+        ],
+        "optimized": []
+      },
+      "en": {
+        "new": [
+          "Cars burn fuel. The Octavia, the Fabia and the Focus have their own tank and a consumption that depends on the engine and the style of driving.",
+          "You can refuel at ORLEN, Shell, OMV, MOL and EuroOil: stop at the pumps, press the key for getting out, choose the amount and pay.",
+          "A gauge at the speedometer shows the tank, the reserve and the range in kilometres.",
+          "With an empty tank the key of the engine calls for a can of fuel, even if you have no money.",
+          "Every car counts its kilometres. You find them under My car."
+        ],
+        "improved": [
+          "The consumption can be switched off in Settings, Driving, if you only want to cruise.",
+          "Fuel and kilometres are saved with the drive. Older saved drives go on."
+        ],
+        "fixed": [
+          "The window has exactly the chosen size after a change between 720p and 1080p."
+        ],
+        "optimized": []
+      }
+    }
+  },
+  {
+    "version": "0.1.6",
+    "date": "2026-12-28",
+    "name": {
+      "cs": "Život ve světě",
+      "en": "Life in the World"
+    },
+    "notes": {
+      "cs": {
+        "new": [
+          "Zakázky přijímáš přímo ve světě: přijeď nebo přijď k firmě, prohlédni si nabídku a přijmi ji, nebo odmítni.",
+          "Peníze vidíš pořád vpravo nahoře, při jízdě i chůzi. Výdělek se ukáže zeleně, útrata červeně.",
+          "Na benzince EuroOil si u pokladny koupíš espresso, kávu s mlékem nebo cappuccino.",
+          "Nová zakázka s dopisy z pošty do Lesné se dá jezdit opakovaně."
+        ],
+        "improved": [
+          "Panel zakázky ukazuje název, úkol, stav zásilky, vzdálenost a odměnu.",
+          "Volné zakázky mají vlastní značku na velké i kulaté mapě.",
+          "Kratší menu pod Esc: všechna nastavení jsou pod jednou položkou."
+        ],
+        "fixed": [],
+        "optimized": []
+      },
+      "en": {
+        "new": [
+          "Jobs are accepted in the world: drive or walk to a company, look at its offer and accept or refuse it.",
+          "Your money is always in the upper right corner, driving and walking. Income is shown in green, spending in red.",
+          "At the till of the EuroOil station you can buy an espresso, coffee with milk or a cappuccino.",
+          "A new job with letters from the post office to Lesná can be done again and again."
+        ],
+        "improved": [
+          "The panel of the job shows its name, task, state of the parcel, distance and reward.",
+          "Free jobs have their own pin on the big and the round map.",
+          "Shorter menu behind Esc: all settings are under one item."
+        ],
+        "fixed": [],
+        "optimized": []
+      }
+    }
+  },
+  {
+    "version": "0.1.5",
+    "date": "2026-12-28",
+    "name": {
+      "cs": "První zakázky",
+      "en": "First Activities"
+    },
+    "notes": {
+      "cs": {
+        "new": [
+          "Šest zakázek na rozvoz zásilek mezi firmami v Javorově, Dolanech, Lesné, Kamenici a Hrádku. Najdeš je v menu pod Esc a kdykoliv je můžeš zrušit.",
+          "Za doručení dostaneš peníze v korunách. Ukládají se s jízdou a jejich stav vidíš v menu.",
+          "Objevování míst: hra oznámí první návštěvu obce, náměstí, vyhlídky, kostela nebo mostu a počítá je."
+        ],
+        "improved": [
+          "Navigace vede sama k zásilce a potom k příjemci.",
+          "Zakázky a peníze se ukládají hned, uložené jízdy ze starších verzí fungují dál."
+        ],
+        "fixed": [],
+        "optimized": []
+      },
+      "en": {
+        "new": [
+          "Six delivery jobs between companies in Javorov, Dolany, Lesná, Kamenice and Hrádek. You find them in the menu behind Esc and can cancel them at any time.",
+          "Deliveries earn money in Czech crowns. It is saved with the drive and shown in the menu.",
+          "Discovering places: the game announces and counts the first visit of a village, square, viewpoint, church or bridge."
+        ],
+        "improved": [
+          "The navigation leads to the parcel and then to its receiver by itself.",
+          "Jobs and money are saved at once, saved drives from older versions still work."
+        ],
+        "fixed": [],
+        "optimized": []
+      }
+    }
+  },
+  {
+    "version": "0.1.4",
+    "date": "2026-12-27",
+    "name": {
+      "cs": "Výkon a volnost",
+      "en": "Performance & Freedom"
+    },
+    "notes": {
+      "cs": {
+        "new": [
+          "Gesto na klávese O funguje i z auta: řidič stáhne okénko a vystrčí ruku.",
+          "Skok je skoro dvakrát vyšší, vyskočíš na kapotu a z ní na střechu auta.",
+          "Navigace tě vede i po polních, lesních a štěrkových cestách."
+        ],
+        "improved": [
+          "Chodci obcházejí sloupky, lampy a auta, neprocházejí skrz ně.",
+          "Ford Focus má vpředu i vzadu čitelný znak Ford."
+        ],
+        "fixed": [],
+        "optimized": [
+          "Na grafikách Intel je obraz výrazně plynulejší, hlavně ve městě.",
+          "Hra potřebuje na grafikách Intel méně paměti.",
+          "Zaparkovaná a vzdálená auta a domy se kreslí jednodušeji, beze změny jejich počtu."
+        ]
+      },
+      "en": {
+        "new": [
+          "The gesture on the key O works from the car as well: the driver opens the window and holds the arm out.",
+          "Jumps are almost twice as high, enough for the bonnet of a car and from there for its roof.",
+          "The navigation leads you over field, forest and gravel roads as well."
+        ],
+        "improved": [
+          "People walk around posts, lamps and cars instead of through them.",
+          "The Ford Focus has a readable Ford badge at the front and at the rear."
+        ],
+        "fixed": [],
+        "optimized": [
+          "The picture is much smoother on Intel graphics, above all in the town.",
+          "The game needs less memory on Intel graphics.",
+          "Parked and distant cars and houses are drawn in a simpler way, their number is the same."
+        ]
+      }
+    }
+  },
+  {
+    "version": "0.1.3",
+    "date": "2026-12-27",
+    "name": {
+      "cs": "Živé město",
+      "en": "Living City"
+    },
+    "notes": {
+      "cs": {
+        "new": [
+          "Javorov má staré město s náměstím a radnicí, pěší zónu a sídliště Na Stráni.",
+          "Po chodnících, náměstích a stezkách chodí lidé, přecházejí silnice a čekají u krajnice.",
+          "BILLA, dm drogerie markt a KFC.",
+          "Hlavní nabídka, uložení jízdy a návrat na místo, kde jsi skončil.",
+          "Vzhled postavy: obličej, vlasy, oblečení a barvy.",
+          "Garáž: Škoda Fabia II a Ford Focus, lakovna v průmyslové zóně.",
+          "Přes 7 km nových lesních a polních cest a pěších stezek.",
+          "Skákání, plavání, káva v ruce, obsluha na EuroOilu a gesto na klávese O."
+        ],
+        "improved": [
+          "Ostatní řidiči tě bezpečně předjedou a zatroubí, když jim překážíš.",
+          "Do všech aut je vidět, sedí v nich řidiči a mají detailní karoserii.",
+          "Obchodní dům Javor má novou budovu.",
+          "Mosty mají pevné svahy a opěry, pod silnicí už není prázdno.",
+          "Okno aktualizace ukazuje české novinky, rychlost a zbývající čas."
+        ],
+        "fixed": [
+          "Auta na hlavní silnici už bezdůvodně nestojí na křižovatkách.",
+          "Křižovatky na sebe navazují, krajnice přes ně neběží.",
+          "Návrat na silnici (R) tě nepostaví do jiného auta.",
+          "Kužely se dají shodit a po čase se vrátí."
+        ],
+        "optimized": [
+          "Vzdálení lidé mají jednoduchý model a jejich počet se řídí nastavením grafiky."
+        ]
+      },
+      "en": {
+        "new": [
+          "Javorov has an old town with a square and a town hall, a street without cars and the estate Na Stráni.",
+          "People walk on pavements, squares and paths, cross roads and wait at the kerb.",
+          "BILLA, dm drogerie markt and KFC.",
+          "Main menu, a saved drive and a return to the place where you stopped.",
+          "Look of your character: face, hair, clothes and colours.",
+          "Garage: Škoda Fabia II and Ford Focus, a paint shop in the industrial zone.",
+          "More than 7 km of new forest and field roads and footpaths.",
+          "Jumping, swimming, coffee in the hand, a clerk at EuroOil and a gesture on the key O."
+        ],
+        "improved": [
+          "Other drivers overtake you safely and honk when you are in their way.",
+          "Every car has windows to see through, a driver inside and a detailed body.",
+          "The Javor department store has a new building.",
+          "Bridges have solid banks, nothing is empty under the road any more.",
+          "The update window shows the news in Czech, the speed and the remaining time."
+        ],
+        "fixed": [
+          "Cars on the main road no longer stop at junctions without a reason.",
+          "Roads join each other properly, no shoulder runs across a junction.",
+          "Back to the road (R) never puts you into another car.",
+          "Cones can be knocked over and return after a while."
+        ],
+        "optimized": [
+          "Distant people have a simple model and their number follows the graphics settings."
+        ]
+      }
+    }
+  },
+  {
+    "version": "0.1.2",
+    "date": "2026-12-27",
+    "name": {
+      "cs": "Za volantem i mimo něj",
+      "en": "Beyond the Wheel"
+    },
+    "notes": {
+      "cs": {
+        "new": [
+          "Z auta se dá vystoupit a chodit po celém kraji.",
+          "Prodejna EuroOil, do které se dá vejít.",
+          "Kabina Octavie a pohled z místa řidiče.",
+          "Pěšiny, lavičky a stoly na vyhlídkách."
+        ],
+        "improved": [
+          "Řidiči brzdí před člověkem na silnici.",
+          "Auto zůstane stát tam, kde ho necháš."
+        ],
+        "fixed": [],
+        "optimized": []
+      },
+      "en": {
+        "new": [
+          "The driver can leave the car and walk through the whole region.",
+          "The shop of EuroOil can be entered.",
+          "Cabin of the Octavia and a view from the seat of the driver.",
+          "Paths, benches and tables at the viewpoints."
+        ],
+        "improved": [
+          "Drivers brake for a person on the road.",
+          "The car stays where you left it."
+        ],
+        "fixed": [],
+        "optimized": []
+      }
+    }
+  },
+  {
+    "version": "0.1.1",
+    "date": "2026-12-27",
+    "name": {
+      "cs": "Instalátor a aktualizace",
+      "en": "Installer & Updates"
+    },
+    "notes": {
+      "cs": {
+        "new": [
+          "Instalátor v češtině a angličtině.",
+          "Aktualizace se stáhne, ověří a nainstaluje před startem hry.",
+          "Přerušená instalace se při dalším startu sama vrátí."
+        ],
+        "improved": [
+          "Druhé spuštění ukáže už běžící hru."
+        ],
+        "fixed": [],
+        "optimized": []
+      },
+      "en": {
+        "new": [
+          "An installer in Czech and English.",
+          "Updates are downloaded, verified and installed before the game starts.",
+          "An interrupted installation is taken back at the next start."
+        ],
+        "improved": [
+          "A second start brings the running game to the front."
+        ],
+        "fixed": [],
+        "optimized": []
+      }
+    }
+  },
+  {
+    "version": "0.1.0",
+    "date": "2026-12-27",
+    "name": {
+      "cs": "Nový kraj a menu",
+      "en": "World & Interface Overhaul"
+    },
+    "notes": {
+      "cs": {
+        "new": [
+          "Mapa 4 × 3 km s kopci a serpentinami.",
+          "Vesnice Hrádek, EuroOil a Hruška.",
+          "Omezovač rychlosti 20 až 200 km/h."
+        ],
+        "improved": [
+          "Úplně nové menu a nastavení pro myš, klávesnici i gamepad."
+        ],
+        "fixed": [
+          "Pomalejší počítač má na přípravu obrazu dost času."
+        ],
+        "optimized": []
+      },
+      "en": {
+        "new": [
+          "A map of 4 x 3 km with hills and serpentines.",
+          "The village of Hrádek, EuroOil and Hruška.",
+          "Speed limiter, 20 to 200 km/h."
+        ],
+        "improved": [
+          "A new menu and settings for mouse, keyboard and gamepad."
+        ],
+        "fixed": [
+          "A slower computer gets enough time to prepare the picture."
+        ],
+        "optimized": []
+      }
+    }
+  },
+  {
+    "version": "0.0.9",
+    "date": "2026-12-26",
+    "name": {
+      "cs": "Lepší řízení a nárazy",
+      "en": "Driving & Collision Overhaul"
+    },
+    "notes": {
+      "cs": {
+        "new": [
+          "Nastavení řízení: Uvolněný styl nebo Simulace.",
+          "Stabilizace jako ESP skutečného auta."
+        ],
+        "improved": [
+          "Nový Albert podle skutečných prodejen.",
+          "Parkoviště přesně navazují na silnice."
+        ],
+        "fixed": [
+          "Auto ve vyšší rychlosti opět zatáčí.",
+          "Svodidla auto zastaví a nevyhodí ho do vzduchu.",
+          "Ostatní auta po nárazu netlačí dál."
+        ],
+        "optimized": []
+      },
+      "en": {
+        "new": [
+          "Steering settings: Relaxed or Simulation.",
+          "Stability help like the ESP of a real car."
+        ],
+        "improved": [
+          "A new Albert after real stores.",
+          "Car parks follow the edges of the roads."
+        ],
+        "fixed": [
+          "The car turns at higher speeds again.",
+          "Guard rails hold the car instead of throwing it up.",
+          "Other cars stop pushing after a collision."
+        ],
+        "optimized": []
+      }
+    }
+  },
+  {
+    "version": "0.0.8",
+    "date": "2026-12-26",
+    "name": {
+      "cs": "Podpora grafik Intel",
+      "en": "Intel GPU Compatibility"
+    },
+    "notes": {
+      "cs": {
+        "new": [
+          "DirectX 12 jako druhá možnost vedle Vulkanu.",
+          "Nejnižší grafika Ultra Low pro slabší počítače.",
+          "Nouzový režim a záznam o startu a pádech."
+        ],
+        "improved": [],
+        "fixed": [
+          "Hra se spustí i na starších grafikách Intel."
+        ],
+        "optimized": []
+      },
+      "en": {
+        "new": [
+          "DirectX 12 as the second choice beside Vulkan.",
+          "Preset Ultra Low for weaker computers.",
+          "Safe mode and logs of the start and of crashes."
+        ],
+        "improved": [],
+        "fixed": [
+          "The game starts with older Intel graphics as well."
+        ],
+        "optimized": []
+      }
+    }
+  },
+  {
+    "version": "0.0.7",
+    "date": "2026-12-25",
+    "name": {
+      "cs": "Skutečné značky",
+      "en": "Real Brands & Regional Expansion"
+    },
+    "notes": {
+      "cs": {
+        "new": [
+          "17 poboček skutečných firem, například Kaufland, PENNY, Albert a McDonald’s.",
+          "Obec Kamenice a železnice s přejezdy.",
+          "Obchodní a průmyslová zóna Javorova.",
+          "Gamepady a volanty."
+        ],
+        "improved": [
+          "Nové modely ostatních aut.",
+          "Souvislá svodidla a širší křižovatky."
+        ],
+        "fixed": [
+          "Obraz neblikne černě při změně počasí.",
+          "Auta nezůstávají stát uprostřed křižovatky."
+        ],
+        "optimized": [
+          "Bez krátkých záseků 40 až 70 ms."
+        ]
+      },
+      "en": {
+        "new": [
+          "17 outlets of real companies, such as Kaufland, PENNY, Albert and McDonald's.",
+          "The village of Kamenice and a railway with crossings.",
+          "Retail and industrial zone of Javorov.",
+          "Gamepads and steering wheels."
+        ],
+        "improved": [
+          "New models of the other cars.",
+          "Continuous guard rails and wider junctions."
+        ],
+        "fixed": [
+          "The picture no longer flashes black when the weather changes.",
+          "Cars no longer stop for good in a junction."
+        ],
+        "optimized": [
+          "No more short jerks of 40 to 70 ms."
+        ]
+      }
+    }
+  },
+  {
+    "version": "0.0.6",
+    "date": "2026-12-25",
+    "name": {
+      "cs": "Den, noc a počasí",
+      "en": "Dynamic World & Visual Overhaul"
+    },
+    "notes": {
+      "cs": {
+        "new": [
+          "Denní doba se sluncem, měsícem a hvězdami.",
+          "Déšť, mlha, oblačno a mokré silnice.",
+          "Vesnice Lesná a dva rybníky.",
+          "Náhodný cíl navigace."
+        ],
+        "improved": [
+          "Vzdálené stromy a domy vypadají jako zblízka."
+        ],
+        "fixed": [
+          "Zadní část vozu už nevlaje po rychlé zatáčce."
+        ],
+        "optimized": [
+          "Existují jen objekty blízko hráče, takže obraz méně cuká."
+        ]
+      },
+      "en": {
+        "new": [
+          "Time of day with sun, moon and stars.",
+          "Rain, fog, clouds and wet roads.",
+          "The village of Lesná and two ponds.",
+          "Random destination of the navigation."
+        ],
+        "improved": [
+          "Distant trees and houses look like the near ones."
+        ],
+        "fixed": [
+          "The rear of the car no longer swings after a fast turn."
+        ],
+        "optimized": [
+          "Only objects near the player exist, so there are fewer jerks."
+        ]
+      }
+    }
+  },
+  {
+    "version": "0.0.5",
+    "date": "2026-12-25",
+    "name": {
+      "cs": "Živé silnice",
+      "en": "Living Roads & City Realism"
+    },
+    "notes": {
+      "cs": {
+        "new": [
+          "Ostatní auta, která dodržují pravidla.",
+          "Práce na silnici, kyvadlová doprava a uzavírky.",
+          "Centrum Javorova, sídliště a průmyslová zóna.",
+          "Seznam míst na mapě s filtry."
+        ],
+        "improved": [
+          "Každý povrch má vlastní fyziku.",
+          "Navigace se vyhýbá uzavírkám."
+        ],
+        "fixed": [],
+        "optimized": []
+      },
+      "en": {
+        "new": [
+          "Other cars that follow the rules.",
+          "Road works, alternating traffic and closures.",
+          "Centre of Javorov, a housing estate and an industrial zone.",
+          "List of places on the map with filters."
+        ],
+        "improved": [
+          "Every surface has its own physics.",
+          "The navigation avoids closures."
+        ],
+        "fixed": [],
+        "optimized": []
+      }
+    }
+  },
+  {
+    "version": "0.0.4",
+    "date": "2026-12-25",
+    "name": {
+      "cs": "Větší svět",
+      "en": "Living World Expansion"
+    },
+    "notes": {
+      "cs": {
+        "new": [
+          "Mapa 2 × 2 km s řekou Javorovou a mosty.",
+          "Město Javorov s kruhovým objezdem a obchody.",
+          "Velká mapa a navigace po silnicích.",
+          "Sedm povrchů s vlastní přilnavostí a zvukem."
+        ],
+        "improved": [
+          "Hustší stromy, křoví a tráva."
+        ],
+        "fixed": [],
+        "optimized": []
+      },
+      "en": {
+        "new": [
+          "A map of 2 x 2 km with the river Javorová and bridges.",
+          "The town of Javorov with a roundabout and shops.",
+          "Big map and navigation along the roads.",
+          "Seven surfaces with their own grip and sound."
+        ],
+        "improved": [
+          "Denser trees, bushes and grass."
+        ],
+        "fixed": [],
+        "optimized": []
+      }
+    }
+  },
+  {
+    "version": "0.0.3",
+    "date": "2026-12-25",
+    "name": {
+      "cs": "Nová jízda a vzhled",
+      "en": "Driving & Visual Overhaul"
+    },
+    "notes": {
+      "cs": {
+        "new": [
+          "Dolany, první vesnice.",
+          "Blinkry, dálková světla, výstražná světla a klakson.",
+          "Kulatá minimapa a nové přístroje.",
+          "Ruční převodovka."
+        ],
+        "improved": [
+          "Propracovanější Octavia.",
+          "Zvuk motoru z nahrávek skutečného TDI.",
+          "Klidnější řízení a lepší tlumení."
+        ],
+        "fixed": [
+          "Stíny už nezůstávají černé."
+        ],
+        "optimized": []
+      },
+      "en": {
+        "new": [
+          "Dolany, the first village.",
+          "Indicators, high beam, hazard lights and a horn.",
+          "Round minimap and new instruments.",
+          "Manual gearbox."
+        ],
+        "improved": [
+          "A more detailed Octavia.",
+          "Engine sound from recordings of a real TDI.",
+          "Calmer steering and better damping."
+        ],
+        "fixed": [
+          "Shadows no longer stay black."
+        ],
+        "optimized": []
+      }
+    }
+  },
+  {
+    "version": "0.0.2",
+    "date": "2026-12-25",
+    "name": {
+      "cs": "První jízda",
+      "en": "First Playable Drive"
+    },
+    "notes": {
+      "cs": {
+        "new": [
+          "Škoda Octavia II 1.9 TDI s vlastní jízdní fyzikou.",
+          "První část mapy s okruhem dlouhým 3,1 km.",
+          "Kamera za vozem, na kapotě a volná.",
+          "Světla, rychloměr, otáčkoměr a návrat na silnici."
+        ],
+        "improved": [],
+        "fixed": [],
+        "optimized": []
+      },
+      "en": {
+        "new": [
+          "Škoda Octavia II 1.9 TDI with its own driving physics.",
+          "The first part of the map with a loop of 3.1 km.",
+          "Chase, bonnet and free camera.",
+          "Lights, instruments and return to the road."
+        ],
+        "improved": [],
+        "fixed": [],
+        "optimized": []
+      }
+    }
+  },
+  {
+    "version": "0.0.1",
+    "date": "2026-12-24",
+    "name": {
+      "cs": "Základy projektu",
+      "en": "Project Foundation"
+    },
+    "notes": {
+      "cs": {
+        "new": [
+          "Nativní hra pro Windows na Vulkanu, v češtině i angličtině.",
+          "Nastavení obrazu, zvuku a kláves.",
+          "Kopcovitý zkušební kousek krajiny a volná kamera."
+        ],
+        "improved": [],
+        "fixed": [],
+        "optimized": []
+      },
+      "en": {
+        "new": [
+          "Native Windows game on Vulkan in Czech and English.",
+          "Settings of picture, sound and keys.",
+          "A hilly test sector and a free camera."
+        ],
+        "improved": [],
+        "fixed": [],
+        "optimized": []
+      }
+    }
+  }
+]

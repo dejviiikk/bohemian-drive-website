@@ -1,0 +1,34 @@
+{
+  "landscape": {
+    "source": "docs/images/0.1.0/landscape.jpg",
+    "version": "0.1.0"
+  },
+  "village": {
+    "source": "docs/images/0.1.0/hradek.jpg",
+    "version": "0.1.0"
+  },
+  "forest": {
+    "source": "docs/images/0.1.3/forest-road.jpg",
+    "version": "0.1.3"
+  },
+  "town": {
+    "source": "docs/images/0.1.3/old-town.jpg",
+    "version": "0.1.3"
+  },
+  "character": {
+    "source": "docs/images/0.1.3/character.jpg",
+    "version": "0.1.3"
+  },
+  "cockpit": {
+    "source": "docs/images/0.1.2/cockpit.jpg",
+    "version": "0.1.2"
+  },
+  "night": {
+    "source": "docs/images/0.0.6/javorov-night.jpg",
+    "version": "0.0.6"
+  },
+  "map": {
+    "source": "docs/images/0.1.0/map.jpg",
+    "version": "0.1.0"
+  }
+}

@@ -1,0 +1,127 @@
+// Owner-approved public news and images only. No game code, binaries or credentials.
+import { execFileSync } from "node:child_process";
+import { mkdir, writeFile, readFile } from "node:fs/promises";
+import { createHash } from "node:crypto";
+import { resolve } from "node:path";
+import config from "../site.config.mjs";
+if (!config.sourceContentApproved)
+  throw new Error("Public content approval is required.");
+function api(path) {
+  return JSON.parse(
+    execFileSync("gh", ["api", path], {
+      encoding: "utf8",
+      maxBuffer: 20 * 1024 * 1024,
+    }),
+  );
+}
+const tree = api(`repos/${config.sourceRepo}/git/trees/main?recursive=1`);
+async function file(path) {
+  const blob = api(
+    `repos/${config.sourceRepo}/contents/${path}?ref=${tree.sha}`,
+  );
+  return Buffer.from(blob.content, "base64");
+}
+await mkdir("content", { recursive: true });
+const news = [];
+for (const entry of tree.tree.filter((x) =>
+  /^assets\/news\/\d+\.\d+\.\d+\.json$/.test(x.path),
+)) {
+  news.push(JSON.parse((await file(entry.path)).toString("utf8")));
+}
+news.sort((a, b) =>
+  b.version.localeCompare(a.version, undefined, { numeric: true }),
+);
+const readme = (await file("README.md")).toString("utf8");
+const version = readme.match(/Current version: ([\d.]+) DEV/)[1];
+if (version !== news[0].version)
+  throw new Error("README and news versions disagree.");
+const region = readme.match(/region of (\d+) x (\d+) km/);
+const paved = readme.match(/([\d.]+) km of paved/);
+const tracks = readme.match(/([\d.]+) km of forest and field roads/);
+const paths = readme.match(/([\d.]+) km of footpaths/);
+if (!region || !paved || !tracks || !paths)
+  throw new Error(
+    "Map statistics need manual review: README structure changed.",
+  );
+// Archive the complete approved changelog, including the 0.0.3 sound hotfix.
+await writeFile("content/CHANGELOG.md", await file("CHANGELOG.md"));
+await writeFile("content/news.json", JSON.stringify(news, null, 2) + "\n");
+await writeFile(
+  "content/source.json",
+  JSON.stringify(
+    {
+      repository: config.sourceRepo,
+      commit: tree.sha,
+      version,
+      checkedAt: new Date().toISOString(),
+      status: "development-prototype",
+      stats: {
+        regionWidthKm: Number(region[1]),
+        regionHeightKm: Number(region[2]),
+        pavedRoadKm: Number(paved[1]),
+        tracksKm: Number(tracks[1]),
+        footpathsKm: Number(paths[1]),
+        cars: 3,
+        tours: 3,
+      },
+      statsSource:
+        "README.md (manually reviewed; review these values when syncing a new source version)",
+      approvedByOwner: "2026-12-28",
+    },
+    null,
+    2,
+  ) + "\n",
+);
+// Pictures retain their original framing and HUD; WebP conversion is a separate asset step.
+const pictures = {
+  landscape: "0.1.0/landscape.jpg",
+  village: "0.1.0/hradek.jpg",
+  forest: "0.1.3/forest-road.jpg",
+  town: "0.1.3/old-town.jpg",
+  character: "0.1.3/character.jpg",
+  cockpit: "0.1.2/cockpit.jpg",
+  night: "0.0.6/javorov-night.jpg",
+  map: "0.1.0/map.jpg",
+};
+await mkdir(".source-cache/images", { recursive: true });
+for (const [name, path] of Object.entries(pictures)) {
+  let bytes = await file(`docs/images/${path}`);
+  if (
+    bytes
+      .toString("utf8")
+      .startsWith("version https://git-lfs.github.com/spec/v1")
+  ) {
+    const localIndex = process.argv.indexOf("--local-images");
+    if (localIndex < 0 || !process.argv[localIndex + 1])
+      throw new Error(
+        "LFS image requires --local-images <game checkout>; run git lfs pull there first.",
+      );
+    const pointer = bytes.toString("utf8");
+    bytes = await readFile(
+      resolve(process.argv[localIndex + 1], "docs/images", path),
+    );
+    if (
+      createHash("sha256").update(bytes).digest("hex") !==
+        pointer.match(/oid sha256:([a-f0-9]+)/)[1] ||
+      bytes.length !== Number(pointer.match(/size (\d+)/)[1])
+    )
+      throw new Error(`Local LFS image differs from pinned source: ${path}`);
+  }
+  await writeFile(`.source-cache/images/${name}.jpg`, bytes);
+}
+await writeFile(
+  "content/images.json",
+  JSON.stringify(
+    Object.fromEntries(
+      Object.entries(pictures).map(([name, path]) => [
+        name,
+        { source: `docs/images/${path}`, version: path.split("/")[0] },
+      ]),
+    ),
+    null,
+    2,
+  ) + "\n",
+);
+console.log(
+  `Imported ${news.length} bilingual news entries at ${tree.sha}; development version ${version}. Review map statistics before publication.`,
+);

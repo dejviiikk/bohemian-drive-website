@@ -1,0 +1,431 @@
+export const copy = {
+  cs: {
+    nav: ["Domů", "O hře", "Stažení", "Novinky", "Podpora"],
+    download: "Stáhnout pro Windows",
+    explore: "Prohlédnout hru",
+    allNews: "Všechny novinky",
+    pending: "Připravujeme veřejnou verzi",
+    dev: "Vývojový prototyp",
+    prototype: "Hra je ve vývoji. Modely a prostředí se budou měnit.",
+    tagline: "Cesta je cíl.",
+    intro:
+      "Prozkoumávej fiktivní český region, projížděj městy, vesnicemi i lesními cestami a objevuj svět vlastním tempem.",
+    homeTitle: "Bohemian Drive — Cesta je cíl.",
+    aboutTitle: "O hře",
+    downloadTitle: "Stažení",
+    newsTitle: "Novinky a changelog",
+    supportTitle: "Podpora",
+    rightsTitle: "Ochranné známky a práva",
+    privacyTitle: "Ochrana soukromí",
+    menu: "Otevřít navigaci",
+    close: "Zavřít",
+    skip: "Přejít na obsah",
+    current: "Aktuální vývojová verze",
+    homeWorld: "Kousek Česka. Vlastní tempo.",
+    worldText:
+      "Z náměstí v Javorově přes Dolany až do kopců nad Hrádkem. Zůstaň na asfaltu, odboč na polní cestu nebo zaparkuj a pokračuj pěšky. Javorovsko je fiktivní region, který poznáš za volantem i mimo něj.",
+    worldLink: "Poznej Javorovsko",
+    gameplay: "Přímo ze hry",
+    gameplayText:
+      "Skutečné záběry z vývojových verzí. Žádné rendery ani ilustrační obrázky.",
+    latest: "Nově na silnicích",
+    latestText: "Co se v Bohemian Drive právě změnilo.",
+    endTitle: "Až bude čas vyrazit.",
+    releaseReady: "Veřejné vydání je připravené.",
+    endText:
+      "Veřejný instalátor ještě není vydaný. Dostupnost i ověřené soubory najdeš na stránce stažení.",
+    endLink: "Informace o vydání",
+    imageNames: {
+      landscape: "Za volantem v kopcovité krajině Javorovska",
+      village: "Průjezd vesnicí Hrádek",
+      forest: "Lesní cesta mezi stromy",
+      town: "Náměstí a historické centrum Javorova",
+      character: "Úprava postavy v hlavní nabídce",
+      cockpit: "Výhled ze sedadla řidiče",
+      night: "Noční Javorov",
+      map: "Mapa fiktivního regionu Javorovsko",
+    },
+    screenshot: "Snímek ze hry",
+    enlarge: "Zvětšit snímek",
+    gallery: "Galerie",
+    aboutLead: "Za volantem i za další zatáčkou.",
+    aboutIntro:
+      "Nezávislý automobilový simulátor pro Windows od vývojáře Dejvax. České prostředí, vlastní trasa a svět, který můžeš prozkoumávat i pěšky.",
+    features: [
+      [
+        "Volná jízda",
+        "Vyber si ze tří vozidel. Jezdi s automatickou nebo manuální převodovkou, sleduj navigaci nebo si najdi vlastní trasu.",
+      ],
+      [
+        "Města a vesnice",
+        "Javorov, Dolany, Lesná, Kamenice a Hrádek. Náměstí, sídliště, obchody i malé návsi jsou propojené jednou silniční sítí.",
+      ],
+      [
+        "Příroda a terén",
+        "Kopce, řeka Javorová, lesy a polní cesty. Asfalt, štěrk, tráva i bláto mají rozdílnou přilnavost. Den, noc, déšť a mlha mění podmínky jízdy.",
+      ],
+      [
+        "Dopravní provoz",
+        "Další auta, chodci, křižovatky a přechody. Práce na silnici, poruchy a uzavírky se mezi jízdami mění.",
+      ],
+      [
+        "Vlastní postava",
+        "Uprav si vzhled, vystup z auta a projdi se městem. Zvol pohled z vlastních očí nebo přes rameno.",
+      ],
+      [
+        "Zakázky a ekonomika",
+        "Přijmi dobrovolnou rozvážku u firmy, vyzvedni zásilku a doruč ji. Odměna v korunách a průběh jízdy se ukládají.",
+      ],
+      [
+        "Tankování",
+        "Sleduj palivo a dojezd. Na čerpací stanici dotankuj zvolený objem nebo plnou nádrž za peníze ze zakázek.",
+      ],
+      [
+        "Turistické výlety",
+        "Tři dobrovolné trasy: do kopců, lesem a kolem Javorova. Navigace vede mezi zastávkami, bez časového limitu a trestů.",
+      ],
+    ],
+    regionTitle: "Javorovsko v číslech",
+    statsLabels: [
+      "rozloha regionu",
+      "asfaltových silnic",
+      "lesních a polních cest",
+      "pěších tras",
+    ],
+    statsNote:
+      "Údaje z dokumentace vývojové verze {version}. Rozloha popisuje hranice regionu, ne záruku průjezdnosti každého místa.",
+    technology:
+      "Vzniká v Rustu a Bevy. Grafika používá Vulkan s náhradním backendem DirectX 12, modely vznikají v Blenderu.",
+    downloadLead: "Další cesta začíná tady.",
+    downloadIntro: "Bohemian Drive pro Windows 10 / 11, 64 bitů.",
+    pendingText:
+      "Veřejný instalátor zatím není k dispozici. Vývojová verze hry existuje, ale její soukromé balíčky zde nenabízíme ke stažení.",
+    releaseVersion: "Veřejná verze",
+    releaseDate: "Datum vydání",
+    installerSize: "Velikost instalátoru",
+    notPublished: "Dosud nevydána",
+    notAvailable: "Zatím není k dispozici",
+    requirements: "Systémové požadavky",
+    requirementsText:
+      "Windows 10 nebo 11 x64. Grafická karta a ovladač s podporou Vulkanu nebo DirectX 12. Ověřené minimální požadavky na procesor, RAM, VRAM a volné místo zatím nejsou zveřejněné.",
+    hardware:
+      "Výkon závisí na sestavení a ovladači. Podporu konkrétní grafické karty, volantu ani gamepadu zatím nelze zaručit. Implementované ovládání přes XInput a volant nebylo ověřeno na skutečném hardwaru.",
+    installTitle: "Jak hru nainstalovat",
+    installSteps: [
+      "Po zveřejnění stáhni instalátor z této stránky a porovnej jeho SHA-256.",
+      "Spusť BohemianDrive-Setup.exe a dokonči instalaci. Nevyžaduje práva správce.",
+      "Spusť hru přes zástupce. Případný přenosný ZIP rozbal do vlastní složky a spusť BohemianDrive.exe.",
+    ],
+    installNote:
+      "Tento postup popisuje připravené balení hry. Ke stažení ho nabídneme až s ověřeným veřejným vydáním.",
+    updatesTitle: "Aktualizace před jízdou",
+    updatesText:
+      "Vývojová verze kontroluje aktualizace při spuštění. Nový balíček stáhne, ověří a nainstaluje před jízdou. Bez připojení se spustí, pokud už neví o novější verzi. Veřejný aktualizační kanál zatím není dostupný.",
+    integrity: "Ověření souborů",
+    integrityPending:
+      "Přesná velikost a SHA-256 se zobrazí až po ověření skutečných veřejných souborů. Žádné kontrolní součty zatím nejsou vydané.",
+    portable: "Přenosný ZIP",
+    bytes: "bajtů",
+    published: "Vydáno",
+    checked: "Ověřeno",
+    publicRelease: "Veřejné vydání",
+    preRelease: "Předběžné vydání",
+    newsLead: "Co je nového v Javorovsku.",
+    newsIntro:
+      "Přehled změn od prvních kilometrů po dnešní vývojovou verzi. Vývojový záznam neznamená veřejně dostupné stažení.",
+    noteGroups: {
+      new: "Přidáno",
+      improved: "Vylepšeno",
+      fixed: "Opraveno",
+      optimized: "Optimalizováno",
+    },
+    fullEntry: "Zobrazit změny",
+    sourceArchive: "Úplný zdrojový changelog (anglicky)",
+    supportLead: "Zpátky na silnici.",
+    supportIntro:
+      "Nejčastější postupy při spuštění a aktualizaci hry. Týkají se současného vývojového prototypu pro Windows.",
+    faqs: [
+      [
+        "Hra se nespustí",
+        "Rozbal celý ZIP, pokud používáš přenosnou verzi. Aktualizuj ovladač grafické karty a zkus Start-Safe-Mode.bat v adresáři hry. První příprava obrazu může na pomalejším počítači trvat až 90 sekund. Pokud se hra ukončí, zkontroluj startup.log a crash.log.",
+      ],
+      [
+        "Problémy s Vulkanem",
+        "Pád při vytváření zařízení může způsobit grafický ovladač. Byl reprodukován na Intel HD Graphics P630. Aktualizuj ovladač a vyzkoušej DirectX 12. Nejde o potvrzení podpory všech starších Intel GPU.",
+      ],
+      [
+        "DirectX 12 fallback",
+        "Hra má náhradní backend DirectX 12 a po pádu Vulkanu se pokusí spustit znovu s jiným backendem. Ručně použij Start-DX12.bat nebo spusť BohemianDrive.exe --dx12. Vulkan lze vynutit parametrem --vulkan; nekombinuj ho s --dx12.",
+      ],
+      [
+        "Safe Mode",
+        "Spusť Start-Safe-Mode.bat nebo BohemianDrive.exe --safe-mode. Nouzové spuštění pomáhá při potížích s grafikou. Nepředstavuje záruku kompatibility nepodporované karty.",
+      ],
+      [
+        "Automatická aktualizace se nedokončí",
+        "Ověř připojení k internetu a možnost zápisu do adresáře hry. Přerušená výměna souborů se při dalším spuštění vrátí zpět. Pokud hra už ví o novější verzi, starší verzi nespustí. Současný distribuční kanál je soukromý; veřejné balíčky zatím nejsou vydané.",
+      ],
+      [
+        "Kde jsou logy a uložená data?",
+        "Výchozí složka je %APPDATA%\\BohemianDrive. startup.log popisuje poslední spuštění, crash.log pády, settings.json nastavení a save.json uloženou jízdu. Snímky obrazovky jsou ve složce screenshots. Před změnami si uloženou jízdu zálohuj.",
+      ],
+    ],
+    reportTitle: "Nenašel jsi řešení?",
+    reportText:
+      "Nahlas problém přes GitHub Issues webu. Uveď verzi hry, verzi Windows, grafickou kartu, ovladač a postup, jak problém zopakovat. Přilož relevantní log bez osobních údajů, uživatelských cest nebo přístupových údajů. GitHub účet je potřeba.",
+    reportLink: "Nahlásit chybu",
+    rightsLead: "Nezávislý projekt. Respekt k právům.",
+    rightsParagraphs: [
+      "Bohemian Drive je nezávislý projekt vývojáře Dejvax. Není oficiálně spojený s výrobci vozidel, obchodními řetězci ani dalšími společnostmi zobrazenými ve hře.",
+      "Názvy, ochranné známky a loga patří příslušným vlastníkům. Jejich přítomnost neznamená souhlas, schválení, partnerství ani sponzorství. Tento web nedeklaruje získání licencí k cizím značkám.",
+      "Vlastníci práv mohou požádat o prověření, úpravu nebo odstranění obsahu. Uveďte dotčený obsah, popis práv a odkaz či snímek místa, kterého se žádost týká.",
+    ],
+    rightsContact: "Kontakt pro vlastníky práv",
+    noEmail:
+      "Kontaktní e-mail pro vlastníky práv zatím není zveřejněný. Žádost lze předat přes GitHub Issues webu. Citlivé dokumenty a osobní údaje do veřejného hlášení nevkládejte.",
+    rightsLink: "Předat žádost přes GitHub",
+    copyright:
+      "Texty, značka Bohemian Drive a herní snímky: © 2026 Dejvax. Všechna práva vyhrazena. Snímky pocházejí ze skutečných vývojových verzí a jsou zveřejněné se souhlasem vývojáře. Licence použitých písem jsou součástí webu.",
+    privacyLead: "Minimum dat, žádná reklama.",
+    privacySections: [
+      [
+        "Co ukládá tento web",
+        "Web nemá účet, formuláře, reklamy, analytické ani marketingové trackery. Nepoužívá cookies. V localStorage prohlížeče ukládá pouze volbu jazyka pod klíčem bd-language. Volba zůstává v prohlížeči a nikam se neposílá.",
+      ],
+      [
+        "Hosting na Cloudflare",
+        "Web je připravený pro Cloudflare Pages. Po nasazení Cloudflare při doručení stránek zpracovává technické údaje, například IP adresu a údaje HTTP požadavku, podle vlastních zásad a nastavení služby. Web nepřidává Cloudflare Web Analytics ani sledovací skripty.",
+      ],
+      [
+        "Externí odkazy a soubory",
+        "Písma a obrázky se načítají ze stejného webu. GitHub kontaktuješ až otevřením externího odkazu nebo stažením hry. Na GitHubu platí jeho zásady soukromí. Samotná hra má vlastní fungování; tento text popisuje pouze web.",
+      ],
+      [
+        "Jak smazat volbu jazyka",
+        "Smaž data tohoto webu v nastavení prohlížeče nebo použij tlačítko níže. Další otevření hlavní stránky pak použije češtinu.",
+      ],
+    ],
+    clearLanguage: "Smazat uloženou volbu jazyka",
+    cleared: "Uložená volba jazyka byla smazána.",
+    footerText: "Nezávislý automobilový simulátor z českého prostředí.",
+    rightsShort: "Ochranné známky a práva",
+    privacyShort: "Soukromí",
+    madeBy: "Hru i její svět tvoří Dejvax.",
+    websiteVersion: "Web 0.0.1",
+  },
+  en: {
+    nav: ["Home", "About", "Download", "News", "Support"],
+    download: "Download for Windows",
+    explore: "Explore the game",
+    allNews: "All updates",
+    pending: "Public version in preparation",
+    dev: "Development prototype",
+    prototype:
+      "The game is in development. Models and environments will change.",
+    tagline: "The journey is the destination.",
+    intro:
+      "Explore a fictional Czech region. Drive through towns, villages and forest roads, and discover the world at your own pace.",
+    homeTitle: "Bohemian Drive — The journey is the destination.",
+    aboutTitle: "About the game",
+    downloadTitle: "Download",
+    newsTitle: "News and changelog",
+    supportTitle: "Support",
+    rightsTitle: "Trademarks and rights",
+    privacyTitle: "Privacy",
+    menu: "Open navigation",
+    close: "Close",
+    skip: "Skip to content",
+    current: "Current development version",
+    homeWorld: "A little bit of Czechia. At your own pace.",
+    worldText:
+      "From the square in Javorov, through Dolany, to the hills above Hrádek. Stay on the asphalt, turn onto a dirt road, or park and continue on foot. Javorovsko is a fictional region to explore behind the wheel and beyond it.",
+    worldLink: "Discover Javorovsko",
+    gameplay: "Straight from the game",
+    gameplayText:
+      "Actual screenshots from development builds. No renders or illustrative images.",
+    latest: "New on these roads",
+    latestText: "The latest changes in Bohemian Drive.",
+    endTitle: "When it is time to set off.",
+    releaseReady: "The public release is ready.",
+    endText:
+      "The public installer has not been released yet. Find availability and verified files on the download page.",
+    endLink: "Release information",
+    imageNames: {
+      landscape: "Driving through the hills of Javorovsko",
+      village: "Driving through the village of Hrádek",
+      forest: "A forest road between the trees",
+      town: "The square and old town of Javorov",
+      character: "Character customisation in the main menu",
+      cockpit: "The view from the driver’s seat",
+      night: "Javorov at night",
+      map: "Map of the fictional Javorovsko region",
+    },
+    screenshot: "In-game screenshot",
+    enlarge: "Enlarge screenshot",
+    gallery: "Gallery",
+    aboutLead: "Behind the wheel. Beyond the next bend.",
+    aboutIntro:
+      "An independent driving simulator for Windows by Dejvax. A Czech setting, your own route, and a world you can also explore on foot.",
+    features: [
+      [
+        "Free driving",
+        "Choose from three vehicles. Use automatic or manual transmission, follow navigation or take your own route.",
+      ],
+      [
+        "Towns and villages",
+        "Javorov, Dolany, Lesná, Kamenice and Hrádek. Town squares, housing estates, shops and village greens connected by one road network.",
+      ],
+      [
+        "Nature and terrain",
+        "Hills, the Javorová river, forests and dirt roads. Asphalt, gravel, grass and mud have different grip. Day, night, rain and fog change driving conditions.",
+      ],
+      [
+        "Traffic",
+        "Other cars, pedestrians, junctions and crossings. Road works, breakdowns and closures change between drives.",
+      ],
+      [
+        "Your character",
+        "Customise your appearance, leave the car and walk around town. Switch between first-person and over-the-shoulder views.",
+      ],
+      [
+        "Jobs and economy",
+        "Accept an optional delivery at a company, collect the shipment and deliver it. Your earnings in Czech crowns and drive progress are saved.",
+      ],
+      [
+        "Refuelling",
+        "Keep an eye on fuel and range. Buy a chosen amount or a full tank at petrol stations, using money earned from jobs.",
+      ],
+      [
+        "Leisure trips",
+        "Three optional routes: into the hills, through the forest and around Javorov. Navigation takes you between stops, with no time limit or penalties.",
+      ],
+    ],
+    regionTitle: "Javorovsko in numbers",
+    statsLabels: [
+      "region area",
+      "paved roads",
+      "forest and field roads",
+      "footpaths",
+    ],
+    statsNote:
+      "From the documentation for development version {version}. Area describes the region’s boundaries, not a guarantee that every location can be driven through.",
+    technology:
+      "Built with Rust and Bevy. Graphics use Vulkan with a DirectX 12 fallback; models are made in Blender.",
+    downloadLead: "Your next drive starts here.",
+    downloadIntro: "Bohemian Drive for Windows 10 / 11, 64 bit.",
+    pendingText:
+      "A public installer is not available yet. The game has a development version, but its private packages are not offered for download here.",
+    releaseVersion: "Public version",
+    releaseDate: "Release date",
+    installerSize: "Installer size",
+    notPublished: "Not released yet",
+    notAvailable: "Not available yet",
+    requirements: "System requirements",
+    requirementsText:
+      "Windows 10 or 11 x64. A graphics card and driver supporting Vulkan or DirectX 12. Verified minimum CPU, RAM, VRAM and disk space requirements have not been published yet.",
+    hardware:
+      "Performance depends on the build and driver. Compatibility with a particular graphics card, wheel or gamepad is not guaranteed. The implemented XInput and steering wheel controls have not been tested with real hardware.",
+    installTitle: "How to install",
+    installSteps: [
+      "Once released, download the installer from this page and compare its SHA-256.",
+      "Run BohemianDrive-Setup.exe and complete the installation. Administrator rights are not required.",
+      "Launch the game using its shortcut. For an optional portable ZIP, extract it to a folder and run BohemianDrive.exe.",
+    ],
+    installNote:
+      "These steps describe the game’s prepared packaging. Downloads will be offered after a public release has been verified.",
+    updatesTitle: "Updates before you drive",
+    updatesText:
+      "The development version checks for updates on launch. It downloads, verifies and installs a new package before driving. Offline play starts if the game does not already know about a newer version. A public update channel is not available yet.",
+    integrity: "File verification",
+    integrityPending:
+      "Exact sizes and SHA-256 checksums will appear once actual public files are verified. No checksums have been published yet.",
+    portable: "Portable ZIP",
+    bytes: "bytes",
+    published: "Released",
+    checked: "Verified",
+    publicRelease: "Public release",
+    preRelease: "Pre-release",
+    newsLead: "What is new in Javorovsko.",
+    newsIntro:
+      "Changes from the first kilometres to today’s development version. A development entry does not imply a public download is available.",
+    noteGroups: {
+      new: "Added",
+      improved: "Improved",
+      fixed: "Fixed",
+      optimized: "Optimised",
+    },
+    fullEntry: "View changes",
+    sourceArchive: "Complete source changelog (English)",
+    supportLead: "Back on the road.",
+    supportIntro:
+      "Common steps for launching and updating the game. These apply to the current Windows development prototype.",
+    faqs: [
+      [
+        "The game will not start",
+        "If using the portable version, extract the entire ZIP. Update your graphics driver and try Start-Safe-Mode.bat in the game folder. Preparing the first frame can take up to 90 seconds on a slower computer. If the game exits, check startup.log and crash.log.",
+      ],
+      [
+        "Vulkan problems",
+        "A crash while creating the device can be caused by the graphics driver. This was reproduced on Intel HD Graphics P630. Update the driver and try DirectX 12. This is not a confirmation of support for all older Intel GPUs.",
+      ],
+      [
+        "DirectX 12 fallback",
+        "The game includes a DirectX 12 fallback and attempts to relaunch with another backend after a Vulkan crash. To select it manually, use Start-DX12.bat or run BohemianDrive.exe --dx12. Use --vulkan to force Vulkan; do not combine it with --dx12.",
+      ],
+      [
+        "Safe Mode",
+        "Run Start-Safe-Mode.bat or BohemianDrive.exe --safe-mode. Safe Mode helps with graphics problems. It does not guarantee compatibility with an unsupported card.",
+      ],
+      [
+        "An automatic update does not finish",
+        "Check your internet connection and write access to the game folder. An interrupted file replacement is rolled back on the next launch. If the game already knows about a newer version, it will not launch the older one. The current distribution channel is private; public packages have not been released yet.",
+      ],
+      [
+        "Where are logs and saved data?",
+        "The default folder is %APPDATA%\\BohemianDrive. startup.log describes the last launch, crash.log records crashes, settings.json holds settings and save.json holds the saved drive. Screenshots are in the screenshots folder. Back up your saved drive before making changes.",
+      ],
+    ],
+    reportTitle: "Still need help?",
+    reportText:
+      "Report the problem using the website’s GitHub Issues. Include the game version, Windows version, GPU, driver and steps to reproduce it. Attach relevant logs after removing personal data, user paths and credentials. A GitHub account is required.",
+    reportLink: "Report a bug",
+    rightsLead: "An independent project. Respect for rights.",
+    rightsParagraphs: [
+      "Bohemian Drive is an independent project by Dejvax. It has no official affiliation with the vehicle manufacturers, retailers or other companies depicted in the game.",
+      "Names, trademarks and logos belong to their respective owners. Their presence does not imply permission, endorsement, partnership or sponsorship. This website does not claim that third-party trademark licences have been obtained.",
+      "Rights holders may request a review, modification or removal of content. Please identify the content and the rights concerned, and include a link or screenshot showing its location.",
+    ],
+    rightsContact: "Contact for rights holders",
+    noEmail:
+      "A contact email for rights holders has not been published yet. Requests can be submitted through the website’s GitHub Issues. Do not include sensitive documents or personal information in a public issue.",
+    rightsLink: "Submit a request on GitHub",
+    copyright:
+      "Text, the Bohemian Drive brand and in-game screenshots: © 2026 Dejvax. All rights reserved. Screenshots come from actual development builds and are published with the developer’s permission. Font licences are included with the website.",
+    privacyLead: "Minimal data. No advertising.",
+    privacySections: [
+      [
+        "What this website stores",
+        "The website has no accounts, forms, advertising, analytics or marketing trackers. It does not use cookies. It only stores your language preference in browser localStorage under bd-language. This preference stays in your browser and is not transmitted.",
+      ],
+      [
+        "Cloudflare hosting",
+        "The website is prepared for Cloudflare Pages. Once deployed, Cloudflare processes technical data such as IP addresses and HTTP request details to deliver pages, subject to its own policies and service settings. This website does not add Cloudflare Web Analytics or tracking scripts.",
+      ],
+      [
+        "External links and files",
+        "Fonts and images load from this website. GitHub is contacted only when you open an external link or download the game. GitHub’s privacy policies then apply. The game operates separately; this notice only describes the website.",
+      ],
+      [
+        "How to remove your language preference",
+        "Clear this website’s data in your browser settings or use the button below. The next visit to the main page will then use Czech.",
+      ],
+    ],
+    clearLanguage: "Clear saved language preference",
+    cleared: "Your saved language preference has been cleared.",
+    footerText: "An independent driving simulator set in Czechia.",
+    rightsShort: "Trademarks and rights",
+    privacyShort: "Privacy",
+    madeBy: "Game and world created by Dejvax.",
+    websiteVersion: "Website 0.0.1",
+  },
+};
