@@ -1,4 +1,4 @@
-// Website 0.0.3: presentation copy, separate from the game's imported news.
+// Website presentation copy, separate from the game's imported news.
 export const editorial = {
   cs: {
     summary:
@@ -6,6 +6,9 @@ export const editorial = {
     freeWindows: "Zdarma pro Windows 10 / 11",
     downloadShort: "Stáhnout hru",
     mobilePlatform: "Hra běží na počítači s Windows, ne na telefonu.",
+    regionQuestion: "Je Javorovsko skutečná oblast?",
+    regionText:
+      "Bohemian Drive se odehrává v jedné smyšlené české oblasti Javorovsko. Města, vesnice a krajina jsou inspirovány Českem; nejde o mapu skutečných míst.",
     cityHeading: "Javorov a cesty kolem něj.",
     cityIntro:
       "Staré Město, sídliště Na Stráni i nové domy Za Parkem. Z města je to jen pár zatáček do Dolan, Lesné, Kamenice nebo Hrádku.",
@@ -54,7 +57,7 @@ export const editorial = {
       ],
       [
         "Vydej se na První cestu",
-        "Spusť hru přes zástupce. V 0.1.11 můžeš zkusit nepovinnou úvodní projížďku Javorovem. Kdykoli ji můžeš ukončit.",
+        "Spusť hru přes zástupce a zkus nepovinnou úvodní projížďku Javorovem. Kdykoli ji můžeš ukončit.",
       ],
     ],
     zipHelp:
@@ -91,6 +94,9 @@ export const editorial = {
     freeWindows: "Free for Windows 10 / 11",
     downloadShort: "Download the game",
     mobilePlatform: "The game runs on a Windows PC, not on a phone.",
+    regionQuestion: "Is Javorovsko a real region?",
+    regionText:
+      "Bohemian Drive takes place in one fictional Czech region, Javorovsko. Its towns, villages and countryside are inspired by Czechia; this is not a map of real places.",
     cityHeading: "Javorov and the roads around it.",
     cityIntro:
       "The Old Town, Na Stráni estate and new houses in Za Parkem. A few bends take you out of town towards Dolany, Lesná, Kamenice or Hrádek.",
@@ -142,7 +148,7 @@ export const editorial = {
       ],
       [
         "Try First journey",
-        "Launch the game using its shortcut. Version 0.1.11 includes an optional introduction drive through Javorov. You can leave it at any time.",
+        "Launch the game using its shortcut and try the optional introduction drive through Javorov. You can leave it at any time.",
       ],
     ],
     zipHelp:

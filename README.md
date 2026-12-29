@@ -1,4 +1,4 @@
-# Bohemian Drive — Official Website 0.0.3
+# Bohemian Drive — Official Website 0.0.4
 
 Oficiální web hry od Dejvax. Čeština i angličtina, 14 statických stránek, skutečné herní screenshoty a novinky z ověřeného zdrojového commitu. Nová obrazová kompozice, oranžový akcent a tmavý režim jako výchozí s volitelným světlým motivem. TypeScript + Vite, bez backendu, trackerů, cookies a GitHub Actions.
 
@@ -44,10 +44,10 @@ Pokud je jméno volné, vznikne **https://bohemian-drive.pages.dev** bez registr
 
 ## Obsah a vydání
 
-- Hra: **0.1.11 DEV**, vzdálená větev `main`, commit `61c7319264233656c1391cce9354e52f8f721151`. Místní nepushnutý obsah se nepoužívá.
-- Dvacet jedna novinek pochází z `assets/news`; celý changelog včetně hotfixu 0.0.3 je přiložený. Statistiky mapy jsou automaticky načtené z README hry: 12 km², 37,1 km asfaltu, 15,8 km lesních/polních cest, 2,5 km pěších tras a 189 budov Javorova.
+- Hra: **0.1.12 DEV**, vzdálená větev `main`, commit `553e38d430faa71be76ea94327d155f39efe5d0b`. Místní nepushnutý obsah se nepoužívá.
+- Dvacet dva novinek pochází z `assets/news`; celý changelog včetně hotfixu 0.0.3 je přiložený. Statistiky mapy jsou automaticky načtené z README hry: 12 km², 37,1 km asfaltu, 15,8 km lesních/polních cest, 2,5 km pěších tras a 189 budov Javorova.
 - Osm autentických screenshotů, u každého skutečná verze. Vlastník schválil jejich zveřejnění 28. 12. 2026. Zdrojový kód hry se nekopíruje.
-- Instalátor a ZIP 0.1.11 jsou anonymně stažené a ověřené proti přesné velikosti a SHA-256 z GitHub Releases. Vlastník výslovně potvrdil vyřešená práva a povolil tlačítka pro tag `v0.1.11` dne 28. 12. 2026. Web nepřidává tvrzení o licencích konkrétních firem.
+- Instalátor a ZIP 0.1.12 jsou anonymně stažené a ověřené proti přesné velikosti a SHA-256 z GitHub Releases. Schválení přímých odkazů se řídí přesným tagem v `downloadRightsApproval`; technické ověření jej nemění. Web nepřidává tvrzení o licencích konkrétních firem.
 
 Aktualizace obsahu probíhá lokálně u vývojáře a následným commitem:
 
@@ -70,6 +70,14 @@ Open Graph používá přibalený obrázek `/images/og.jpg` (1200 × 630), přip
 Podrobné postupy, zdroje, pravidla ověřování a struktura jsou v [docs/MAINTENANCE.md](docs/MAINTENANCE.md).
 
 © 2026 Dejvax. Všechna práva vyhrazena. Cizí ochranné známky patří příslušným vlastníkům; jejich souhlas ani sponzorství se nedeklarují. Písma Manrope a Barlow Condensed jsou distribuována s přiloženými SIL OFL licencemi.
+
+## Web 0.0.4 — Our Fictional Region
+
+Domovská stránka a FAQ v češtině i angličtině vysvětlují, že Javorovsko je jedna smyšlená česká oblast, nikoli mapa skutečných míst. Vzhled 0.0.3 zůstává zachovaný. Na telefonu je stávající blok stažení nad hlavním herním záběrem, s tlačítkem přes celou šířku a dostupnými informacemi o vydání. Hra zůstává určená pro Windows.
+
+Obsah a oba veřejné balíčky jsou synchronizované s 0.1.12 DEV. Schválení nového tagu se nepřenáší automaticky; bez něj vede úvodní tlačítko na informace o stažení a přímé odkazy zůstávají uzamčené. Autentická srovnání v `docs/images/0.1.12` hry mají doložený původ, ale jejich zveřejnění na webu vyžaduje samostatné potvrzení vlastníka. Nejsou nahrazována ilustracemi ani staršími nesouvisejícími záběry.
+
+Ověření této verze je v [docs/QA-0.0.4.md](docs/QA-0.0.4.md).
 
 ## Web 0.0.3 — Visual Overhaul & Player Support
 

@@ -221,7 +221,7 @@ export const copy = {
     rightsShort: "Ochranné známky a práva",
     privacyShort: "Soukromí",
     madeBy: "Hru i její svět tvoří Dejvax.",
-    websiteVersion: "Web 0.0.3",
+    websiteVersion: "Web 0.0.4",
   },
   en: {
     nav: ["Home", "About", "Download", "News", "Support"],
@@ -446,6 +446,6 @@ export const copy = {
     rightsShort: "Trademarks and rights",
     privacyShort: "Privacy",
     madeBy: "Game and world created by Dejvax.",
-    websiteVersion: "Website 0.0.3",
+    websiteVersion: "Website 0.0.4",
   },
 };
