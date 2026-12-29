@@ -9,28 +9,28 @@ export const editorial = {
     regionQuestion: "Je Javorovsko skutečná oblast?",
     regionText:
       "Bohemian Drive se odehrává v jedné smyšlené české oblasti Javorovsko. Města, vesnice a krajina jsou inspirovány Českem; nejde o mapu skutečných míst.",
-    comparisonTitle: "Oprava obrazu: před a po.",
-    comparisonIntro:
-      "Vlevo 0.1.11 DEV, vpravo 0.1.12 DEV. Skutečné záběry ze hry se stejnou kamerou, časem, počasím a nastavením grafiky.",
-    comparisonConditions:
-      "1920 × 1080, střední stíny a efekty, Vulkan, Quadro M2200. Snímky byly pouze oříznuty, zmenšeny a označeny ve zdrojové dokumentaci. Statický snímek neukazuje plynulost změn za jízdy.",
-    comparisonMore: "Další dvě srovnání: vzdálené křoviny a noční silnice",
-    comparisonOriginal: "Původní JPG",
-    comparisonLabels: {
-      garage: "Vrata lakovny v Javorově — oprava překrývajících se ploch, 11:00.",
-      "night-forest": "Lesní cesta — viditelnější struktura korun stromů v noci, 22:30.",
-      lod: "Křoviny u řeky ze vzdálenosti 155 metrů, 11:00.",
-      "night-road": "Silnice III/3521 — stromy podél silnice v noci, 22:30.",
+    brandsQuestion: "Jsou auta a firmy ve hře skutečné?",
+    brandsText:
+      "Ne. Od verze 0.2.0 jsou všechny firmy, automobilky i auta vymyšlené pro tuto hru. Uložená jízda ze starší verze zůstane: auto dostane nové jméno a podobu, peníze, kilometry i objevená místa se nemění.",
+    lineupTitle: "Dvě automobilky, které jinde nenajdeš.",
+    lineupIntro:
+      "Dravan a Karvela existují jen v Javorovsku. Každé z pěti aut má vlastní motor, zvuk, převodovku a poháněná kola.",
+    lineup: {
+      raroh: "Rodinný kombík s naftovým motorem.",
+      postolka: "Malé auto do města i na okresky.",
+      nerio: "Hatchback, který rád vytáčí motor.",
+      lunak: "Liftback z konce devadesátých let. Střešní okno se otevírá klávesou N.",
+      bresna: "Terénní kombík na polní cesty.",
     },
     cityHeading: "Javorov a cesty kolem něj.",
     cityIntro:
-      "Staré Město, sídliště Na Stráni i nové domy Za Parkem. Z města je to jen pár zatáček do Dolan, Lesné, Kamenice nebo Hrádku.",
+      "Staré Město, sídliště Na Stráni i nové domy Za Parkem. Z města je to jen pár zatáček do Dolan, Lesné, Kamenice nebo Hrádku a kousek dál do Úpice.",
     countryHeading: "Z asfaltu mezi stromy.",
     countryIntro:
       "Lesní cesty, pole, kopce a údolí Javorové. Změní se povrch, počasí i světlo. Kam pojedeš dál, je na tobě.",
     drivingHeading: "Vyber si auto. Vydej se po svém.",
     carsText:
-      "Škoda Octavia II, Škoda Fabia II a Ford Focus. Automatická i manuální převodovka, pohled ze sedadla řidiče a možnost kdykoli vystoupit.",
+      "Pět aut dvou smyšlených automobilek, Dravan a Karvela. Automatická i manuální převodovka, pohled ze sedadla řidiče a možnost kdykoli vystoupit.",
     activities: [
       ["Volná jízda", "Vlastní trasa, navigace nebo jen další odbočka."],
       ["Práce a tankování", "Rozvážej zásilky, vydělej koruny a doplň palivo."],
@@ -43,7 +43,7 @@ export const editorial = {
     mediaIntro:
       "Krátká ukázka ze hry. Další videa a záběry z vývoje najdeš na oficiálních profilech.",
     watchVideo: "Přehrát na YouTube",
-    videoImageNote: "Doprovodný snímek ze hry, verze 0.1.0 DEV.",
+    videoImageNote: "Doprovodný snímek ze hry, verze 0.2.0 DEV. Není z tohoto videa.",
     socialDescriptions: {
       youtube: "Herní videa",
       instagram: "Obrázky a záběry",
@@ -110,28 +110,28 @@ export const editorial = {
     regionQuestion: "Is Javorovsko a real region?",
     regionText:
       "Bohemian Drive takes place in one fictional Czech region, Javorovsko. Its towns, villages and countryside are inspired by Czechia; this is not a map of real places.",
-    comparisonTitle: "Visual fixes: before and after.",
-    comparisonIntro:
-      "Left: 0.1.11 DEV. Right: 0.1.12 DEV. Actual gameplay captures with the same camera, time, weather and graphics settings.",
-    comparisonConditions:
-      "1920 × 1080, medium shadows and effects, Vulkan, Quadro M2200. The source documentation only crops, scales and labels these captures. A still image cannot show how smoothly things change while driving.",
-    comparisonMore: "Two more comparisons: distant bushes and the road at night",
-    comparisonOriginal: "Original JPG",
-    comparisonLabels: {
-      garage: "Paint shop gate in Javorov — overlapping surfaces fixed, 11:00.",
-      "night-forest": "Forest road — more visible tree foliage at night, 22:30.",
-      lod: "Bushes by the river, viewed from 155 metres, 11:00.",
-      "night-road": "Road III/3521 — roadside trees at night, 22:30.",
+    brandsQuestion: "Are the cars and companies real?",
+    brandsText:
+      "No. Since version 0.2.0 every company, car maker and car is invented for this game. A drive saved in an older version stays: the car gets a new name and look, while money, kilometres and discovered places do not change.",
+    lineupTitle: "Two car makers you will not find elsewhere.",
+    lineupIntro:
+      "Dravan and Karvela exist only in Javorovsko. Each of the five cars has its own engine, sound, gearbox and driven wheels.",
+    lineup: {
+      raroh: "A family estate with a diesel engine.",
+      postolka: "A small car for the town and country roads.",
+      nerio: "A hatchback that likes high revs.",
+      lunak: "A liftback of the late nineties. The N key opens its sunroof.",
+      bresna: "An off-road estate for field roads.",
     },
     cityHeading: "Javorov and the roads around it.",
     cityIntro:
-      "The Old Town, Na Stráni estate and new houses in Za Parkem. A few bends take you out of town towards Dolany, Lesná, Kamenice or Hrádek.",
+      "The Old Town, Na Stráni estate and new houses in Za Parkem. A few bends take you out of town towards Dolany, Lesná, Kamenice or Hrádek, and a little further to Úpice.",
     countryHeading: "From asphalt to forest roads.",
     countryIntro:
       "Forest tracks, fields, hills and the Javorová valley. The road surface, weather and light change along the way. Where you go next is up to you.",
     drivingHeading: "Choose a car. Take your own route.",
     carsText:
-      "Škoda Octavia II, Škoda Fabia II and Ford Focus. Automatic or manual transmission, a view from the driver’s seat, and the freedom to get out.",
+      "Five cars of two invented makers, Dravan and Karvela. Automatic or manual transmission, a view from the driver’s seat, and the freedom to get out.",
     activities: [
       ["Free driving", "Your own route, navigation or just the next turn."],
       [
@@ -147,7 +147,7 @@ export const editorial = {
     mediaIntro:
       "A short look at the game. Find more videos and development footage on the official profiles.",
     watchVideo: "Watch on YouTube",
-    videoImageNote: "Accompanying in-game screenshot, version 0.1.0 DEV.",
+    videoImageNote: "Accompanying in-game screenshot, version 0.2.0 DEV. It is not from this video.",
     socialDescriptions: {
       youtube: "Gameplay videos",
       instagram: "Screenshots and footage",

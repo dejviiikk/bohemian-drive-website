@@ -1,4 +1,4 @@
-# Bohemian Drive — Official Website 0.0.4
+# Bohemian Drive — Official Website 0.0.5
 
 Oficiální web hry od Dejvax. Čeština i angličtina, 14 statických stránek, skutečné herní screenshoty a novinky z ověřeného zdrojového commitu. Nová obrazová kompozice, oranžový akcent a tmavý režim jako výchozí s volitelným světlým motivem. TypeScript + Vite, bez backendu, trackerů, cookies a GitHub Actions.
 
@@ -44,10 +44,10 @@ Pokud je jméno volné, vznikne **https://bohemian-drive.pages.dev** bez registr
 
 ## Obsah a vydání
 
-- Hra: **0.1.12 DEV**, vzdálená větev `main`, commit `553e38d430faa71be76ea94327d155f39efe5d0b`. Místní nepushnutý obsah se nepoužívá.
-- Dvacet dva novinek pochází z `assets/news`; celý changelog včetně hotfixu 0.0.3 je přiložený. Statistiky mapy jsou automaticky načtené z README hry: 12 km², 37,1 km asfaltu, 15,8 km lesních/polních cest, 2,5 km pěších tras a 189 budov Javorova.
-- Osm autentických screenshotů, u každého skutečná verze. Vlastník schválil jejich zveřejnění 28. 12. 2026. Zdrojový kód hry se nekopíruje.
-- Instalátor a ZIP 0.1.12 jsou anonymně stažené a ověřené proti přesné velikosti a SHA-256 z GitHub Releases. Schválení přímých odkazů se řídí přesným tagem v `downloadRightsApproval`; technické ověření jej nemění. Web nepřidává tvrzení o licencích konkrétních firem.
+- Hra: **0.2.0 DEV**, vzdálená větev `main`, commit `c5160864411d6a6e3fc1e2ec84ee9b3bd462cc95`. Místní nepushnutý obsah se nepoužívá.
+- Novinky (23 verzí) pocházejí z `assets/news`. Statistiky mapy jsou automaticky načtené z README hry: 5 × 3 km, 47,7 km asfaltu, 20,2 km lesních/polních cest, 2,9 km pěších tras a 211 budov Javorova.
+- Sedmnáct autentických snímků z verze 0.2.0, původ je v `content/images.json`. Zdrojový kód hry se nekopíruje.
+- Instalátor a ZIP 0.2.0 jsou anonymně stažené a ověřené proti přesné velikosti a SHA-256 z GitHub Releases. Schválení přímých odkazů se řídí přesným tagem v `downloadRightsApproval`; technické ověření jej nemění. Web nepřidává tvrzení o licencích konkrétních firem.
 
 Aktualizace obsahu probíhá lokálně u vývojáře a následným commitem:
 
@@ -75,9 +75,9 @@ Podrobné postupy, zdroje, pravidla ověřování a struktura jsou v [docs/MAINT
 
 Domovská stránka a FAQ v češtině i angličtině vysvětlují, že Javorovsko je jedna smyšlená česká oblast, nikoli mapa skutečných míst. Vzhled 0.0.3 zůstává zachovaný. Na telefonu je stávající blok stažení nad hlavním herním záběrem, s tlačítkem přes celou šířku a dostupnými informacemi o vydání. Hra zůstává určená pro Windows.
 
-Obsah a oba veřejné balíčky jsou synchronizované s 0.1.12 DEV. Vlastník dne 29. 12. 2026 výslovně schválil tag `v0.1.12` a přímé odkazy na instalátor i ZIP. Schválení se dál omezuje na tento přesný tag a nepřenáší se automaticky na další vydání.
+Obsah a oba veřejné balíčky jsou synchronizované s 0.2.0 DEV. Vlastník dne 29. 12. 2026 výslovně schválil tag `v0.2.0` a přímé odkazy na instalátor i ZIP. Schválení se dál omezuje na tento přesný tag a nepřenáší se automaticky na další vydání.
 
-Domovská stránka obsahuje čtyři schválená autentická srovnání z `docs/images/0.1.12` hry: vrata lakovny, noční les, vzdálené křoviny a noční silnici. První dvě jsou přímo viditelná, další dvě lze rozbalit. Vlevo je 0.1.11, vpravo 0.1.12; české i anglické popisky vysvětlují podmínky pořízení. Původní JPG se publikují beze změny a lze je zvětšit. Původ, rozměry a SHA-256 jsou v `content/comparisons.json`; build kontroluje shodu všech čtyř souborů s ověřenými originály.
+Domovská stránka ukazuje pět vlastních aut hry (Dravan Raroh, Poštolka a Luňák, Karvela Nerio a Bresna). Všechny snímky jsou z verze 0.2.0 a pocházejí z `docs/images/0.2.0` hry; původ je v `content/images.json`. Starší snímky a srovnání, na kterých byly skutečné značky, web od verze 0.0.5 neobsahuje. Novinky verzí novějších než veřejné vydání jsou označené „Zatím nevydáno“.
 
 Ověření této verze je v [docs/QA-0.0.4.md](docs/QA-0.0.4.md).
 

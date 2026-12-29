@@ -97,32 +97,20 @@ try {
     await page.goto(base + home);
     await page.locator(".front-release-link").click();
     assert.ok(page.url().endsWith(download));
-    await page.goto(base + home + "#graphics-comparison");
-    const comparisons = page.locator(".comparison-photo");
-    assert.equal(await comparisons.count(), 4);
-    assert.equal(await page.locator(".comparison-photo:visible").count(), 2);
-    assert.ok((await page.locator(".front-comparisons").innerText()).includes(editorial[lang].comparisonIntro));
-    const firstComparison = comparisons.first().locator("button");
-    await firstComparison.click();
+    await page.goto(base + support);
+    await page.locator(".brands-faq summary").click();
+    assert.equal(await page.locator(".brands-faq p").textContent(), editorial[lang].brandsText);
+    await page.goto(base + home + "#cars");
+    const cars = page.locator(".lineup-car");
+    assert.equal(await cars.count(), 5);
+    const first = cars.first().locator("button");
+    await first.click();
     assert.ok(await page.locator("dialog").isVisible());
     await page.locator("dialog img").evaluate(image => image.decode());
-    assert.equal(await page.locator("dialog img").getAttribute("src"), "/images/comparison-garage.jpg");
+    assert.equal(await page.locator("dialog img").getAttribute("src"), "/images/raroh.webp");
     await page.keyboard.press("Escape");
-    assert.ok(await firstComparison.evaluate(element => element === document.activeElement));
-    await page.locator(".comparison-more summary").click();
-    assert.equal(await page.locator(".comparison-photo:visible").count(), 4);
-    await comparisons.locator("img").evaluateAll(async images => {
-      for (const image of images) {
-        image.loading = "eager";
-        await image.decode();
-        assertImageDimensions(image);
-      }
-      function assertImageDimensions(image) {
-        if (image.naturalWidth !== Number(image.getAttribute("width")) || image.naturalHeight !== Number(image.getAttribute("height")))
-          throw new Error(`Comparison dimensions changed: ${image.src}`);
-      }
-    });
-    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `Expanded comparisons overflow: ${lang}`);
+    assert.ok(await first.evaluate(element => element === document.activeElement));
+    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `Cars overflow: ${lang}`);
   }
   await page.goto(base + "/");
   await page.locator('[data-scene="night"]').click();
@@ -132,7 +120,7 @@ try {
   );
   assert.equal(
     await page.locator("[data-scene-caption]").textContent(),
-    "0.0.6 DEV",
+    "0.2.0 DEV",
   );
   await page.locator(".front-scene-image").evaluate((img) => img.decode());
   assert.ok(
@@ -147,7 +135,7 @@ try {
   );
   await browser.close();
   console.log(
-    "PASS: 14 pages at 320px, diagnostics, separate contacts, verified video, release-gated CTA; CZ/EN region home and FAQ, mobile download, release links, four authentic comparisons, expand/collapse, full-resolution lightbox and focus return.",
+    "PASS: 14 pages at 320px, diagnostics, separate contacts, verified video, release-gated CTA; CZ/EN region home and FAQ, mobile download, release links, five cars, question about brands, lightbox and focus return.",
   );
 } finally {
   await browser.close();
