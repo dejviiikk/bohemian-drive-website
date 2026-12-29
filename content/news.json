@@ -1,5 +1,37 @@
 [
   {
+    "version": "0.2.1",
+    "date": "2026-12-29",
+    "name": {
+      "cs": "Šichta",
+      "en": "Shifts"
+    },
+    "notes": {
+      "cs": {
+        "new": [
+          "Zakázky se vracejí: zaplacenou zásilku můžeš po jiné zakázce vézt znovu za 60 % odměny. Dopisy do Lesné platí pokaždé stejně."
+        ],
+        "improved": [
+          "Nové zakázky jsou v nabídce první. U opakované vidíš slovo znovu a částku, kterou opravdu dostaneš.",
+          "Uložená jízda pokračuje: peníze i hotové zakázky zůstávají."
+        ],
+        "fixed": [],
+        "optimized": []
+      },
+      "en": {
+        "new": [
+          "Jobs come back: after another job you can drive a paid delivery again for 60 % of the reward. Letters to Lesná pay the same every time."
+        ],
+        "improved": [
+          "New jobs are offered first. A repeated one shows the word again and the money you really get.",
+          "Your saved drive goes on: money and finished jobs stay."
+        ],
+        "fixed": [],
+        "optimized": []
+      }
+    }
+  },
+  {
     "version": "0.2.0",
     "date": "2026-12-29",
     "name": {
