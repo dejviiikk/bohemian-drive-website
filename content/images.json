@@ -1,70 +1,87 @@
 {
   "landscape": {
-    "source": "docs/images/0.2.0/landscape.jpg",
-    "version": "0.2.0"
+    "source": "assets/textures/loading_1.jpg",
+    "version": "0.2.2",
+    "commit": "63af992651d4dbc982f600fb02f6616a85436a4f"
   },
   "village": {
-    "source": "docs/images/0.2.0/village.jpg",
-    "version": "0.2.0"
+    "source": "assets/textures/loading_4.jpg",
+    "version": "0.2.2",
+    "commit": "63af992651d4dbc982f600fb02f6616a85436a4f"
   },
   "forest": {
     "source": "docs/images/0.2.0/forest.jpg",
-    "version": "0.2.0"
+    "version": "0.2.0",
+    "commit": "63af992651d4dbc982f600fb02f6616a85436a4f"
   },
   "town": {
-    "source": "docs/images/0.2.0/town.jpg",
-    "version": "0.2.0"
+    "source": "assets/textures/loading_2.jpg",
+    "version": "0.2.2",
+    "commit": "63af992651d4dbc982f600fb02f6616a85436a4f"
   },
   "character": {
     "source": "docs/images/0.2.0/character.jpg",
-    "version": "0.2.0"
+    "version": "0.2.0",
+    "commit": "63af992651d4dbc982f600fb02f6616a85436a4f"
   },
   "cockpit": {
     "source": "docs/images/0.2.0/cockpit.jpg",
-    "version": "0.2.0"
+    "version": "0.2.0",
+    "commit": "63af992651d4dbc982f600fb02f6616a85436a4f"
   },
   "night": {
     "source": "docs/images/0.2.0/night.jpg",
-    "version": "0.2.0"
+    "version": "0.2.0",
+    "commit": "63af992651d4dbc982f600fb02f6616a85436a4f"
   },
   "map": {
     "source": "docs/images/0.2.0/map.jpg",
-    "version": "0.2.0"
+    "version": "0.2.0",
+    "commit": "63af992651d4dbc982f600fb02f6616a85436a4f"
   },
   "upice": {
     "source": "docs/images/0.2.0/upice.jpg",
-    "version": "0.2.0"
+    "version": "0.2.0",
+    "commit": "63af992651d4dbc982f600fb02f6616a85436a4f"
   },
   "service": {
     "source": "docs/images/0.2.0/service.jpg",
-    "version": "0.2.0"
+    "version": "0.2.0",
+    "commit": "63af992651d4dbc982f600fb02f6616a85436a4f"
   },
   "shop": {
     "source": "docs/images/0.2.0/shop.jpg",
-    "version": "0.2.0"
+    "version": "0.2.0",
+    "commit": "63af992651d4dbc982f600fb02f6616a85436a4f"
   },
   "motorway": {
     "source": "docs/images/0.2.0/motorway.jpg",
-    "version": "0.2.0"
+    "version": "0.2.0",
+    "commit": "63af992651d4dbc982f600fb02f6616a85436a4f"
   },
   "raroh": {
     "source": "docs/images/0.2.0/raroh.jpg",
-    "version": "0.2.0"
+    "version": "0.2.0",
+    "commit": "63af992651d4dbc982f600fb02f6616a85436a4f"
   },
   "postolka": {
     "source": "docs/images/0.2.0/postolka.jpg",
-    "version": "0.2.0"
+    "version": "0.2.0",
+    "commit": "63af992651d4dbc982f600fb02f6616a85436a4f"
   },
   "nerio": {
     "source": "docs/images/0.2.0/nerio.jpg",
-    "version": "0.2.0"
+    "version": "0.2.0",
+    "commit": "63af992651d4dbc982f600fb02f6616a85436a4f"
   },
   "lunak": {
-    "source": "docs/images/0.2.0/lunak.jpg",
-    "version": "0.2.0"
+    "source": "assets/textures/loading_3.jpg",
+    "version": "0.2.2",
+    "commit": "63af992651d4dbc982f600fb02f6616a85436a4f"
   },
   "bresna": {
     "source": "docs/images/0.2.0/bresna.jpg",
-    "version": "0.2.0"
+    "version": "0.2.0",
+    "commit": "63af992651d4dbc982f600fb02f6616a85436a4f"
   }
 }

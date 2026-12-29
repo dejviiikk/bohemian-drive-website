@@ -4,6 +4,7 @@ import { mkdir, writeFile } from "node:fs/promises";
 import assert from "node:assert/strict";
 import { downloadsEnabled } from "../scripts/release-policy.mjs";
 import config from "../site.config.mjs";
+import { copy } from "../content/copy.mjs";
 import { readFile } from "node:fs/promises";
 const release = JSON.parse(await readFile("public/release.json", "utf8"));
 const base = process.env.TEST_URL || "http://127.0.0.1:4173";
@@ -64,6 +65,17 @@ try {
         await page.locator("main").innerText(),
         `Content exists: ${path}`,
       );
+      if (["/podpora/", "/en/support/"].includes(path)) {
+        const lang = path.startsWith("/en/") ? "en" : "cs";
+        for (const [question, answer, destination] of copy[lang].faqs.slice(-5)) {
+          const faq = page.locator("details.faq").filter({ has: page.locator("summary", { hasText: question }) });
+          assert.equal(await faq.count(), 1, `Unique FAQ: ${question}`);
+          await faq.locator("summary").click();
+          assert.ok(await faq.locator("p").isVisible());
+          assert.ok((await faq.locator("p").innerText()).includes(answer));
+          if (destination) assert.equal(await faq.locator("a").getAttribute("href"), config.gameIssuesUrl);
+        }
+      }
       const results = await new AxeBuilder({ page })
         .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"])
         .analyze();

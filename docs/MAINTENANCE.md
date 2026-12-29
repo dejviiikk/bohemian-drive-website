@@ -1,4 +1,4 @@
-# Bohemian Drive — Official Website 0.0.6
+# Bohemian Drive — Official Website 0.0.7
 
 Oficiální statický web hry od Dejvax. Čeština a angličtina, 14 předgenerovaných stránek, TypeScript a Vite. Bez backendu, analytiky, cookies a GitHub Actions. Cloudflare Pages je propojené s GitHubem. Push do main spouští automatické produkční nasazení; jeho výsledek se ověřuje přes Cloudflare Pages check v GitHubu a veřejný web.
 
@@ -44,12 +44,12 @@ Alternativa Workers Static Assets: použij tentýž `dist/` jako assets director
 
 ## Co je skutečně ověřené
 
-- Snapshot hry a jeho commit jsou v `content/source.json`. Web 0.0.6 navazuje na sloučenou verzi webu 0.0.5; po samostatném schválení `v0.2.1` byly novinky a metadata aktualizovány z ověřeného vzdáleného commitu hry. Snímky zůstávají z 0.2.0 a mají uvedenou skutečnou verzi.
+- Snapshot hry a jeho commit jsou v `content/source.json`. Web 0.0.7 navazuje na web 0.0.6; novinky a metadata odpovídají veřejné hře 0.2.2. Čtyři nové snímky jsou z 0.2.2, zbývající z 0.2.0; každý má uvedenou skutečnou verzi.
 - Novinky pochází přímo z dvojjazyčných `assets/news/*.json`. Úplný changelog hry se nezveřejňuje, protože ve starších verzích jmenuje skutečné značky.
 - Mapa a obsah jsou ověřené proti README/changelogu, nikoli odhadnuté z obrázků. Neuvádíme neověřený výkon ani smyšlené minimální HW požadavky.
-- Všech 17 screenshotů je z verze 0.2.0 a z `docs/images/0.2.0`. Verze je uvedená u každého snímku. Převod WebP mění pouze kompresi a rozlišení.
+- Čtyři ze 17 screenshotů pocházejí z `assets/textures/loading_1.jpg` až `loading_4.jpg` verze 0.2.2. Třináct snímků zůstává z `docs/images/0.2.0`. Verze je uvedená u každého snímku. Převod WebP mění pouze kompresi a rozlišení.
 - Vlastník dne 28. 12. 2026 schválil zveřejnění vybraných screenshotů a informací ze soukromého repozitáře. Zdrojový kód hry se nekopíruje.
-- Veřejný repozitář `bohemian-drive-downloads` obsahuje ověřené vydání 0.2.1. SHA-256 a velikosti jsou v `public/release.json`. Soukromé release se nepoužívají. Vlastník výslovně schválil přímé odkazy pro `v0.2.1` dne 29. 12. 2026. Potvrzení v `site.config.mjs` platí pouze pro tento tag.
+- Veřejný repozitář `bohemian-drive-downloads` obsahuje ověřené vydání 0.2.2. SHA-256 a velikosti jsou v `public/release.json`. Soukromé release se nepoužívají. Vlastník výslovně schválil přímé odkazy pro `v0.2.2` dne 29. 12. 2026. Potvrzení v `site.config.mjs` platí pouze pro tento tag.
 
 ## Synchronizace novinek při aktualizaci hry
 
@@ -61,7 +61,7 @@ npm test
 npm run build
 ```
 
-`sync:content` vyžaduje místní přihlášení GitHub CLI `gh` s přístupem ke hře. Načítá jeden konkrétní commit vzdálené větve `main` a pouze schválené novinky a vybrané obrázky. Běžná synchronizace nemění schválené obrázky. Pro změnu obrázků použij `npm run sync:content -- --images --local-images C:/cesta/k/bohemian-drive` a potom `python scripts/optimize-images.py`. Obrázky v LFS čte z místní hry a ověřuje jejich SHA-256 a velikost proti LFS pointeru daného commitu; předtím ve hře proveď `git lfs pull`. Nenačítá místní nepushnuté novinky. Nic z místního přihlášení se neukládá na web.
+`sync:content` vyžaduje místní přihlášení GitHub CLI `gh` s přístupem ke hře. Načítá jeden konkrétní commit vzdálené větve `main` a pouze schválené novinky a vybrané obrázky. Běžná synchronizace nemění schválené obrázky. Pro změnu obrázků použij `npm run sync:content -- --images --local-images C:/cesta/k/bohemian-drive --image-ref 63af992651d4dbc982f600fb02f6616a85436a4f` a potom převeď změněné snímky stejným nastavením jako v `scripts/optimize-images.py` (WebP 86, náhled do 640 × 360 při kvalitě 82). Při výměně jen části snímků převáděj pouze tyto soubory; ostatní obrázky včetně `og.jpg` ponech. Celý skript regeneruje také Open Graph. `--image-ref` připíná obrazové podklady ke commitu z `VERSION.txt` vydaného ZIPu; bez parametru se použije ověřený commit obsahu. Obrázky v LFS čte z místní hry a ověřuje jejich SHA-256 a velikost proti LFS pointeru daného commitu; předtím ve hře proveď `git lfs pull`. Nenačítá místní nepushnuté novinky. Nic z místního přihlášení se neukládá na web.
 
 Před zveřejněním nové verze zkontroluj ručně statistiky v `content/source.json`, popisy funkcí, podporu a případnou změnu chování aktualizací v `content/copy.mjs`. Záměrně se nepokoušíme odvozovat právní souhlasy a HW podporu automaticky. Obrazový pipeline potřebuje Python a Pillow (`python -m pip install Pillow`); běžný Cloudflare build je nepotřebuje. Písma jsou již přibalená včetně OFL licencí; `scripts/fetch-fonts.py` slouží pouze k jejich opětovnému získání.
 

@@ -36,8 +36,8 @@ export const copy = {
       "Veřejný instalátor ještě není vydaný. Dostupnost i ověřené soubory najdeš na stránce stažení.",
     endLink: "Informace o vydání",
     imageNames: {
-      landscape: "Dravan Raroh na silnici Javorovskem",
-      village: "Náves v Luby",
+      landscape: "Dravan Luňák na silnici Javorovskem",
+      village: "Obec v Javorovsku",
       forest: "Lesní cesta mezi stromy",
       town: "Historické centrum Javorova",
       character: "Úprava postavy ve studiu",
@@ -199,6 +199,11 @@ export const copy = {
         "Kde jsou logy a uložená data?",
         "Výchozí složka je %APPDATA%\\BohemianDrive. startup.log popisuje poslední spuštění, crash.log pády, settings.json nastavení a save.json uloženou jízdu. Snímky obrazovky jsou ve složce screenshots. Před změnami si uloženou jízdu zálohuj.",
       ],
+      ["Je to na mobil?", "Ne. Bohemian Drive je nyní jen pro Windows PC."],
+      ["Funguje volant?", "Hra podporuje volant, pedály a řadicí páku. Se skutečným volantem ale nebyla testována a nemá silovou odezvu (force feedback)."],
+      ["Je hra na Steamu nebo v prohlížeči?", "Ne. Hru si stáhneš z tohoto webu a spustíš ve Windows."],
+      ["Kolik hra stojí?", "Současná vývojová verze je zdarma."],
+      ["Kde nahlásit chybu?", "Herní chybu nahlas přes formulář v GitHub Issues. Přilož verzi hry a postup, jak chybu zopakovat.", "gameIssuesUrl"],
     ],
     reportTitle: "Nenašel jsi řešení?",
     reportText:
@@ -242,7 +247,7 @@ export const copy = {
     rightsShort: "Ochranné známky a práva",
     privacyShort: "Soukromí",
     madeBy: "Hru i její svět tvoří Dejvax.",
-    websiteVersion: "Web 0.0.6",
+    websiteVersion: "Web 0.0.7",
   },
   en: {
     nav: ["Home", "About", "Download", "News", "Support"],
@@ -282,8 +287,8 @@ export const copy = {
       "The public installer has not been released yet. Find availability and verified files on the download page.",
     endLink: "Release information",
     imageNames: {
-      landscape: "Dravan Raroh on a road of Javorovsko",
-      village: "The village green of Luby",
+      landscape: "Dravan Luňák on a road of Javorovsko",
+      village: "A village in Javorovsko",
       forest: "A forest road between the trees",
       town: "The old town of Javorov",
       character: "Changing the character in the studio",
@@ -445,6 +450,11 @@ export const copy = {
         "Where are logs and saved data?",
         "The default folder is %APPDATA%\\BohemianDrive. startup.log describes the last launch, crash.log records crashes, settings.json holds settings and save.json holds the saved drive. Screenshots are in the screenshots folder. Back up your saved drive before making changes.",
       ],
+      ["Is it available on mobile?", "No. Bohemian Drive is currently only available for Windows PCs."],
+      ["Does it support a steering wheel?", "The game supports a steering wheel, pedals and a gear lever. It has not been tested with a real wheel and has no force feedback."],
+      ["Is the game on Steam or playable in a browser?", "No. Download the game from this website and run it on Windows."],
+      ["How much does the game cost?", "The current development version is free."],
+      ["Where can I report a bug?", "Report game bugs using the GitHub Issues form. Include the game version and steps to reproduce the bug.", "gameIssuesUrl"],
     ],
     reportTitle: "Still need help?",
     reportText:
@@ -488,6 +498,6 @@ export const copy = {
     rightsShort: "Trademarks and rights",
     privacyShort: "Privacy",
     madeBy: "Game and world created by Dejvax.",
-    websiteVersion: "Website 0.0.6",
+    websiteVersion: "Website 0.0.7",
   },
 };

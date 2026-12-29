@@ -1,5 +1,43 @@
 [
   {
+    "version": "0.2.2",
+    "date": "2026-12-29",
+    "name": {
+      "cs": "Opravy z komentářů",
+      "en": "Fixes from the Comments"
+    },
+    "notes": {
+      "cs": {
+        "new": [],
+        "improved": [
+          "Panel zakázky říká, co máš udělat: pěšky tě pošle pro auto a u firmy nebo příjemce řekne, že máš zastavit.",
+          "Když místo zásilky jen projedeš, navigace tě k němu zase dovede."
+        ],
+        "fixed": [
+          "Ostatní auta už nemizí před očima. Zaseknuté nebo přebytečné auto zmizí jen daleko od tebe a mimo záběr.",
+          "Zadní sedačky Luňáku a Poštolky už neprocházejí zadním sklem, ani u aut v dopravě.",
+          "Garážová vrata už z dálky neproblikávají.",
+          "Fotky na načítací obrazovce jsou ostré, ne rozpixelované."
+        ],
+        "optimized": []
+      },
+      "en": {
+        "new": [],
+        "improved": [
+          "The panel of a job says what to do: on foot it sends you for your car, and at the company or the receiver it tells you to stop.",
+          "When you only drive past the place of a parcel, the navigation leads you back to it."
+        ],
+        "fixed": [
+          "Other cars no longer vanish before your eyes. One that is stuck or too many disappears only far away and out of the picture.",
+          "The rear seats of the Luňák and the Poštolka no longer reach through the rear window, in the other cars as well.",
+          "Garage doors no longer flicker from a distance.",
+          "The pictures of the loading screen are sharp instead of pixelated."
+        ],
+        "optimized": []
+      }
+    }
+  },
+  {
     "version": "0.2.1",
     "date": "2026-12-29",
     "name": {
