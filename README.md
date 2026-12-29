@@ -1,4 +1,4 @@
-# Bohemian Drive — Official Website 0.0.6
+# Bohemian Drive — Official Website 0.0.7
 
 Oficiální web hry od Dejvax. Čeština i angličtina, 14 statických stránek, skutečné herní screenshoty a novinky z ověřeného zdrojového commitu. Nová obrazová kompozice, oranžový akcent a tmavý režim jako výchozí s volitelným světlým motivem. TypeScript + Vite, bez backendu, trackerů, cookies a GitHub Actions.
 
@@ -44,10 +44,10 @@ Pokud je jméno volné, vznikne **https://bohemian-drive.pages.dev** bez registr
 
 ## Obsah a vydání
 
-- Hra: **0.2.1 DEV**, vzdálená větev `main`, commit `b0b30b71c39597c21958792f947c69670201f721`. Místní nepushnutý obsah se nepoužívá.
-- Novinky (24 verzí) pocházejí z `assets/news`. Statistiky mapy jsou automaticky načtené z README hry: 5 × 3 km, 47,7 km asfaltu, 20,2 km lesních/polních cest, 2,9 km pěších tras a 211 budov Javorova.
-- Sedmnáct autentických snímků z verze 0.2.0, původ je v `content/images.json`. Zdrojový kód hry se nekopíruje.
-- Instalátor a ZIP 0.2.1 jsou anonymně stažené a ověřené proti přesné velikosti a SHA-256 z GitHub Releases. Vlastník dne 29. 12. 2026 výslovně schválil přímé odkazy pro `v0.2.1`. Schválení v `downloadRightsApproval` platí pouze pro tento tag; technické ověření jej nemění.
+- Hra: **0.2.2 DEV**, vzdálená větev `main`, commit `4d14ea45ad3260a00332881cc8b4f6963a8f3682`. Místní nepushnutý obsah se nepoužívá.
+- Novinky (25 verzí) pocházejí z `assets/news`. Statistiky mapy jsou automaticky načtené z README hry: 5 × 3 km, 47,7 km asfaltu, 20,2 km lesních/polních cest, 2,9 km pěších tras a 211 budov Javorova.
+- Sedmnáct autentických snímků: čtyři nové z 0.2.2 (úvodní jízda Luňákem, město, obec a Luňák), třináct původních z 0.2.0. Každý snímek uvádí svou verzi; původ a zdrojový commit jsou v `content/images.json`. Zdrojový kód hry se nekopíruje.
+- Instalátor a ZIP 0.2.2 jsou anonymně stažené a ověřené proti přesné velikosti a SHA-256 z GitHub Releases. Vlastník dne 29. 12. 2026 výslovně schválil přímé odkazy pro `v0.2.2`. Schválení v `downloadRightsApproval` platí pouze pro tento tag; technické ověření jej nemění.
 
 Aktualizace obsahu probíhá lokálně u vývojáře a následným commitem:
 
@@ -70,6 +70,12 @@ Open Graph používá přibalený obrázek `/images/og.jpg` (1200 × 630), přip
 Podrobné postupy, zdroje, pravidla ověřování a struktura jsou v [docs/MAINTENANCE.md](docs/MAINTENANCE.md).
 
 © 2026 Dejvax. Všechna práva vyhrazena. Cizí ochranné známky patří příslušným vlastníkům; jejich souhlas ani sponzorství se nedeklarují. Písma Manrope a Barlow Condensed jsou distribuována s přiloženými SIL OFL licencemi.
+
+## Web 0.0.7 — FAQ a snímky 0.2.2
+
+Podpora v češtině i angličtině odpovídá na mobilní hraní, volant, Steam a prohlížeč, cenu a hlášení chyby. Novinky pocházejí výhradně z `assets/news`; metadata a přímé odkazy odpovídají vydání 0.2.2 DEV „Opravy z komentářů“ / „Fixes from the Comments“ z 29. 12. 2026. Čtyři nové fotografie `assets/textures/loading_1.jpg` až `loading_4.jpg` jsou ověřené proti LFS pointerům commitu `63af992651d4dbc982f600fb02f6616a85436a4f`, uvedeného ve vydaném ZIPu. Ostatní snímky a Open Graph zůstávají z 0.2.0.
+
+Ověření a omezení: [docs/QA-0.0.7.md](docs/QA-0.0.7.md).
 
 ## Web 0.0.6 — Odkaz z telefonu do počítače
 

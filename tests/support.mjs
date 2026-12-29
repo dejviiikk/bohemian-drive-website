@@ -58,7 +58,7 @@ try {
   );
   assert.equal(
     await page.locator(`a[href="${config.gameIssuesUrl}"]`).count(),
-    1,
+    2, // Existing report action and the new bug-report FAQ link.
   );
   await page.goto(base + "/");
   assert.ok(

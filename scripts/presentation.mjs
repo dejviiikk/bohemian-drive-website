@@ -110,10 +110,10 @@ export function supportPage(ctx) {
   return `${pageHead(c.supportTitle, c.supportLead, c.supportIntro)}<div class="wrap support-guide"><nav class="help-index" aria-label="${c.supportTitle}">${["install", "launch", "diagnostics", "report"].map((id, i) => link("#" + id, c.helpNav[i])).join("")}</nav><div class="help-content">
     <section id="install" class="help-section"><h2>${c.installHelpTitle}</h2><ol class="guide-steps">${c.installHelp.map(([title, text]) => `<li><h3>${title}</h3><p>${text}</p></li>`).join("")}</ol>${link(r.download, c.download, "button primary")}<p class="help-note">${c.zipHelp}</p><h3>${c.updatesTitle}</h3><p>${c.updatesHelp}</p></section>
     <section id="launch" class="help-section"><h2>${c.helpNav[1]}</h2><aside class="known-issue"><h3>${c.knownTitle}</h3><p>${c.knownText}</p></aside><div class="faq-list">${c.faqs
-      .slice(0, 5)
+      .filter((_, i) => i !== 5) // Log locations are already covered by diagnostics below.
       .map(
-        ([q, a], i) =>
-          `<details class="faq" ${i === 0 ? "open" : ""}><summary>${q}<span aria-hidden="true">+</span></summary><p>${esc(a)}</p></details>`,
+        ([q, a, destination], i) =>
+          `<details class="faq" ${i === 0 ? "open" : ""}><summary>${esc(q)}<span aria-hidden="true">+</span></summary><p>${esc(a)}${destination === "gameIssuesUrl" ? " " + link(config.gameIssuesUrl, c.reportLink) : ""}</p></details>`,
       )
       .join("")}</div><details class="faq region-faq"><summary>${c.regionQuestion}<span aria-hidden="true">+</span></summary><p>${esc(c.regionText)}</p></details><details class="faq brands-faq"><summary>${c.brandsQuestion}<span aria-hidden="true">+</span></summary><p>${esc(c.brandsText)}</p></details></section>
     <section id="diagnostics" class="help-section"><h2>${c.diagnosticsTitle}</h2><ol class="diagnostic-steps">${c.diagnosticSteps.map((text) => `<li>${esc(text)}</li>`).join("")}</ol><code class="data-path">%APPDATA%\\BohemianDrive</code><p>${c.savesHelp}</p></section>

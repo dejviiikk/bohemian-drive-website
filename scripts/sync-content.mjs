@@ -19,9 +19,9 @@ const refIndex = process.argv.indexOf("--ref");
 const ref = refIndex < 0 ? "main" : process.argv[refIndex + 1];
 const commit = api(`repos/${config.sourceRepo}/commits/${encodeURIComponent(ref)}`).sha;
 const tree = { ...api(`repos/${config.sourceRepo}/git/trees/${commit}?recursive=1`), sha: commit };
-async function file(path) {
+async function file(path, sourceCommit = tree.sha) {
   const blob = api(
-    `repos/${config.sourceRepo}/contents/${path}?ref=${tree.sha}`,
+    `repos/${config.sourceRepo}/contents/${path}?ref=${sourceCommit}`,
   );
   return Buffer.from(blob.content, "base64");
 }
@@ -86,10 +86,10 @@ if (!process.argv.includes("--images")) {
   process.exit(0);
 }
 const pictures = {
-  landscape: "0.2.0/landscape.jpg",
-  village: "0.2.0/village.jpg",
+  landscape: "assets/textures/loading_1.jpg",
+  village: "assets/textures/loading_4.jpg",
   forest: "0.2.0/forest.jpg",
-  town: "0.2.0/town.jpg",
+  town: "assets/textures/loading_2.jpg",
   character: "0.2.0/character.jpg",
   cockpit: "0.2.0/cockpit.jpg",
   night: "0.2.0/night.jpg",
@@ -101,12 +101,18 @@ const pictures = {
   raroh: "0.2.0/raroh.jpg",
   postolka: "0.2.0/postolka.jpg",
   nerio: "0.2.0/nerio.jpg",
-  lunak: "0.2.0/lunak.jpg",
+  lunak: "assets/textures/loading_3.jpg",
   bresna: "0.2.0/bresna.jpg",
 };
+// Pin new loading photographs to the commit recorded in the released ZIP's VERSION.txt.
+const imageRefIndex = process.argv.indexOf("--image-ref");
+const imageCommit = imageRefIndex < 0 ? tree.sha : api(
+  `repos/${config.sourceRepo}/commits/${encodeURIComponent(process.argv[imageRefIndex + 1])}`,
+).sha;
+const pictureSource = (path) => path.startsWith("assets/") ? path : `docs/images/${path}`;
 await mkdir(".source-cache/images", { recursive: true });
 for (const [name, path] of Object.entries(pictures)) {
-  let bytes = await file(`docs/images/${path}`);
+  let bytes = await file(pictureSource(path), imageCommit);
   if (
     bytes
       .toString("utf8")
@@ -119,7 +125,7 @@ for (const [name, path] of Object.entries(pictures)) {
       );
     const pointer = bytes.toString("utf8");
     bytes = await readFile(
-      resolve(process.argv[localIndex + 1], "docs/images", path),
+      resolve(process.argv[localIndex + 1], pictureSource(path)),
     );
     if (
       createHash("sha256").update(bytes).digest("hex") !==
@@ -136,7 +142,7 @@ await writeFile(
     Object.fromEntries(
       Object.entries(pictures).map(([name, path]) => [
         name,
-        { source: `docs/images/${path}`, version: path.split("/")[0] },
+        { source: pictureSource(path), version: path.startsWith("assets/") ? "0.2.2" : path.split("/")[0], commit: imageCommit },
       ]),
     ),
     null,
