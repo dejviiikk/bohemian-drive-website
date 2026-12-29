@@ -140,11 +140,11 @@ export const copy = {
       "Windows 10 nebo 11 x64. Grafická karta a ovladač s podporou Vulkanu nebo DirectX 12. Ověřené minimální požadavky na procesor, RAM, VRAM a volné místo zatím nejsou zveřejněné.",
     hardware:
       "Výkon závisí na sestavení a ovladači. Podporu konkrétní grafické karty, volantu ani gamepadu zatím nelze zaručit. Hra umí volant, pedály se spojkou i řadicí páku a nastavíš v ní rozsah natočení a citlivost. Vyzkoušené je to jen simulovanými signály, ne se skutečným volantem. Silovou odezvu nemá.",
-    installTitle: "Jak hru nainstalovat",
+    installTitle: "Jak hru spustit",
     installSteps: [
-      "Stáhni instalátor z této stránky a porovnej jeho SHA-256.",
-      "Spusť BohemianDrive-Setup.exe a dokonči instalaci. Nevyžaduje práva správce.",
-      "Spusť hru přes zástupce. Případný přenosný ZIP rozbal do vlastní složky a spusť BohemianDrive.exe.",
+      "Na počítači s Windows stáhni instalátor pouze přes oficiální odkaz na této stránce.",
+      "Program není digitálně podepsaný. Pokud Windows zobrazí upozornění, nejprve ověř oficiální zdroj souboru a porovnej SHA-256 níže. Při neshodě soubor nespouštěj.",
+      "Spusť BohemianDrive-Setup.exe, dokonči instalaci a otevři hru přes zástupce. Instalace nevyžaduje práva správce.",
     ],
     installNote:
       "Tento postup popisuje připravené balení hry. Ke stažení ho nabídneme až s ověřeným veřejným vydáním.",
@@ -242,7 +242,7 @@ export const copy = {
     rightsShort: "Ochranné známky a práva",
     privacyShort: "Soukromí",
     madeBy: "Hru i její svět tvoří Dejvax.",
-    websiteVersion: "Web 0.0.5",
+    websiteVersion: "Web 0.0.6",
   },
   en: {
     nav: ["Home", "About", "Download", "News", "Support"],
@@ -386,11 +386,11 @@ export const copy = {
       "Windows 10 or 11 x64. A graphics card and driver supporting Vulkan or DirectX 12. Verified minimum CPU, RAM, VRAM and disk space requirements have not been published yet.",
     hardware:
       "Performance depends on the build and driver. Compatibility with a particular graphics card, wheel or gamepad is not guaranteed. The game supports a wheel, pedals with a clutch and a gear lever, with settings for rotation and response. They were tested only with simulated signals, not with a real wheel. There is no force feedback.",
-    installTitle: "How to install",
+    installTitle: "How to start the game",
     installSteps: [
-      "Download the installer from this page and compare its SHA-256.",
-      "Run BohemianDrive-Setup.exe and complete the installation. Administrator rights are not required.",
-      "Launch the game using its shortcut. For an optional portable ZIP, extract it to a folder and run BohemianDrive.exe.",
+      "On your Windows PC, download the installer using only the official link on this page.",
+      "The program is not digitally signed. If Windows shows a warning, first verify the official source and compare the SHA-256 below. If it does not match, do not run the file.",
+      "Run BohemianDrive-Setup.exe, finish the installation and open the game using its shortcut. Administrator rights are not required.",
     ],
     installNote:
       "These steps describe the game’s prepared packaging. Downloads will be offered after a public release has been verified.",
@@ -488,6 +488,6 @@ export const copy = {
     rightsShort: "Trademarks and rights",
     privacyShort: "Privacy",
     madeBy: "Game and world created by Dejvax.",
-    websiteVersion: "Website 0.0.5",
+    websiteVersion: "Website 0.0.6",
   },
 };

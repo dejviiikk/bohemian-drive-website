@@ -1,4 +1,9 @@
 // Image-led page compositions. Shared navigation, metadata and release checks stay in generate.mjs.
+export function sendToPC({ c, r, config, esc }) {
+  const url = esc(config.siteUrl + r.download);
+  return `<div class="mobile-share" data-send-to-pc data-share-url="${url}" data-share-done="${esc(c.shareDone)}" data-share-cancelled="${esc(c.shareCancelled)}" data-copied="${esc(c.linkCopied)}" data-copy-manually="${esc(c.copyManually)}"><p class="mobile-platform">${c.mobilePlatform}</p><button type="button" class="button primary" data-share-link>${c.sendToPC}</button><button type="button" class="share-copy" data-copy-link>${c.copyLink}</button><p class="share-status" role="status" aria-live="polite" aria-atomic="true"></p><label class="share-manual" hidden>${c.downloadAddress}<input type="url" readonly value="${url}" spellcheck="false" autocomplete="off"></label></div>`;
+}
+
 export function homePage(ctx) {
   const {
     c,
@@ -62,12 +67,14 @@ export function homePage(ctx) {
         };
   const primary =
     canDownload && verifiedInstaller
-      ? link(esc(verifiedInstaller.url), c.download, "button primary")
-      : link(r.download, c.download, "button primary");
+      ? link(esc(verifiedInstaller.url), c.download, "button primary desktop-download")
+      : link(r.download, c.download, "button primary desktop-download");
+  const portable = ctx.verifiedPortable && canDownload
+    ? link(esc(ctx.verifiedPortable.url), c.portable, "mobile-zip") : "";
   const shotNames = ["landscape", "town", "night"];
   return `<section class="hero front-hero">
     <div class="front-scene">${image("landscape", lang, { eager: true, cls: "front-scene-image" })}<div class="front-wordmark"><h1><span>BOHEMIAN</span><span>DRIVE</span></h1></div><div class="front-shot-controls" role="group" aria-label="${t.shots}">${shotNames.map((name, i) => `<button type="button" class="scene-choice" data-scene="${name}" data-scene-alt="${esc(c.imageNames[name])}" data-scene-version="${ctx.images[name].version}" aria-pressed="${i === 0}">${t.shotLabels[i]}</button>`).join("")}</div><p class="front-shot-caption"><span data-scene-caption>${ctx.images.landscape.version} DEV</span> / ${c.screenshot}</p></div>
-    <div class="front-launch wrap"><div><p class="front-tagline">${c.tagline}</p><p class="front-platform">${t.free}</p></div><div class="front-download">${primary}${link(r.download, c.endLink, "front-release-link")}</div></div>
+    <div class="front-launch wrap"><div><p class="front-tagline">${c.tagline}</p><p class="front-platform">${t.free}</p></div><div class="front-download">${sendToPC(ctx)}${primary}${portable}${link(r.download, c.endLink, "front-release-link")}${link(r.download + "#getting-started", c.startLink, "front-start-link")}</div></div>
     <div class="front-release wrap"><span class="hero-status">${release.version.replace(/^v/, "")} DEV</span>${verifiedInstaller ? `<span class="hero-release">${c.published}: ${date(release.publishedAt, lang)} / ${number(verifiedInstaller.size, lang)} ${c.bytes}</span>` : ""}<span>${c.mobilePlatform}</span></div>
   </section>
   <section class="front-intro wrap"><h2>${t.about}</h2><div><p>${c.regionText}</p>${link(r.about, t.see, "text-link")}</div></section>

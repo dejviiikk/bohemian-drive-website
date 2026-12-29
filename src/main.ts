@@ -1,5 +1,6 @@
 export {};
 import "./refresh.css";
+import "./share";
 document.documentElement.classList.add("js");
 const themeButton = document.querySelector<HTMLButtonElement>(".theme-toggle");
 function syncThemeButton() {
