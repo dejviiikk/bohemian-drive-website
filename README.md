@@ -75,7 +75,9 @@ Podrobné postupy, zdroje, pravidla ověřování a struktura jsou v [docs/MAINT
 
 Domovská stránka a FAQ v češtině i angličtině vysvětlují, že Javorovsko je jedna smyšlená česká oblast, nikoli mapa skutečných míst. Vzhled 0.0.3 zůstává zachovaný. Na telefonu je stávající blok stažení nad hlavním herním záběrem, s tlačítkem přes celou šířku a dostupnými informacemi o vydání. Hra zůstává určená pro Windows.
 
-Obsah a oba veřejné balíčky jsou synchronizované s 0.1.12 DEV. Schválení nového tagu se nepřenáší automaticky; bez něj vede úvodní tlačítko na informace o stažení a přímé odkazy zůstávají uzamčené. Autentická srovnání v `docs/images/0.1.12` hry mají doložený původ, ale jejich zveřejnění na webu vyžaduje samostatné potvrzení vlastníka. Nejsou nahrazována ilustracemi ani staršími nesouvisejícími záběry.
+Obsah a oba veřejné balíčky jsou synchronizované s 0.1.12 DEV. Vlastník dne 29. 12. 2026 výslovně schválil tag `v0.1.12` a přímé odkazy na instalátor i ZIP. Schválení se dál omezuje na tento přesný tag a nepřenáší se automaticky na další vydání.
+
+Domovská stránka obsahuje čtyři schválená autentická srovnání z `docs/images/0.1.12` hry: vrata lakovny, noční les, vzdálené křoviny a noční silnici. První dvě jsou přímo viditelná, další dvě lze rozbalit. Vlevo je 0.1.11, vpravo 0.1.12; české i anglické popisky vysvětlují podmínky pořízení. Původní JPG se publikují beze změny a lze je zvětšit. Původ, rozměry a SHA-256 jsou v `content/comparisons.json`; build kontroluje shodu všech čtyř souborů s ověřenými originály.
 
 Ověření této verze je v [docs/QA-0.0.4.md](docs/QA-0.0.4.md).
 

@@ -49,7 +49,8 @@ Alternativa Workers Static Assets: použij tentýž `dist/` jako assets director
 - Mapa a obsah jsou ověřené proti README/changelogu, nikoli odhadnuté z obrázků. Neuvádíme neověřený výkon ani smyšlené minimální HW požadavky.
 - Osm skutečných screenshotů z verzí 0.0.6–0.1.3. Verze je uvedená u každého snímku. Převod WebP mění pouze kompresi a rozlišení; netvoří nový gameplay. Zdrojové cesty jsou v `content/images.json`.
 - Vlastník dne 28. 12. 2026 schválil zveřejnění vybraných screenshotů a informací ze soukromého repozitáře. Zdrojový kód hry se nekopíruje.
-- Veřejný repozitář `bohemian-drive-downloads` obsahuje ověřené vydání 0.1.12. SHA-256 a velikosti jsou v `public/release.json`. Soukromé release se nepoužívají. Přímá tlačítka vyžadují výslovné schválení přesného tagu v `site.config.mjs`; předchozí schválení `v0.1.11` se nepřenáší na nové vydání.
+- Veřejný repozitář `bohemian-drive-downloads` obsahuje ověřené vydání 0.1.12. SHA-256 a velikosti jsou v `public/release.json`. Soukromé release se nepoužívají. Vlastník výslovně schválil přímé odkazy pro `v0.1.12` dne 29. 12. 2026. Potvrzení v `site.config.mjs` platí pouze pro tento tag.
+- Čtyři srovnávací JPG z `docs/images/0.1.12` stejného zdrojového commitu jsou samostatně schválené vlastníkem 29. 12. 2026. `content/comparisons.json` zaznamenává původ, verze, rozměry, velikosti a SHA-256. Místní soubory byly ověřené proti Git LFS pointerům vzdáleného commitu; veřejné kopie jsou beze změny. Build ověřuje jejich otisky. Při další synchronizaci se tyto fotografie nemění automaticky; nová srovnání musí mít doložený původ a schválení.
 
 ## Synchronizace novinek při aktualizaci hry
 
@@ -100,6 +101,7 @@ Součástí webu je CSP pro statické soubory, zákaz vkládání do cizích rá
 
 - `content/copy.mjs`: úplné CZ/EN texty.
 - `content/news.json`, `source.json`, `images.json`, `CHANGELOG.md`: schválené zdrojové podklady.
+- `content/comparisons.json`: schválená srovnání 0.1.11 / 0.1.12 a otisky původních JPG.
 - `scripts/generate.mjs`: statické HTML, SEO, sitemap a robots.
 - `src/style.css`, `src/main.ts`: vzhled a malé progresivní interakce.
 - `public/images`, `public/fonts`: lokální optimalizované obrázky a licencovaná písma.

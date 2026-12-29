@@ -6,6 +6,7 @@ import { editorial } from "../content/editorial.mjs";
 import { homePage, aboutPage, supportPage } from "./presentation.mjs";
 for (const lang of ["cs", "en"]) Object.assign(copy[lang], editorial[lang]);
 const media = JSON.parse(await readFile("content/media.json", "utf8"));
+const comparisons = JSON.parse(await readFile("content/comparisons.json", "utf8"));
 import { validateRelease, downloadsEnabled } from "./release-policy.mjs";
 
 const json = async (path) => JSON.parse(await readFile(path, "utf8"));
@@ -117,6 +118,7 @@ function context(lang) {
     images,
     news,
     media,
+    comparisons,
     socialLinks,
     socialNames,
     config,
