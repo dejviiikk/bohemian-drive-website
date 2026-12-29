@@ -14,7 +14,11 @@ function api(path) {
     }),
   );
 }
-const tree = api(`repos/${config.sourceRepo}/git/trees/main?recursive=1`);
+// A version that is not in main yet is prepared from its branch: --ref <branch>.
+const refIndex = process.argv.indexOf("--ref");
+const ref = refIndex < 0 ? "main" : process.argv[refIndex + 1];
+const commit = api(`repos/${config.sourceRepo}/commits/${encodeURIComponent(ref)}`).sha;
+const tree = { ...api(`repos/${config.sourceRepo}/git/trees/${commit}?recursive=1`), sha: commit };
 async function file(path) {
   const blob = api(
     `repos/${config.sourceRepo}/contents/${path}?ref=${tree.sha}`,
@@ -44,8 +48,7 @@ if (!region || !paved || !tracks || !paths || !buildings)
   throw new Error(
     "Map statistics need manual review: README structure changed.",
   );
-// Archive the complete approved changelog, including the 0.0.3 sound hotfix.
-await writeFile("content/CHANGELOG.md", await file("CHANGELOG.md"));
+// The changelog of the sources names former real companies, so the website shows only the news of the game.
 await writeFile("content/news.json", JSON.stringify(news, null, 2) + "\n");
 await writeFile(
   "content/source.json",
@@ -63,8 +66,8 @@ await writeFile(
         tracksKm: Number(tracks[1]),
         footpathsKm: Number(paths[1]),
         javorovBuildings: Number(buildings[1]),
-        cars: 3,
-        tours: 3,
+        cars: 5,
+        tours: 5,
       },
       statsSource:
         "README.md (manually reviewed; review these values when syncing a new source version)",
@@ -83,14 +86,23 @@ if (!process.argv.includes("--images")) {
   process.exit(0);
 }
 const pictures = {
-  landscape: "0.1.0/landscape.jpg",
-  village: "0.1.0/hradek.jpg",
-  forest: "0.1.3/forest-road.jpg",
-  town: "0.1.3/old-town.jpg",
-  character: "0.1.3/character.jpg",
-  cockpit: "0.1.2/cockpit.jpg",
-  night: "0.0.6/javorov-night.jpg",
-  map: "0.1.0/map.jpg",
+  landscape: "0.2.0/landscape.jpg",
+  village: "0.2.0/village.jpg",
+  forest: "0.2.0/forest.jpg",
+  town: "0.2.0/town.jpg",
+  character: "0.2.0/character.jpg",
+  cockpit: "0.2.0/cockpit.jpg",
+  night: "0.2.0/night.jpg",
+  map: "0.2.0/map.jpg",
+  upice: "0.2.0/upice.jpg",
+  service: "0.2.0/service.jpg",
+  shop: "0.2.0/shop.jpg",
+  motorway: "0.2.0/motorway.jpg",
+  raroh: "0.2.0/raroh.jpg",
+  postolka: "0.2.0/postolka.jpg",
+  nerio: "0.2.0/nerio.jpg",
+  lunak: "0.2.0/lunak.jpg",
+  bresna: "0.2.0/bresna.jpg",
 };
 await mkdir(".source-cache/images", { recursive: true });
 for (const [name, path] of Object.entries(pictures)) {

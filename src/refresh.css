@@ -1,33 +1,24 @@
 /* Compact photographic composition. Shared theme and functional components remain in style.css. */
-.front-comparisons {
+.front-lineup {
   border-bottom: 1px solid var(--line);
 }
-.comparison-list {
+.lineup {
   display: grid;
-  gap: 28px;
+  gap: 32px 28px;
 }
-.comparison-photo .photo-button img {
-  aspect-ratio: auto;
-  height: auto;
+.lineup-car > p {
+  margin-top: 8px;
 }
-.comparison-photo figcaption {
-  flex-wrap: wrap;
-  gap: 6px 20px;
-}
-.comparison-more {
-  margin-block: 28px;
-}
-.comparison-more summary {
-  cursor: pointer;
-  padding-block: 12px;
-  font-size: 13px;
-  font-weight: 650;
-}
-.comparison-more[open] summary {
-  margin-bottom: 16px;
-}
-.front-comparisons > .fine-print {
-  max-width: 90ch;
+@media (min-width: 760px) {
+  .lineup {
+    grid-template-columns: repeat(6, 1fr);
+  }
+  .lineup-car {
+    grid-column: span 2;
+  }
+  .lineup-car:nth-child(-n + 2) {
+    grid-column: span 3;
+  }
 }
 .site-header .main-nav a:hover,
 .site-header .language-switch a:hover {

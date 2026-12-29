@@ -1,5 +1,71 @@
 [
   {
+    "version": "0.2.0",
+    "date": "2026-12-29",
+    "name": {
+      "cs": "Nová identita",
+      "en": "A New Identity"
+    },
+    "notes": {
+      "cs": {
+        "new": [
+          "Vlastní svět značek: 25 firem a dvě automobilky, Dravan a Karvela, vymyšlené jen pro tuto hru. Rozjetá hra, peníze i auto ti zůstanou.",
+          "Dvě nová auta: Dravan Luňák se střešním oknem, které se opravdu otevírá, a malý terénní kombík Karvela Bresna.",
+          "Městečko Úpice s náměstím, sídlištěm a kostelem, vesnice Luby s mlýnským rybníkem a sídliště Nové Luhy v Javorově.",
+          "Dálnice D41 ve stavbě s rozestavěným mostem a jeřábem.",
+          "Haléřovka v Úpici: vejdi dovnitř a nakup, u pokladny sedí Pavel Havlis.",
+          "Servis Momentka: jiná kola, pneumatiky, podvozek, brzdy i výkon motoru. Každý díl je na jízdě znát.",
+          "Řidič má ruce na volantu a otáčí jím. Tvoji postavu je vidět i zvenku přes sklo.",
+          "Zpětná zrcátka ukazují, co je za autem. V Nastavení, Grafika zvolíš vnitřní, všechna, nebo žádné; bez nich hra v pohledu řidiče běží rychleji.",
+          "Fotorežim na klávese Q zastaví svět a nechá tě projít si ho kamerou. Nový pohled mezi sedadly se otáčí dokola.",
+          "Dodávky, náklaďáky, autobusy a traktory v provozu.",
+          "Dvě zakázky a výlet do Úpice a Lubů."
+        ],
+        "improved": [
+          "Každé auto má vlastní motor, zvuk, převodovku a poháněná kola. Smyky se dají chytit a zůstávají po nich stopy.",
+          "Volanty: spojkový pedál, řadicí páka, rozsah natočení i citlivost pedálů.",
+          "Postavu upravuješ ve studiu a máš víc tváří, účesů, oblečení a bot.",
+          "Nová načítací obrazovka se snímky ze hry a radami.",
+          "Blátem se dá vyjet i do kopce, když nepospícháš.",
+          "Autobusy zastavují na zastávkách a chodci se na přechodech nesráží."
+        ],
+        "fixed": [
+          "Ploty na rozích ulic už nebrání v odbočení.",
+          "Texty v nabídce Esc nepřetékají a nepřekrývají se."
+        ],
+        "optimized": []
+      },
+      "en": {
+        "new": [
+          "A world of its own brands: 25 companies and two car makers, Dravan and Karvela, invented only for this game. Your drive, money and car stay.",
+          "Two new cars: the Dravan Luňák with a sunroof that really opens and the small off-road estate Karvela Bresna.",
+          "The town of Úpice with a square, an estate and a church, the village of Luby with a mill pond and the estate Nové Luhy in Javorov.",
+          "The motorway D41 under construction with an unfinished bridge and a crane.",
+          "The discount shop Haléřovka in Úpice: walk in and buy something, Pavel Havlis sits at the till.",
+          "The car service Momentka: other wheels, tyres, suspension, brakes and engine power. You feel every part while driving.",
+          "The driver holds the steering wheel and turns it. Your character can be seen through the glass from outside too.",
+          "Mirrors show what is behind the car. Settings, Graphics offers the inside one, all of them or none; without them the view of the driver runs faster.",
+          "The photo mode on the key Q stops the world and lets you walk through it with a camera. A new view between the seats turns all around.",
+          "Vans, lorries, buses and tractors in the traffic.",
+          "Two jobs and a trip to Úpice and Luby."
+        ],
+        "improved": [
+          "Every car has its own engine, sound, gearbox and driven wheels. Slides can be caught and leave marks.",
+          "Steering wheels: clutch pedal, gear lever, range of rotation and response of the pedals.",
+          "You change your character in a studio and have more faces, hair, clothes and shoes.",
+          "A new loading screen with pictures from the game and hints.",
+          "Mud can be climbed when you take your time.",
+          "Buses stop at their stops and people do not bump into each other at crossings."
+        ],
+        "fixed": [
+          "Fences at street corners no longer block a turning car.",
+          "Texts in the Esc menu no longer overflow or overlap."
+        ],
+        "optimized": []
+      }
+    }
+  },
+  {
     "version": "0.1.12",
     "date": "2026-12-29",
     "name": {
@@ -115,7 +181,7 @@
         "new": [
           "Nová městská čtvrť Javorov – Za Parkem na svahu za městským parkem: ulice Za Parkem, Slunečná a Sadová.",
           "14 rodinných domů se zahradami a 3 bytové domy, chodníky, přechody, osvětlení, dvě parkoviště a autobusová zastávka.",
-          "Prodejna ROSSMANN s vlastní budovou, parkovištěm a cílem pro navigaci.",
+          "Drogerie s vlastní budovou, parkovištěm a cílem pro navigaci.",
           "Dětské hřiště, lavičky, stromy a dvě pěšiny mezi domy."
         ],
         "improved": [
@@ -133,7 +199,7 @@
         "new": [
           "A new quarter, Javorov – Za Parkem, on the slope behind the town park: the streets Za Parkem, Slunečná and Sadová.",
           "14 family houses with gardens and 3 blocks of flats, pavements, crossings, street lamps, two car parks and a bus stop.",
-          "A ROSSMANN drugstore with its own building, car park and navigation goal.",
+          "A drugstore with its own building, car park and navigation goal.",
           "A playground, benches, trees and two footpaths between the houses."
         ],
         "improved": [
@@ -201,8 +267,8 @@
     "notes": {
       "cs": {
         "new": [
-          "Auta spotřebovávají palivo. Octavia, Fabia i Focus mají vlastní nádrž a spotřebu podle motoru a stylu jízdy.",
-          "Na stanicích ORLEN, Shell, OMV, MOL a EuroOil natankuješ: zastav u stojanů, stiskni klávesu pro vystoupení, vyber množství a zaplať.",
+          "Auta spotřebovávají palivo. Každé ze tří aut má vlastní nádrž a spotřebu podle motoru a stylu jízdy.",
+          "Na všech pěti čerpacích stanicích natankuješ: zastav u stojanů, stiskni klávesu pro vystoupení, vyber množství a zaplať.",
           "Ukazatel u rychloměru hlídá nádrž, rezervu a dojezd v kilometrech.",
           "S prázdnou nádrží přivolá klávesa motoru pomoc s kanystrem, i když nemáš peníze.",
           "Každé auto počítá najeté kilometry. Najdeš je v nabídce Moje auto."
@@ -218,8 +284,8 @@
       },
       "en": {
         "new": [
-          "Cars burn fuel. The Octavia, the Fabia and the Focus have their own tank and a consumption that depends on the engine and the style of driving.",
-          "You can refuel at ORLEN, Shell, OMV, MOL and EuroOil: stop at the pumps, press the key for getting out, choose the amount and pay.",
+          "Cars burn fuel. Each of the three cars has its own tank and a consumption that depends on the engine and the style of driving.",
+          "You can refuel at all five petrol stations: stop at the pumps, press the key for getting out, choose the amount and pay.",
           "A gauge at the speedometer shows the tank, the reserve and the range in kilometres.",
           "With an empty tank the key of the engine calls for a can of fuel, even if you have no money.",
           "Every car counts its kilometres. You find them under My car."
@@ -247,7 +313,7 @@
         "new": [
           "Zakázky přijímáš přímo ve světě: přijeď nebo přijď k firmě, prohlédni si nabídku a přijmi ji, nebo odmítni.",
           "Peníze vidíš pořád vpravo nahoře, při jízdě i chůzi. Výdělek se ukáže zeleně, útrata červeně.",
-          "Na benzince EuroOil si u pokladny koupíš espresso, kávu s mlékem nebo cappuccino.",
+          "Na benzince u Hrádku si u pokladny koupíš espresso, kávu s mlékem nebo cappuccino.",
           "Nová zakázka s dopisy z pošty do Lesné se dá jezdit opakovaně."
         ],
         "improved": [
@@ -262,7 +328,7 @@
         "new": [
           "Jobs are accepted in the world: drive or walk to a company, look at its offer and accept or refuse it.",
           "Your money is always in the upper right corner, driving and walking. Income is shown in green, spending in red.",
-          "At the till of the EuroOil station you can buy an espresso, coffee with milk or a cappuccino.",
+          "At the till of the petrol station near Hrádek you can buy an espresso, coffee with milk or a cappuccino.",
           "A new job with letters from the post office to Lesná can be done again and again."
         ],
         "improved": [
@@ -327,7 +393,7 @@
         ],
         "improved": [
           "Chodci obcházejí sloupky, lampy a auta, neprocházejí skrz ně.",
-          "Ford Focus má vpředu i vzadu čitelný znak Ford."
+          "Třetí auto má vpředu i vzadu čitelný znak."
         ],
         "fixed": [],
         "optimized": [
@@ -344,7 +410,7 @@
         ],
         "improved": [
           "People walk around posts, lamps and cars instead of through them.",
-          "The Ford Focus has a readable Ford badge at the front and at the rear."
+          "The third car has a readable badge at the front and at the rear."
         ],
         "fixed": [],
         "optimized": [
@@ -367,12 +433,12 @@
         "new": [
           "Javorov má staré město s náměstím a radnicí, pěší zónu a sídliště Na Stráni.",
           "Po chodnících, náměstích a stezkách chodí lidé, přecházejí silnice a čekají u krajnice.",
-          "BILLA, dm drogerie markt a KFC.",
+          "Supermarket, drogerie a restaurace.",
           "Hlavní nabídka, uložení jízdy a návrat na místo, kde jsi skončil.",
           "Vzhled postavy: obličej, vlasy, oblečení a barvy.",
-          "Garáž: Škoda Fabia II a Ford Focus, lakovna v průmyslové zóně.",
+          "Garáž: další dvě auta, lakovna v průmyslové zóně.",
           "Přes 7 km nových lesních a polních cest a pěších stezek.",
-          "Skákání, plavání, káva v ruce, obsluha na EuroOilu a gesto na klávese O."
+          "Skákání, plavání, káva v ruce, obsluha na čerpací stanici a gesto na klávese O."
         ],
         "improved": [
           "Ostatní řidiči tě bezpečně předjedou a zatroubí, když jim překážíš.",
@@ -395,12 +461,12 @@
         "new": [
           "Javorov has an old town with a square and a town hall, a street without cars and the estate Na Stráni.",
           "People walk on pavements, squares and paths, cross roads and wait at the kerb.",
-          "BILLA, dm drogerie markt and KFC.",
+          "A supermarket, a drugstore and a restaurant.",
           "Main menu, a saved drive and a return to the place where you stopped.",
           "Look of your character: face, hair, clothes and colours.",
-          "Garage: Škoda Fabia II and Ford Focus, a paint shop in the industrial zone.",
+          "Garage: two more cars, a paint shop in the industrial zone.",
           "More than 7 km of new forest and field roads and footpaths.",
-          "Jumping, swimming, coffee in the hand, a clerk at EuroOil and a gesture on the key O."
+          "Jumping, swimming, coffee in the hand, a clerk at the petrol station and a gesture on the key O."
         ],
         "improved": [
           "Other drivers overtake you safely and honk when you are in their way.",
@@ -432,7 +498,7 @@
       "cs": {
         "new": [
           "Z auta se dá vystoupit a chodit po celém kraji.",
-          "Prodejna EuroOil, do které se dá vejít.",
+          "Prodejna čerpací stanice, do které se dá vejít.",
           "Kabina Octavie a pohled z místa řidiče.",
           "Pěšiny, lavičky a stoly na vyhlídkách."
         ],
@@ -446,8 +512,8 @@
       "en": {
         "new": [
           "The driver can leave the car and walk through the whole region.",
-          "The shop of EuroOil can be entered.",
-          "Cabin of the Octavia and a view from the seat of the driver.",
+          "The shop of the petrol station can be entered.",
+          "Cabin of the car and a view from the seat of the driver.",
           "Paths, benches and tables at the viewpoints."
         ],
         "improved": [
@@ -504,7 +570,7 @@
       "cs": {
         "new": [
           "Mapa 4 × 3 km s kopci a serpentinami.",
-          "Vesnice Hrádek, EuroOil a Hruška.",
+          "Vesnice Hrádek, čerpací stanice a obchod.",
           "Omezovač rychlosti 20 až 200 km/h."
         ],
         "improved": [
@@ -518,7 +584,7 @@
       "en": {
         "new": [
           "A map of 4 x 3 km with hills and serpentines.",
-          "The village of Hrádek, EuroOil and Hruška.",
+          "The village of Hrádek, a petrol station and a shop.",
           "Speed limiter, 20 to 200 km/h."
         ],
         "improved": [
@@ -545,7 +611,7 @@
           "Stabilizace jako ESP skutečného auta."
         ],
         "improved": [
-          "Nový Albert podle skutečných prodejen.",
+          "Nová budova supermarketu.",
           "Parkoviště přesně navazují na silnice."
         ],
         "fixed": [
@@ -561,7 +627,7 @@
           "Stability help like the ESP of a real car."
         ],
         "improved": [
-          "A new Albert after real stores.",
+          "A new building of the supermarket.",
           "Car parks follow the edges of the roads."
         ],
         "fixed": [
@@ -617,7 +683,7 @@
     "notes": {
       "cs": {
         "new": [
-          "17 poboček skutečných firem, například Kaufland, PENNY, Albert a McDonald’s.",
+          "17 poboček firem: obchody, čerpací stanice, pošta a rychlé občerstvení.",
           "Obec Kamenice a železnice s přejezdy.",
           "Obchodní a průmyslová zóna Javorova.",
           "Gamepady a volanty."
@@ -636,7 +702,7 @@
       },
       "en": {
         "new": [
-          "17 outlets of real companies, such as Kaufland, PENNY, Albert and McDonald's.",
+          "17 outlets of companies: shops, petrol stations, a post office and fast food.",
           "The village of Kamenice and a railway with crossings.",
           "Retail and industrial zone of Javorov.",
           "Gamepads and steering wheels."
@@ -789,7 +855,7 @@
           "Ruční převodovka."
         ],
         "improved": [
-          "Propracovanější Octavia.",
+          "Propracovanější auto.",
           "Zvuk motoru z nahrávek skutečného TDI.",
           "Klidnější řízení a lepší tlumení."
         ],
@@ -806,7 +872,7 @@
           "Manual gearbox."
         ],
         "improved": [
-          "A more detailed Octavia.",
+          "A more detailed car.",
           "Engine sound from recordings of a real TDI.",
           "Calmer steering and better damping."
         ],
@@ -827,7 +893,7 @@
     "notes": {
       "cs": {
         "new": [
-          "Škoda Octavia II 1.9 TDI s vlastní jízdní fyzikou.",
+          "Osobní auto s vlastní jízdní fyzikou.",
           "První část mapy s okruhem dlouhým 3,1 km.",
           "Kamera za vozem, na kapotě a volná.",
           "Světla, rychloměr, otáčkoměr a návrat na silnici."
@@ -838,7 +904,7 @@
       },
       "en": {
         "new": [
-          "Škoda Octavia II 1.9 TDI with its own driving physics.",
+          "A car with its own driving physics.",
           "The first part of the map with a loop of 3.1 km.",
           "Chase, bonnet and free camera.",
           "Lights, instruments and return to the road."

@@ -1,4 +1,4 @@
-# Bohemian Drive — Official Website 0.0.4
+# Bohemian Drive — Official Website 0.0.5
 
 Oficiální web hry od Dejvax. Čeština i angličtina, 14 statických stránek, skutečné herní screenshoty a novinky z ověřeného zdrojového commitu. Nová obrazová kompozice, oranžový akcent a tmavý režim jako výchozí s volitelným světlým motivem. TypeScript + Vite, bez backendu, trackerů, cookies a GitHub Actions.
 
@@ -77,7 +77,7 @@ Domovská stránka a FAQ v češtině i angličtině vysvětlují, že Javorovsk
 
 Obsah a oba veřejné balíčky jsou synchronizované s 0.1.12 DEV. Vlastník dne 29. 12. 2026 výslovně schválil tag `v0.1.12` a přímé odkazy na instalátor i ZIP. Schválení se dál omezuje na tento přesný tag a nepřenáší se automaticky na další vydání.
 
-Domovská stránka obsahuje čtyři schválená autentická srovnání z `docs/images/0.1.12` hry: vrata lakovny, noční les, vzdálené křoviny a noční silnici. První dvě jsou přímo viditelná, další dvě lze rozbalit. Vlevo je 0.1.11, vpravo 0.1.12; české i anglické popisky vysvětlují podmínky pořízení. Původní JPG se publikují beze změny a lze je zvětšit. Původ, rozměry a SHA-256 jsou v `content/comparisons.json`; build kontroluje shodu všech čtyř souborů s ověřenými originály.
+Domovská stránka ukazuje pět vlastních aut hry (Dravan Raroh, Poštolka a Luňák, Karvela Nerio a Bresna). Všechny snímky jsou z verze 0.2.0 a pocházejí z `docs/images/0.2.0` hry; původ je v `content/images.json`. Starší snímky a srovnání, na kterých byly skutečné značky, web od verze 0.0.5 neobsahuje. Novinky verzí novějších než veřejné vydání jsou označené „Zatím nevydáno“.
 
 Ověření této verze je v [docs/QA-0.0.4.md](docs/QA-0.0.4.md).
 

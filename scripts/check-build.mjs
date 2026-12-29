@@ -1,6 +1,5 @@
 import { readdir, readFile, stat } from "node:fs/promises";
 import { resolve, dirname } from "node:path";
-import { createHash } from "node:crypto";
 const root = resolve("dist");
 async function files(dir) {
   return (
@@ -39,10 +38,4 @@ for (const path of (await files(root)).filter((x) => x.endsWith(".html"))) {
   )
     throw new Error("Private release download exposed.");
 }
-const comparisons = JSON.parse(await readFile("content/comparisons.json", "utf8"));
-for (const file of comparisons.files) {
-  const bytes = await readFile(resolve(root, "." + file.url));
-  if (bytes.length !== file.bytes || createHash("sha256").update(bytes).digest("hex") !== file.sha256)
-    throw new Error(`Comparison differs from verified original: ${file.id}`);
-}
-console.log(`Checked ${count} local links/assets across production HTML and ${comparisons.files.length} original comparison image hashes.`);
+console.log(`Checked ${count} local links/assets across production HTML.`);

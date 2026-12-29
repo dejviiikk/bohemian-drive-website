@@ -1,34 +1,70 @@
 {
   "landscape": {
-    "source": "docs/images/0.1.0/landscape.jpg",
-    "version": "0.1.0"
+    "source": "docs/images/0.2.0/landscape.jpg",
+    "version": "0.2.0"
   },
   "village": {
-    "source": "docs/images/0.1.0/hradek.jpg",
-    "version": "0.1.0"
+    "source": "docs/images/0.2.0/village.jpg",
+    "version": "0.2.0"
   },
   "forest": {
-    "source": "docs/images/0.1.3/forest-road.jpg",
-    "version": "0.1.3"
+    "source": "docs/images/0.2.0/forest.jpg",
+    "version": "0.2.0"
   },
   "town": {
-    "source": "docs/images/0.1.3/old-town.jpg",
-    "version": "0.1.3"
+    "source": "docs/images/0.2.0/town.jpg",
+    "version": "0.2.0"
   },
   "character": {
-    "source": "docs/images/0.1.3/character.jpg",
-    "version": "0.1.3"
+    "source": "docs/images/0.2.0/character.jpg",
+    "version": "0.2.0"
   },
   "cockpit": {
-    "source": "docs/images/0.1.2/cockpit.jpg",
-    "version": "0.1.2"
+    "source": "docs/images/0.2.0/cockpit.jpg",
+    "version": "0.2.0"
   },
   "night": {
-    "source": "docs/images/0.0.6/javorov-night.jpg",
-    "version": "0.0.6"
+    "source": "docs/images/0.2.0/night.jpg",
+    "version": "0.2.0"
   },
   "map": {
-    "source": "docs/images/0.1.0/map.jpg",
-    "version": "0.1.0"
+    "source": "docs/images/0.2.0/map.jpg",
+    "version": "0.2.0"
+  },
+  "upice": {
+    "source": "docs/images/0.2.0/upice.jpg",
+    "version": "0.2.0"
+  },
+  "service": {
+    "source": "docs/images/0.2.0/service.jpg",
+    "version": "0.2.0"
+  },
+  "shop": {
+    "source": "docs/images/0.2.0/shop.jpg",
+    "version": "0.2.0"
+  },
+  "motorway": {
+    "source": "docs/images/0.2.0/motorway.jpg",
+    "version": "0.2.0"
+  },
+  "raroh": {
+    "source": "docs/images/0.2.0/raroh.jpg",
+    "version": "0.2.0"
+  },
+  "postolka": {
+    "source": "docs/images/0.2.0/postolka.jpg",
+    "version": "0.2.0"
+  },
+  "nerio": {
+    "source": "docs/images/0.2.0/nerio.jpg",
+    "version": "0.2.0"
+  },
+  "lunak": {
+    "source": "docs/images/0.2.0/lunak.jpg",
+    "version": "0.2.0"
+  },
+  "bresna": {
+    "source": "docs/images/0.2.0/bresna.jpg",
+    "version": "0.2.0"
   }
 }

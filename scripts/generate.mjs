@@ -6,7 +6,6 @@ import { editorial } from "../content/editorial.mjs";
 import { homePage, aboutPage, supportPage } from "./presentation.mjs";
 for (const lang of ["cs", "en"]) Object.assign(copy[lang], editorial[lang]);
 const media = JSON.parse(await readFile("content/media.json", "utf8"));
-const comparisons = JSON.parse(await readFile("content/comparisons.json", "utf8"));
 import { validateRelease, downloadsEnabled } from "./release-policy.mjs";
 
 const json = async (path) => JSON.parse(await readFile(path, "utf8"));
@@ -102,6 +101,11 @@ function stats(lang) {
   const s = source.stats;
   return `<div class="stats">${[`${s.regionWidthKm * s.regionHeightKm}<small> km²</small>`, `${n(s.pavedRoadKm)}<small> km</small>`, `${n(s.tracksKm)}<small> km</small>`, `${n(s.footpathsKm)}<small> km</small>`].map((v, i) => `<div><strong>${v}</strong><span>${c.statsLabels[i]}</span></div>`).join("")}</div>`;
 }
+// News of a version that players cannot download yet are always marked.
+const unreleased = (entry) =>
+  entry.version.localeCompare(release.version.replace(/^v/, ""), undefined, {
+    numeric: true,
+  }) > 0;
 function newsCard(entry, lang, index) {
   const c = copy[lang];
   return `<a class="news-card" href="${routes[lang].news}#v${entry.version}"><div class="news-card-top"><span>${entry.version} DEV</span><time datetime="${entry.date}">${date(entry.date, lang)}</time></div><h3>${esc(entry.name[lang])}</h3><p>${esc(Object.values(entry.notes[lang]).flat()[0])}</p><span class="text-link">${c.fullEntry}${arrow}</span></a>`;
@@ -118,10 +122,10 @@ function context(lang) {
     images,
     news,
     media,
-    comparisons,
     socialLinks,
     socialNames,
     config,
+    unreleased,
     image,
     photo,
     link,
@@ -155,7 +159,7 @@ function updates(lang) {
   return `${pageHead(c.newsTitle, c.newsLead, c.newsIntro)}<div class="wrap news-layout"><nav class="version-index" aria-label="${c.newsTitle}"><span>${lang === "cs" ? "Verze" : "Versions"}</span>${news.map((n) => `<a href="#v${n.version}">${n.version}<small>DEV</small></a>`).join("")}</nav><div class="changelog">${news
     .map(
       (entry, i) =>
-        `<article class="release-entry" id="v${entry.version}"><header><div class="news-card-top"><span>${entry.version} DEV</span><time datetime="${entry.date}">${date(entry.date, lang)}</time></div><h2>${esc(entry.name[lang])}</h2></header><details ${i < 2 ? "open" : ""}><summary>${c.fullEntry}</summary>${Object.entries(
+        `<article class="release-entry" id="v${entry.version}"><header><div class="news-card-top"><span>${entry.version} DEV${unreleased(entry) ? ` · ${c.unreleased}` : ""}</span><time datetime="${entry.date}">${date(entry.date, lang)}</time></div><h2>${esc(entry.name[lang])}</h2></header><details ${i < 2 ? "open" : ""}><summary>${c.fullEntry}</summary>${Object.entries(
           entry.notes[lang],
         )
           .filter(([, items]) => items.length)
@@ -167,7 +171,7 @@ function updates(lang) {
     )
     .join(
       "",
-    )}<p><a href="/changelog.txt">${c.sourceArchive}</a></p><p class="fine-print">${lang === "cs" ? "Zdroj: assets/news a CHANGELOG.md hry." : "Source: the game’s assets/news and CHANGELOG.md."} ${c.checked}: ${date(source.checkedAt, lang)}.</p></div></div>`;
+    )}<p class="fine-print">${lang === "cs" ? "Zdroj: assets/news hry." : "Source: the game’s assets/news."} ${c.checked}: ${date(source.checkedAt, lang)}.</p></div></div>`;
 }
 function support(lang) {
   return supportPage(context(lang));
@@ -225,7 +229,6 @@ for (const lang of ["cs", "en"]) {
     );
   }
 }
-await writeFile("public/changelog.txt", await readFile("content/CHANGELOG.md"));
 await writeFile(
   "public/robots.txt",
   `User-agent: *\nAllow: /\nSitemap: ${config.siteUrl}/sitemap.xml\n`,

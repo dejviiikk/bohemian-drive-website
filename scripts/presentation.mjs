@@ -68,7 +68,7 @@ export function homePage(ctx) {
   return `<section class="hero front-hero">
     <div class="front-scene">${image("landscape", lang, { eager: true, cls: "front-scene-image" })}<div class="front-wordmark"><h1><span>BOHEMIAN</span><span>DRIVE</span></h1></div><div class="front-shot-controls" role="group" aria-label="${t.shots}">${shotNames.map((name, i) => `<button type="button" class="scene-choice" data-scene="${name}" data-scene-alt="${esc(c.imageNames[name])}" data-scene-version="${ctx.images[name].version}" aria-pressed="${i === 0}">${t.shotLabels[i]}</button>`).join("")}</div><p class="front-shot-caption"><span data-scene-caption>${ctx.images.landscape.version} DEV</span> / ${c.screenshot}</p></div>
     <div class="front-launch wrap"><div><p class="front-tagline">${c.tagline}</p><p class="front-platform">${t.free}</p></div><div class="front-download">${primary}${link(r.download, c.endLink, "front-release-link")}</div></div>
-    <div class="front-release wrap"><span class="hero-status">${source.version} DEV</span>${verifiedInstaller ? `<span class="hero-release">${c.published}: ${date(release.publishedAt, lang)} / ${number(verifiedInstaller.size, lang)} ${c.bytes}</span>` : ""}<span>${c.mobilePlatform}</span></div>
+    <div class="front-release wrap"><span class="hero-status">${release.version.replace(/^v/, "")} DEV</span>${verifiedInstaller ? `<span class="hero-release">${c.published}: ${date(release.publishedAt, lang)} / ${number(verifiedInstaller.size, lang)} ${c.bytes}</span>` : ""}<span>${c.mobilePlatform}</span></div>
   </section>
   <section class="front-intro wrap"><h2>${t.about}</h2><div><p>${c.regionText}</p>${link(r.about, t.see, "text-link")}</div></section>
   <section class="front-places wrap" aria-label="${t.world}"><div class="front-location front-location-town">${photo("town", lang)}<div><h2>${t.city}</h2><p>${c.cityIntro}</p></div></div><div class="front-location front-location-forest">${photo("forest", lang)}<div><h2>${t.forest}</h2><p>${c.countryIntro}</p></div></div><div class="front-location front-location-drive">${photo("cockpit", lang)}<div><h2>${t.drive}</h2><p>${c.carsText}</p></div></div></section>
@@ -77,29 +77,25 @@ export function homePage(ctx) {
     .slice(0, 3)
     .map(
       (entry, i) =>
-        `<a href="${r.news}#v${entry.version}" class="front-news-entry"><span>${entry.version} DEV</span><h3>${esc(entry.name[lang])}</h3><time datetime="${entry.date}">${date(entry.date, lang)}</time>${arrow}</a>`,
+        `<a href="${r.news}#v${entry.version}" class="front-news-entry"><span>${entry.version} DEV${ctx.unreleased(entry) ? ` · ${c.unreleased}` : ""}</span><h3>${esc(entry.name[lang])}</h3><time datetime="${entry.date}">${date(entry.date, lang)}</time>${arrow}</a>`,
     )
     .join("")}</div></div></section>
-  ${comparisonSection(ctx)}
+  ${lineupSection(ctx)}
   <section class="front-media wrap"><div class="front-video"><h2>${t.watch}</h2>${media.videos.map((video) => `<a class="front-video-link" href="${esc(video.url)}">${image("landscape", lang)}<span>${c.watchVideo}${arrow}</span></a><p class="front-video-title">${esc(video.title)}</p><p class="fine-print">${c.videoImageNote}</p>`).join("")}</div><div class="front-social"><p>${c.mediaIntro}</p><nav aria-label="${c.socialTitle}">${socialLinks.map(([key, url]) => `<a href="${esc(url)}">${socialNames[key]}${arrow}</a>`).join("")}</nav><div class="front-help"><h2>${t.support}</h2><p>${t.help}</p>${link(r.support, c.supportTitle, "text-link")}</div></div></section>`;
 }
 
-function comparisonSection({ c, comparisons, esc }) {
-  const versions = `${comparisons.beforeVersion} → ${comparisons.afterVersion} DEV`;
-  const figure = (file) => {
-    const caption = c.comparisonLabels[file.id];
-    const alt = `${c.comparisonIntro} ${caption}`;
-    return `<figure class="photo comparison-photo"><button class="photo-button" data-photo="${file.url}" data-caption="${esc(caption)} · ${versions}" aria-label="${esc(c.enlarge)}: ${esc(caption)}"><img src="${file.url}" width="${file.width}" height="${file.height}" loading="lazy" decoding="async" alt="${esc(alt)}"><span class="zoom" aria-hidden="true">＋</span></button><figcaption><span>${esc(caption)}</span><span>${versions} · <a href="${file.url}">${c.comparisonOriginal}</a></span></figcaption></figure>`;
-  };
-  return `<section class="front-comparisons section wrap" id="graphics-comparison" aria-labelledby="comparison-title"><div class="section-heading"><h2 id="comparison-title">${c.comparisonTitle}</h2><p>${c.comparisonIntro}</p></div><div class="comparison-list">${comparisons.files.slice(0, 2).map(figure).join("")}</div><details class="comparison-more"><summary>${c.comparisonMore}</summary><div class="comparison-list">${comparisons.files.slice(2).map(figure).join("")}</div></details><p class="fine-print">${c.comparisonConditions}</p></section>`;
+const CARS = ["raroh", "postolka", "nerio", "lunak", "bresna"];
+
+function lineupSection({ c, lang, photo }) {
+  return `<section class="front-lineup section wrap" id="cars" aria-labelledby="lineup-title"><div class="section-heading"><h2 id="lineup-title">${c.lineupTitle}</h2><p>${c.lineupIntro}</p></div><div class="lineup">${CARS.map((name) => `<div class="lineup-car">${photo(name, lang)}<p>${c.lineup[name]}</p></div>`).join("")}</div></section>`;
 }
 
 export function aboutPage(ctx) {
   const { c, r, lang, source, photo, pageHead, link, stats } = ctx;
-  return `${pageHead(c.aboutTitle, c.aboutLead, c.aboutIntro)}<div class="wrap about-opener">${photo("village", lang)}<p class="fine-print">${c.prototype}</p></div>
+  return `${pageHead(c.aboutTitle, c.aboutLead, c.aboutIntro)}<div class="wrap about-opener">${photo("upice", lang)}<p class="fine-print">${c.prototype}</p></div>
   <section class="section wrap about-spread"><div class="about-summary"><h2>${c.cityHeading}</h2><p>${c.worldText}</p><p>${c.districtText.replace("{buildings}", source.stats.javorovBuildings)}</p></div><div class="about-facts"><h2>${c.regionTitle}</h2>${stats(lang)}<p class="fine-print">${c.statsNote.replace("{version}", source.version + " DEV")}</p></div></section>
   <section class="about-driving section"><div class="wrap"><div class="about-driving-heading"><h2>${c.drivingHeading}</h2><p>${c.carsText}</p></div>${photo("cockpit", lang)}<div class="feature-grid">${c.features.map(([title, text]) => `<article class="feature"><h3>${title}</h3><p>${text}</p></article>`).join("")}</div></div></section>
-  <section class="section wrap" id="gallery"><div class="section-heading"><h2>${c.gallery}</h2><p>${c.gameplayText}</p></div><div class="gallery">${["town", "forest", "character", "night", "map", "landscape"].map((name) => photo(name, lang)).join("")}</div><p class="technology">${c.technology}</p><div class="actions">${link(r.download, c.download, "button primary")}</div></section>`;
+  <section class="section wrap" id="gallery"><div class="section-heading"><h2>${c.gallery}</h2><p>${c.gameplayText}</p></div><div class="gallery">${["town", "upice", "village", "motorway", "shop", "service", "forest", "character", "night", "map"].map((name) => photo(name, lang)).join("")}</div><p class="technology">${c.technology}</p><div class="actions">${link(r.download, c.download, "button primary")}</div></section>`;
 }
 
 export function supportPage(ctx) {
@@ -112,7 +108,7 @@ export function supportPage(ctx) {
         ([q, a], i) =>
           `<details class="faq" ${i === 0 ? "open" : ""}><summary>${q}<span aria-hidden="true">+</span></summary><p>${esc(a)}</p></details>`,
       )
-      .join("")}</div><details class="faq region-faq"><summary>${c.regionQuestion}<span aria-hidden="true">+</span></summary><p>${esc(c.regionText)}</p></details></section>
+      .join("")}</div><details class="faq region-faq"><summary>${c.regionQuestion}<span aria-hidden="true">+</span></summary><p>${esc(c.regionText)}</p></details><details class="faq brands-faq"><summary>${c.brandsQuestion}<span aria-hidden="true">+</span></summary><p>${esc(c.brandsText)}</p></details></section>
     <section id="diagnostics" class="help-section"><h2>${c.diagnosticsTitle}</h2><ol class="diagnostic-steps">${c.diagnosticSteps.map((text) => `<li>${esc(text)}</li>`).join("")}</ol><code class="data-path">%APPDATA%\\BohemianDrive</code><p>${c.savesHelp}</p></section>
     <section id="report" class="help-section"><h2>${c.reportLink}</h2><p>${c.reportIntro}</p>${link(config.gameIssuesUrl, c.reportLink, "button secondary")}<h3>${c.suggestionTitle}</h3><p>${c.suggestionText}</p>${link(config.suggestionsUrl, c.suggestionLink, "text-link")}<p class="fine-print">${link(config.issuesUrl, lang === "cs" ? "Problém se samotným webem" : "A problem with this website")} · ${link(r.rights, c.rightsShort)}</p></section>
   </div></div>`;

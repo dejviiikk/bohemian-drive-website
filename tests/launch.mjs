@@ -49,7 +49,7 @@ try {
         assert.ok(await page.locator(`a[href="${url}"]`).count());
       if (path === "/" || path === "/en/") {
         const text = await page.locator(".hero").innerText();
-        assert.ok(text.includes(source.version));
+        assert.ok(text.includes(release.version.replace(/^v/, "")));
         assert.ok(text.replace(/[\s,]/g, "").includes(String(installer.size)));
         await page.screenshot({
           path: `test-results/launch-${width}-${path === "/" ? "cs" : "en"}.png`,

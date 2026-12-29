@@ -36,14 +36,23 @@ export const copy = {
       "Veřejný instalátor ještě není vydaný. Dostupnost i ověřené soubory najdeš na stránce stažení.",
     endLink: "Informace o vydání",
     imageNames: {
-      landscape: "Za volantem v kopcovité krajině Javorovska",
-      village: "Průjezd vesnicí Hrádek",
+      landscape: "Dravan Raroh na silnici Javorovskem",
+      village: "Náves v Luby",
       forest: "Lesní cesta mezi stromy",
-      town: "Náměstí a historické centrum Javorova",
-      character: "Úprava postavy v hlavní nabídce",
+      town: "Historické centrum Javorova",
+      character: "Úprava postavy ve studiu",
       cockpit: "Výhled ze sedadla řidiče",
       night: "Noční Javorov",
       map: "Mapa fiktivního regionu Javorovsko",
+      upice: "Náměstí v Úpici",
+      service: "Autoservis Momentka",
+      shop: "U pokladny v Haléřovce",
+      motorway: "Rozestavěná dálnice D41",
+      raroh: "Dravan Raroh 1.9 D",
+      postolka: "Dravan Poštolka 1.4 D",
+      nerio: "Karvela Nerio 1.6",
+      lunak: "Dravan Luňák 1.6 Sezóna",
+      bresna: "Karvela Bresna 2.0 D",
     },
     screenshot: "Snímek ze hry",
     enlarge: "Zvětšit snímek",
@@ -54,11 +63,11 @@ export const copy = {
     features: [
       [
         "Volná jízda",
-        "Vyber si ze tří vozidel. Jezdi s automatickou nebo manuální převodovkou, sleduj navigaci nebo si najdi vlastní trasu.",
+        "Vyber si z pěti vozidel. Jezdi s automatickou nebo manuální převodovkou, sleduj navigaci nebo si najdi vlastní trasu.",
       ],
       [
         "Města a vesnice",
-        "Javorov, Dolany, Lesná, Kamenice a Hrádek. Náměstí, sídliště, obchody i malé návsi jsou propojené jednou silniční sítí.",
+        "Javorov, Úpice, Dolany, Lesná, Kamenice, Hrádek a Luby. Náměstí, sídliště, obchody i malé návsi jsou propojené jednou silniční sítí.",
       ],
       [
         "Příroda a terén",
@@ -66,7 +75,7 @@ export const copy = {
       ],
       [
         "Dopravní provoz",
-        "Další auta, chodci, křižovatky a přechody. Práce na silnici, poruchy a uzavírky se mezi jízdami mění.",
+        "Osobní auta, dodávky, náklaďáky, autobusy na zastávkách i traktory. Chodci, křižovatky a přechody. Práce na silnici, poruchy a uzavírky se mezi jízdami mění.",
       ],
       [
         "Vlastní postava",
@@ -77,12 +86,24 @@ export const copy = {
         "Přijmi dobrovolnou rozvážku u firmy, vyzvedni zásilku a doruč ji. Odměna v korunách a průběh jízdy se ukládají.",
       ],
       [
+        "Obchod",
+        "Do Haléřovky v Úpici můžeš vejít, vybrat si a zaplatit u pokladny.",
+      ],
+      [
+        "Autoservis",
+        "V Momentce změníš kola, pneumatiky, podvozek, brzdy i výkon motoru. Každý díl mění jízdu.",
+      ],
+      [
+        "Zrcátka a fotorežim",
+        "Zrcátka ukazují dění za autem a dají se vypnout. Klávesa Q zastaví svět a pustí tě do něj s kamerou.",
+      ],
+      [
         "Tankování",
         "Sleduj palivo a dojezd. Na čerpací stanici dotankuj zvolený objem nebo plnou nádrž za peníze ze zakázek.",
       ],
       [
         "Turistické výlety",
-        "Tři dobrovolné trasy: do kopců, lesem a kolem Javorova. Navigace vede mezi zastávkami, bez časového limitu a trestů.",
+        "Pět dobrovolných tras: úvodní jízda, do kopců, lesem, kolem Javorova a do Úpice s Luby. Navigace vede mezi zastávkami, bez časového limitu a trestů.",
       ],
     ],
     regionTitle: "Javorovsko v číslech",
@@ -118,7 +139,7 @@ export const copy = {
     requirementsText:
       "Windows 10 nebo 11 x64. Grafická karta a ovladač s podporou Vulkanu nebo DirectX 12. Ověřené minimální požadavky na procesor, RAM, VRAM a volné místo zatím nejsou zveřejněné.",
     hardware:
-      "Výkon závisí na sestavení a ovladači. Podporu konkrétní grafické karty, volantu ani gamepadu zatím nelze zaručit. Implementované ovládání přes XInput a volant nebylo ověřeno na skutečném hardwaru.",
+      "Výkon závisí na sestavení a ovladači. Podporu konkrétní grafické karty, volantu ani gamepadu zatím nelze zaručit. Hra umí volant, pedály se spojkou i řadicí páku a nastavíš v ní rozsah natočení a citlivost. Vyzkoušené je to jen simulovanými signály, ne se skutečným volantem. Silovou odezvu nemá.",
     installTitle: "Jak hru nainstalovat",
     installSteps: [
       "Stáhni instalátor z této stránky a porovnej jeho SHA-256.",
@@ -149,7 +170,7 @@ export const copy = {
       optimized: "Optimalizováno",
     },
     fullEntry: "Zobrazit změny",
-    sourceArchive: "Úplný zdrojový changelog (anglicky)",
+    unreleased: "Zatím nevydáno",
     supportLead: "Zpátky na silnici.",
     supportIntro:
       "Nejčastější postupy při spuštění a aktualizaci hry. Týkají se současného vývojového prototypu pro Windows.",
@@ -185,8 +206,8 @@ export const copy = {
     reportLink: "Nahlásit chybu",
     rightsLead: "Nezávislý projekt. Respekt k právům.",
     rightsParagraphs: [
-      "Bohemian Drive je nezávislý projekt vývojáře Dejvax. Není oficiálně spojený s výrobci vozidel, obchodními řetězci ani dalšími společnostmi zobrazenými ve hře.",
-      "Názvy, ochranné známky a loga patří příslušným vlastníkům. Jejich přítomnost neznamená souhlas, schválení, partnerství ani sponzorství. Tento web nedeklaruje získání licencí k cizím značkám.",
+      "Bohemian Drive je nezávislý projekt vývojáře Dejvax. Od verze 0.2.0 jsou všechny firmy, automobilky i auta ve hře vymyšlené. Podoba se skutečnými firmami není záměrná.",
+      "Starší verze do 0.1.12 obsahovaly skutečné názvy a loga. Ty patří příslušným vlastníkům a jejich použití neznamenalo souhlas, partnerství ani sponzorství. Tento web nedeklaruje získání licencí k cizím značkám.",
       "Vlastníci práv mohou požádat o prověření, úpravu nebo odstranění obsahu. Uveďte dotčený obsah, popis práv a odkaz či snímek místa, kterého se žádost týká.",
     ],
     rightsContact: "Kontakt pro vlastníky práv",
@@ -221,7 +242,7 @@ export const copy = {
     rightsShort: "Ochranné známky a práva",
     privacyShort: "Soukromí",
     madeBy: "Hru i její svět tvoří Dejvax.",
-    websiteVersion: "Web 0.0.4",
+    websiteVersion: "Web 0.0.5",
   },
   en: {
     nav: ["Home", "About", "Download", "News", "Support"],
@@ -261,14 +282,23 @@ export const copy = {
       "The public installer has not been released yet. Find availability and verified files on the download page.",
     endLink: "Release information",
     imageNames: {
-      landscape: "Driving through the hills of Javorovsko",
-      village: "Driving through the village of Hrádek",
+      landscape: "Dravan Raroh on a road of Javorovsko",
+      village: "The village green of Luby",
       forest: "A forest road between the trees",
-      town: "The square and old town of Javorov",
-      character: "Character customisation in the main menu",
+      town: "The old town of Javorov",
+      character: "Changing the character in the studio",
       cockpit: "The view from the driver’s seat",
       night: "Javorov at night",
       map: "Map of the fictional Javorovsko region",
+      upice: "The square of Úpice",
+      service: "The car service Momentka",
+      shop: "At the till of Haléřovka",
+      motorway: "The unfinished motorway D41",
+      raroh: "Dravan Raroh 1.9 D",
+      postolka: "Dravan Poštolka 1.4 D",
+      nerio: "Karvela Nerio 1.6",
+      lunak: "Dravan Luňák 1.6 Sezóna",
+      bresna: "Karvela Bresna 2.0 D",
     },
     screenshot: "In-game screenshot",
     enlarge: "Enlarge screenshot",
@@ -279,11 +309,11 @@ export const copy = {
     features: [
       [
         "Free driving",
-        "Choose from three vehicles. Use automatic or manual transmission, follow navigation or take your own route.",
+        "Choose from five vehicles. Use automatic or manual transmission, follow navigation or take your own route.",
       ],
       [
         "Towns and villages",
-        "Javorov, Dolany, Lesná, Kamenice and Hrádek. Town squares, housing estates, shops and village greens connected by one road network.",
+        "Javorov, Úpice, Dolany, Lesná, Kamenice, Hrádek and Luby. Town squares, housing estates, shops and village greens connected by one road network.",
       ],
       [
         "Nature and terrain",
@@ -291,7 +321,7 @@ export const copy = {
       ],
       [
         "Traffic",
-        "Other cars, pedestrians, junctions and crossings. Road works, breakdowns and closures change between drives.",
+        "Cars, vans, lorries, buses at their stops and tractors. Pedestrians, junctions and crossings. Road works, breakdowns and closures change between drives.",
       ],
       [
         "Your character",
@@ -302,12 +332,24 @@ export const copy = {
         "Accept an optional delivery at a company, collect the shipment and deliver it. Your earnings in Czech crowns and drive progress are saved.",
       ],
       [
+        "Shopping",
+        "Walk into Haléřovka in Úpice, choose something and pay at the till.",
+      ],
+      [
+        "Car service",
+        "Momentka changes wheels, tyres, suspension, brakes and engine power. Every part changes the drive.",
+      ],
+      [
+        "Mirrors and photo mode",
+        "Mirrors show what is behind the car and can be switched off. The Q key stops the world and lets you walk through it with a camera.",
+      ],
+      [
         "Refuelling",
         "Keep an eye on fuel and range. Buy a chosen amount or a full tank at petrol stations, using money earned from jobs.",
       ],
       [
         "Leisure trips",
-        "Three optional routes: into the hills, through the forest and around Javorov. Navigation takes you between stops, with no time limit or penalties.",
+        "Five optional routes: an introduction, into the hills, through the forest, around Javorov and to Úpice and Luby. Navigation takes you between stops, with no time limit or penalties.",
       ],
     ],
     regionTitle: "Javorovsko in numbers",
@@ -343,7 +385,7 @@ export const copy = {
     requirementsText:
       "Windows 10 or 11 x64. A graphics card and driver supporting Vulkan or DirectX 12. Verified minimum CPU, RAM, VRAM and disk space requirements have not been published yet.",
     hardware:
-      "Performance depends on the build and driver. Compatibility with a particular graphics card, wheel or gamepad is not guaranteed. The implemented XInput and steering wheel controls have not been tested with real hardware.",
+      "Performance depends on the build and driver. Compatibility with a particular graphics card, wheel or gamepad is not guaranteed. The game supports a wheel, pedals with a clutch and a gear lever, with settings for rotation and response. They were tested only with simulated signals, not with a real wheel. There is no force feedback.",
     installTitle: "How to install",
     installSteps: [
       "Download the installer from this page and compare its SHA-256.",
@@ -374,7 +416,7 @@ export const copy = {
       optimized: "Optimised",
     },
     fullEntry: "View changes",
-    sourceArchive: "Complete source changelog (English)",
+    unreleased: "Not released yet",
     supportLead: "Back on the road.",
     supportIntro:
       "Common steps for launching and updating the game. These apply to the current Windows development prototype.",
@@ -410,8 +452,8 @@ export const copy = {
     reportLink: "Report a bug",
     rightsLead: "An independent project. Respect for rights.",
     rightsParagraphs: [
-      "Bohemian Drive is an independent project by Dejvax. It has no official affiliation with the vehicle manufacturers, retailers or other companies depicted in the game.",
-      "Names, trademarks and logos belong to their respective owners. Their presence does not imply permission, endorsement, partnership or sponsorship. This website does not claim that third-party trademark licences have been obtained.",
+      "Bohemian Drive is an independent project by Dejvax. Since version 0.2.0 every company, car maker and car in the game is invented. Any resemblance to real companies is unintended.",
+      "Older versions up to 0.1.12 contained real names and logos. These belong to their respective owners and their use did not imply permission, endorsement, partnership or sponsorship. This website does not claim that third-party trademark licences have been obtained.",
       "Rights holders may request a review, modification or removal of content. Please identify the content and the rights concerned, and include a link or screenshot showing its location.",
     ],
     rightsContact: "Contact for rights holders",
@@ -446,6 +488,6 @@ export const copy = {
     rightsShort: "Trademarks and rights",
     privacyShort: "Privacy",
     madeBy: "Game and world created by Dejvax.",
-    websiteVersion: "Website 0.0.4",
+    websiteVersion: "Website 0.0.5",
   },
 };
