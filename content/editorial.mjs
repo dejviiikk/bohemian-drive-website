@@ -9,6 +9,19 @@ export const editorial = {
     regionQuestion: "Je Javorovsko skutečná oblast?",
     regionText:
       "Bohemian Drive se odehrává v jedné smyšlené české oblasti Javorovsko. Města, vesnice a krajina jsou inspirovány Českem; nejde o mapu skutečných míst.",
+    comparisonTitle: "Oprava obrazu: před a po.",
+    comparisonIntro:
+      "Vlevo 0.1.11 DEV, vpravo 0.1.12 DEV. Skutečné záběry ze hry se stejnou kamerou, časem, počasím a nastavením grafiky.",
+    comparisonConditions:
+      "1920 × 1080, střední stíny a efekty, Vulkan, Quadro M2200. Snímky byly pouze oříznuty, zmenšeny a označeny ve zdrojové dokumentaci. Statický snímek neukazuje plynulost změn za jízdy.",
+    comparisonMore: "Další dvě srovnání: vzdálené křoviny a noční silnice",
+    comparisonOriginal: "Původní JPG",
+    comparisonLabels: {
+      garage: "Vrata lakovny v Javorově — oprava překrývajících se ploch, 11:00.",
+      "night-forest": "Lesní cesta — viditelnější struktura korun stromů v noci, 22:30.",
+      lod: "Křoviny u řeky ze vzdálenosti 155 metrů, 11:00.",
+      "night-road": "Silnice III/3521 — stromy podél silnice v noci, 22:30.",
+    },
     cityHeading: "Javorov a cesty kolem něj.",
     cityIntro:
       "Staré Město, sídliště Na Stráni i nové domy Za Parkem. Z města je to jen pár zatáček do Dolan, Lesné, Kamenice nebo Hrádku.",
@@ -97,6 +110,19 @@ export const editorial = {
     regionQuestion: "Is Javorovsko a real region?",
     regionText:
       "Bohemian Drive takes place in one fictional Czech region, Javorovsko. Its towns, villages and countryside are inspired by Czechia; this is not a map of real places.",
+    comparisonTitle: "Visual fixes: before and after.",
+    comparisonIntro:
+      "Left: 0.1.11 DEV. Right: 0.1.12 DEV. Actual gameplay captures with the same camera, time, weather and graphics settings.",
+    comparisonConditions:
+      "1920 × 1080, medium shadows and effects, Vulkan, Quadro M2200. The source documentation only crops, scales and labels these captures. A still image cannot show how smoothly things change while driving.",
+    comparisonMore: "Two more comparisons: distant bushes and the road at night",
+    comparisonOriginal: "Original JPG",
+    comparisonLabels: {
+      garage: "Paint shop gate in Javorov — overlapping surfaces fixed, 11:00.",
+      "night-forest": "Forest road — more visible tree foliage at night, 22:30.",
+      lod: "Bushes by the river, viewed from 155 metres, 11:00.",
+      "night-road": "Road III/3521 — roadside trees at night, 22:30.",
+    },
     cityHeading: "Javorov and the roads around it.",
     cityIntro:
       "The Old Town, Na Stráni estate and new houses in Za Parkem. A few bends take you out of town towards Dolany, Lesná, Kamenice or Hrádek.",

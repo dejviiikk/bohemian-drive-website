@@ -80,7 +80,18 @@ export function homePage(ctx) {
         `<a href="${r.news}#v${entry.version}" class="front-news-entry"><span>${entry.version} DEV</span><h3>${esc(entry.name[lang])}</h3><time datetime="${entry.date}">${date(entry.date, lang)}</time>${arrow}</a>`,
     )
     .join("")}</div></div></section>
+  ${comparisonSection(ctx)}
   <section class="front-media wrap"><div class="front-video"><h2>${t.watch}</h2>${media.videos.map((video) => `<a class="front-video-link" href="${esc(video.url)}">${image("landscape", lang)}<span>${c.watchVideo}${arrow}</span></a><p class="front-video-title">${esc(video.title)}</p><p class="fine-print">${c.videoImageNote}</p>`).join("")}</div><div class="front-social"><p>${c.mediaIntro}</p><nav aria-label="${c.socialTitle}">${socialLinks.map(([key, url]) => `<a href="${esc(url)}">${socialNames[key]}${arrow}</a>`).join("")}</nav><div class="front-help"><h2>${t.support}</h2><p>${t.help}</p>${link(r.support, c.supportTitle, "text-link")}</div></div></section>`;
+}
+
+function comparisonSection({ c, comparisons, esc }) {
+  const versions = `${comparisons.beforeVersion} → ${comparisons.afterVersion} DEV`;
+  const figure = (file) => {
+    const caption = c.comparisonLabels[file.id];
+    const alt = `${c.comparisonIntro} ${caption}`;
+    return `<figure class="photo comparison-photo"><button class="photo-button" data-photo="${file.url}" data-caption="${esc(caption)} · ${versions}" aria-label="${esc(c.enlarge)}: ${esc(caption)}"><img src="${file.url}" width="${file.width}" height="${file.height}" loading="lazy" decoding="async" alt="${esc(alt)}"><span class="zoom" aria-hidden="true">＋</span></button><figcaption><span>${esc(caption)}</span><span>${versions} · <a href="${file.url}">${c.comparisonOriginal}</a></span></figcaption></figure>`;
+  };
+  return `<section class="front-comparisons section wrap" id="graphics-comparison" aria-labelledby="comparison-title"><div class="section-heading"><h2 id="comparison-title">${c.comparisonTitle}</h2><p>${c.comparisonIntro}</p></div><div class="comparison-list">${comparisons.files.slice(0, 2).map(figure).join("")}</div><details class="comparison-more"><summary>${c.comparisonMore}</summary><div class="comparison-list">${comparisons.files.slice(2).map(figure).join("")}</div></details><p class="fine-print">${c.comparisonConditions}</p></section>`;
 }
 
 export function aboutPage(ctx) {
