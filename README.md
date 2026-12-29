@@ -1,4 +1,4 @@
-# Bohemian Drive — Official Website 0.0.5
+# Bohemian Drive — Official Website 0.0.6
 
 Oficiální web hry od Dejvax. Čeština i angličtina, 14 statických stránek, skutečné herní screenshoty a novinky z ověřeného zdrojového commitu. Nová obrazová kompozice, oranžový akcent a tmavý režim jako výchozí s volitelným světlým motivem. TypeScript + Vite, bez backendu, trackerů, cookies a GitHub Actions.
 
@@ -65,11 +65,19 @@ Před publikací zkontroluj diff. Při změně formátu README synchronizace sko
 
 Konfigurace domény, repozitářů, práv a kontaktů je v `site.config.mjs`. `social` obsahuje skutečné YouTube, Instagram a TikTok profily; prázdné nebo neplatné odkazy se nezobrazují. Herní chyby směřují do Issues `bohemian-drive-downloads`, chyby webu do Issues webu a vlastníci práv do existujícího formuláře `rights-request.yml`. `rightsEmail` a `rightsPrivateUrl` zůstávají prázdné, dokud nejsou skutečné schválené kontakty. URL neveřejného kanálu je veřejná kontaktní adresa, nikoli místo pro heslo či soukromý klíč. Žádosti přes GitHub jsou veřejné. Lokalizace: `content/copy.mjs`. Volba jazyka (`bd-language`) i motivu (`bd-theme`) zůstává pouze v prohlížeči. Výchozí režim je tmavý. Jazyk lze smazat na stránce soukromí; oba údaje odstraní vymazání dat webu v prohlížeči.
 
-Open Graph používá přibalený obrázek `/images/og.jpg` (1200 × 630), připravený z autentického gameplaye 0.1.0 a označený jako vývojový prototyp. Sociální profily se nenačítají jako widgety; jde o obyčejné odkazy bez sledovacích skriptů.
+Open Graph používá přibalený obrázek `/images/og.jpg` (1200 × 630), připravený z autentického gameplaye 0.2.0 a označený jako vývojový prototyp. Sociální profily se nenačítají jako widgety; jde o obyčejné odkazy bez sledovacích skriptů.
 
 Podrobné postupy, zdroje, pravidla ověřování a struktura jsou v [docs/MAINTENANCE.md](docs/MAINTENANCE.md).
 
 © 2026 Dejvax. Všechna práva vyhrazena. Cizí ochranné známky patří příslušným vlastníkům; jejich souhlas ani sponzorství se nedeklarují. Písma Manrope a Barlow Condensed jsou distribuována s přiloženými SIL OFL licencemi.
+
+## Web 0.0.6 — Odkaz z telefonu do počítače
+
+Na úvodu a stránce Stažení se při šířce do 600 px s JavaScriptem nabízí hlavní tlačítko „Pošli si to do počítače“ / „Send it to your computer“. Volá systémové `navigator.share` s čistou adresou příslušné jazykové stránky Stažení. Při nepodporovaném nebo odmítnutém sdílení zkusí Clipboard API; úspěch potvrdí přes živou stavovou zprávu. Zrušení sdílení nic nekopíruje. Pokud schránka není dostupná, nabídne označenou adresu k ručnímu kopírování. Samostatné „Kopírovat odkaz“ funguje i při dostupném systémovém sdílení.
+
+Viditelně uvádí Windows PC, přímý ZIP zůstává vedlejší odkaz. Desktop a prohlížeč bez JavaScriptu dál dostávají přímý schválený instalátor. Žádné e-maily, parametry kampaní ani externí služba se nepřidávají. Stránka Stažení obsahuje návod ke spuštění, pravdivé upozornění na nepodepsaný program, příkaz `Get-FileHash`, skutečný otisk instalátoru a odkaz na formulář hlášení chyby hry.
+
+Schválené vydání zůstává `v0.2.0`; dostupná `v0.2.1` nebyla synchronizována bez nového výslovného schválení tagu. `site.config.mjs` ani veřejná release metadata se touto aktualizací nemění. Podrobnosti testů, limity ověření telefonu a snímky jsou v [docs/QA-0.0.6.md](docs/QA-0.0.6.md). Novou cílenou kontrolu spustíš příkazem `npm run test:mobile` nad běžícím náhledem.
 
 ## Web 0.0.4 — Our Fictional Region
 

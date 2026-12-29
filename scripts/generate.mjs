@@ -3,7 +3,7 @@ import { resolve } from "node:path";
 import config from "../site.config.mjs";
 import { copy } from "../content/copy.mjs";
 import { editorial } from "../content/editorial.mjs";
-import { homePage, aboutPage, supportPage } from "./presentation.mjs";
+import { homePage, aboutPage, supportPage, sendToPC } from "./presentation.mjs";
 for (const lang of ["cs", "en"]) Object.assign(copy[lang], editorial[lang]);
 const media = JSON.parse(await readFile("content/media.json", "utf8"));
 import { validateRelease, downloadsEnabled } from "./release-policy.mjs";
@@ -119,6 +119,7 @@ function context(lang) {
     release,
     canDownload,
     verifiedInstaller,
+    verifiedPortable,
     images,
     news,
     media,
@@ -152,7 +153,7 @@ function download(lang) {
   const installer = verifiedInstaller;
   const number = (value) =>
     new Intl.NumberFormat(lang === "cs" ? "cs-CZ" : "en-GB").format(value);
-  return `${pageHead(c.downloadTitle, c.downloadLead, c.downloadIntro)}<div class="wrap download-layout"><section class="download-panel" aria-labelledby="download-status"><div class="download-platform">${windows}<span>Windows 10 / 11 x64</span></div><h2 id="download-status">${release.available ? esc(release.version) : c.pending}</h2><p>${release.available ? `${release.prerelease ? c.preRelease : c.publicRelease} · ${date(release.publishedAt, lang)}` : c.pendingText}</p><dl class="release-facts"><div><dt>${c.releaseVersion}</dt><dd>${release.available ? esc(release.version) : c.notPublished}</dd></div><div><dt>${c.releaseDate}</dt><dd>${release.available ? date(release.publishedAt, lang) : "—"}</dd></div><div><dt>${c.installerSize}</dt><dd>${installer ? `${number(installer.size)} ${c.bytes}` : "—"}</dd></div></dl>${installer && canDownload ? link(esc(installer.url), windows + c.download, "button primary") : `<button class="button primary" disabled>${windows}${c.download}</button><p class="fine-print">${release.available ? c.rightsPending : c.notAvailable}</p>`}${verifiedPortable && canDownload ? link(esc(verifiedPortable.url), c.portable + arrow, "button secondary portable-download") : ""}<p class="release-notice">${c.releaseNotice}</p><p class="development-line">${c.current}: <strong>${source.version} DEV</strong></p></section><aside class="requirements"><h2>${c.requirements}</h2><p>${c.requirementsText}</p><p>${c.hardware}</p>${link(routes[lang].support, c.supportTitle + arrow, "text-link")}</aside></div><section class="section wrap two-columns"><div><h2>${c.installTitle}</h2><ol class="install-steps">${c.installSteps.map((text) => `<li>${text}</li>`).join("")}</ol>${!release.available ? `<p class="fine-print">${c.installNote}</p>` : ""}</div><div><h2>${c.updatesTitle}</h2><p>${c.updatesText}</p><h2 class="subheading">${c.integrity}</h2>${release.available ? release.files.map((file) => `<div class="verified-file">${canDownload ? `<a href="${esc(file.url)}">${esc(file.name)}</a>` : `<span>${esc(file.name)}</span>`}<p>${number(file.size)} ${c.bytes}</p><p class="hash"><span>SHA-256</span><code>${esc(file.sha256)}</code></p></div>`).join("") + `<p class="fine-print">${c.checked}: ${date(release.verifiedAt, lang)}</p>` : `<p>${c.integrityPending}</p>`}</div></section>`;
+  return `${pageHead(c.downloadTitle, c.downloadLead, c.downloadIntro)}<div class="wrap download-layout"><section class="download-panel" aria-labelledby="download-status"><div class="download-platform">${windows}<span>Windows 10 / 11 x64</span></div><h2 id="download-status">${release.available ? esc(release.version) : c.pending}</h2><p>${release.available ? `${release.prerelease ? c.preRelease : c.publicRelease} · ${date(release.publishedAt, lang)}` : c.pendingText}</p><dl class="release-facts"><div><dt>${c.releaseVersion}</dt><dd>${release.available ? esc(release.version) : c.notPublished}</dd></div><div><dt>${c.releaseDate}</dt><dd>${release.available ? date(release.publishedAt, lang) : "—"}</dd></div><div><dt>${c.installerSize}</dt><dd>${installer ? `${number(installer.size)} ${c.bytes}` : "—"}</dd></div></dl>${sendToPC(context(lang))}${installer && canDownload ? link(esc(installer.url), windows + c.download, "button primary desktop-download") : `<button class="button primary desktop-download" disabled>${windows}${c.download}</button><p class="fine-print">${release.available ? c.rightsPending : c.notAvailable}</p>`}${verifiedPortable && canDownload ? link(esc(verifiedPortable.url), c.portable + arrow, "button secondary portable-download") : ""}<p class="release-notice">${c.releaseNotice}</p><p class="development-line">${c.current}: <strong>${source.version} DEV</strong></p></section><aside class="requirements"><h2>${c.requirements}</h2><p>${c.requirementsText}</p><p>${c.hardware}</p>${link(routes[lang].support, c.supportTitle + arrow, "text-link")}</aside></div><section class="section wrap two-columns"><div id="getting-started"><h2>${c.installTitle}</h2><ol class="install-steps">${c.installSteps.map((text) => `<li>${text}</li>`).join("")}</ol>${!release.available ? `<p class="fine-print">${c.installNote}</p>` : ""}<p>${c.zipHelp}</p><p>${c.hashHowTo}</p><pre class="verify-command"><code>Get-FileHash -Algorithm SHA256 .\\BohemianDrive-Setup.exe</code></pre>${installer ? `<p class="hash"><span>SHA-256 · ${esc(installer.name)}</span><code>${esc(installer.sha256)}</code></p>` : ""}${link(config.gameIssuesUrl, c.startReport + arrow, "start-report")}</div><div><h2>${c.updatesTitle}</h2><p>${c.updatesText}</p><h2 class="subheading">${c.integrity}</h2>${release.available ? release.files.map((file) => `<div class="verified-file">${canDownload ? `<a href="${esc(file.url)}">${esc(file.name)}</a>` : `<span>${esc(file.name)}</span>`}<p>${number(file.size)} ${c.bytes}</p><p class="hash"><span>SHA-256</span><code>${esc(file.sha256)}</code></p></div>`).join("") + `<p class="fine-print">${c.checked}: ${date(release.verifiedAt, lang)}</p>` : `<p>${c.integrityPending}</p>`}</div></section>`;
 }
 function updates(lang) {
   const c = copy[lang];
@@ -215,7 +216,7 @@ const renderers = {
 await writeFile("public/theme.js", await readFile("src/theme.ts"));
 await mkdir(".generated/src", { recursive: true });
 await Promise.all(
-  ["style.css", "refresh.css", "main.ts"].map((name) =>
+  ["style.css", "refresh.css", "main.ts", "share.ts"].map((name) =>
     copyFile(`src/${name}`, `.generated/src/${name}`),
   ),
 );

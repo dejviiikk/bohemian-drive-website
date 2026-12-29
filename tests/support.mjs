@@ -62,7 +62,7 @@ try {
   );
   await page.goto(base + "/");
   assert.ok(
-    (await page.locator(".front-release").innerText()).includes("Windows"),
+    (await page.locator(".mobile-platform").innerText()).includes("Windows"),
   );
   assert.equal(
     await page.locator(`.front-video a[href="${media.videos[0].url}"]`).count(),
@@ -84,7 +84,7 @@ try {
       await page.goto(base + home);
       await page.evaluate(() => document.fonts.ready);
       assert.equal(await page.locator(".front-intro p").textContent(), editorial[lang].regionText);
-      const cta = await page.locator(".front-download .button").boundingBox();
+      const cta = await page.locator(".front-download .button:visible").boundingBox();
       const scene = await page.locator(".front-scene").boundingBox();
       assert.ok(cta.y >= 0 && cta.y + cta.height < 667, `Download above fold: ${lang} ${width}`);
       assert.ok(cta.height >= 44 && cta.width >= width - 40, `Full-width touch target: ${lang} ${width}`);

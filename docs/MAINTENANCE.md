@@ -1,4 +1,4 @@
-# Bohemian Drive — Official Website 0.0.5
+# Bohemian Drive — Official Website 0.0.6
 
 Oficiální statický web hry od Dejvax. Čeština a angličtina, 14 předgenerovaných stránek, TypeScript a Vite. Bez backendu, analytiky, cookies a GitHub Actions. Cloudflare Pages je propojené s GitHubem. Push do main spouští automatické produkční nasazení; jeho výsledek se ověřuje přes Cloudflare Pages check v GitHubu a veřejný web.
 
@@ -44,12 +44,12 @@ Alternativa Workers Static Assets: použij tentýž `dist/` jako assets director
 
 ## Co je skutečně ověřené
 
-- Snapshot hry a jeho commit jsou v `content/source.json`. Verze 0.0.5 je připravená z větve `feat/0.2.0-a-new-identity`; po jejím sloučení spusť synchronizaci znovu z `main`.
+- Snapshot hry a jeho commit jsou v `content/source.json`. Web 0.0.6 navazuje na sloučenou verzi webu 0.0.5 a zachovává její schválený obsah hry 0.2.0.
 - Novinky pochází přímo z dvojjazyčných `assets/news/*.json`. Úplný changelog hry se nezveřejňuje, protože ve starších verzích jmenuje skutečné značky.
 - Mapa a obsah jsou ověřené proti README/changelogu, nikoli odhadnuté z obrázků. Neuvádíme neověřený výkon ani smyšlené minimální HW požadavky.
 - Všech 17 screenshotů je z verze 0.2.0 a z `docs/images/0.2.0`. Verze je uvedená u každého snímku. Převod WebP mění pouze kompresi a rozlišení.
 - Vlastník dne 28. 12. 2026 schválil zveřejnění vybraných screenshotů a informací ze soukromého repozitáře. Zdrojový kód hry se nekopíruje.
-- Veřejný repozitář `bohemian-drive-downloads` obsahuje ověřené vydání 0.1.12. SHA-256 a velikosti jsou v `public/release.json`. Soukromé release se nepoužívají. Vlastník výslovně schválil přímé odkazy pro `v0.1.12` dne 29. 12. 2026. Potvrzení v `site.config.mjs` platí pouze pro tento tag.
+- Veřejný repozitář `bohemian-drive-downloads` obsahuje ověřené vydání 0.2.0. SHA-256 a velikosti jsou v `public/release.json`. Soukromé release se nepoužívají. Vlastník výslovně schválil přímé odkazy pro `v0.2.0` dne 29. 12. 2026. Potvrzení v `site.config.mjs` platí pouze pro tento tag.
 
 ## Synchronizace novinek při aktualizaci hry
 
@@ -102,11 +102,20 @@ Součástí webu je CSP pro statické soubory, zákaz vkládání do cizích rá
 - `content/news.json`, `source.json`, `images.json`: schválené zdrojové podklady.
 - `scripts/generate.mjs`: statické HTML, SEO, sitemap a robots.
 - `src/style.css`, `src/main.ts`: vzhled a malé progresivní interakce.
+- `src/share.ts`: systémové sdílení odkazu, Clipboard API a ruční kopírování; generátor jej kopíruje do `.generated/src` spolu s hlavním skriptem.
 - `public/images`, `public/fonts`: lokální optimalizované obrázky a licencovaná písma.
 - `.generated/`, `dist/`: generované a ignorované soubory.
 - `tests/`: pravidla release a funkční prohlížečové kontroly.
 
 © 2026 Dejvax. Texty, herní snímky a značka Bohemian Drive: všechna práva vyhrazena. Cizí ochranné známky patří příslušným vlastníkům; web nedeklaruje jejich souhlas ani sponzorství. Písma Manrope a Barlow Condensed jsou distribuována pod přiloženými SIL Open Font License. Žádná licence k cizím značkám se neuděluje.
+
+## Mobilní sdílení a testování 0.0.6
+
+Sdílená adresa vzniká ze `siteUrl` a jazykové cesty Stažení při buildu, nikoli z aktuálního `location.href`. Nikdy proto neobsahuje parametry příchozího odkazu, fragment ani doménu náhledového deploymentu. Web nečte cílovou aplikaci, příjemce ani e-mail a neukládá údaj o sdílení. Stavové zprávy se překládají v `content/editorial.mjs` a oznamují přes `role="status"`.
+
+`npm run test:mobile` simuluje nativní sdílení, zrušení, odmítnutí, nepodporované API a chybu schránky. Testuje čisté adresy, klávesnicové spuštění, návrat fokusu, ručně označenou adresu, ZIP, správný tag, návod a SHA-256 v CZ/EN při 390 px i desktopu; ukládá snímky do `test-results/0.0.6`. Nativní dialog telefonu a doručení do jiné aplikace je nutné ověřit na skutečném zařízení. Pro sdílení a Clipboard API je potřeba zabezpečený kontext (HTTPS nebo lokální náhled).
+
+Verze 0.0.6 je připravována v PR. Podle aktuálního zadání vlastníka vyžaduje sloučení do `main` výslovný souhlas; náhled větve není produkční zveřejnění. Před sloučením zkontroluj PR, snímky a Cloudflare kontrolu, po schváleném sloučení ověř produkční web.
 
 ## Schválení konkrétního vydání a sociální profily
 

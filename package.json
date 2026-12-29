@@ -1,6 +1,6 @@
 {
   "name": "bohemian-drive-website",
-  "version": "0.0.5",
+  "version": "0.0.6",
   "private": true,
   "type": "module",
   "scripts": {
@@ -14,7 +14,8 @@
     "test:browser": "node tests/browser.mjs",
     "test:launch": "node tests/launch.mjs",
     "test:support": "node tests/support.mjs",
-    "test:theme": "node tests/theme.mjs"
+    "test:theme": "node tests/theme.mjs",
+    "test:mobile": "node tests/mobile.mjs"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.11.0",
