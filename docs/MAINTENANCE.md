@@ -44,12 +44,12 @@ Alternativa Workers Static Assets: použij tentýž `dist/` jako assets director
 
 ## Co je skutečně ověřené
 
-- Snapshot hry a jeho commit jsou v `content/source.json`. Web 0.0.6 navazuje na sloučenou verzi webu 0.0.5 a zachovává její schválený obsah hry 0.2.0.
+- Snapshot hry a jeho commit jsou v `content/source.json`. Web 0.0.6 navazuje na sloučenou verzi webu 0.0.5; po samostatném schválení `v0.2.1` byly novinky a metadata aktualizovány z ověřeného vzdáleného commitu hry. Snímky zůstávají z 0.2.0 a mají uvedenou skutečnou verzi.
 - Novinky pochází přímo z dvojjazyčných `assets/news/*.json`. Úplný changelog hry se nezveřejňuje, protože ve starších verzích jmenuje skutečné značky.
 - Mapa a obsah jsou ověřené proti README/changelogu, nikoli odhadnuté z obrázků. Neuvádíme neověřený výkon ani smyšlené minimální HW požadavky.
 - Všech 17 screenshotů je z verze 0.2.0 a z `docs/images/0.2.0`. Verze je uvedená u každého snímku. Převod WebP mění pouze kompresi a rozlišení.
 - Vlastník dne 28. 12. 2026 schválil zveřejnění vybraných screenshotů a informací ze soukromého repozitáře. Zdrojový kód hry se nekopíruje.
-- Veřejný repozitář `bohemian-drive-downloads` obsahuje ověřené vydání 0.2.0. SHA-256 a velikosti jsou v `public/release.json`. Soukromé release se nepoužívají. Vlastník výslovně schválil přímé odkazy pro `v0.2.0` dne 29. 12. 2026. Potvrzení v `site.config.mjs` platí pouze pro tento tag.
+- Veřejný repozitář `bohemian-drive-downloads` obsahuje ověřené vydání 0.2.1. SHA-256 a velikosti jsou v `public/release.json`. Soukromé release se nepoužívají. Vlastník výslovně schválil přímé odkazy pro `v0.2.1` dne 29. 12. 2026. Potvrzení v `site.config.mjs` platí pouze pro tento tag.
 
 ## Synchronizace novinek při aktualizaci hry
 
@@ -115,7 +115,7 @@ Sdílená adresa vzniká ze `siteUrl` a jazykové cesty Stažení při buildu, n
 
 `npm run test:mobile` simuluje nativní sdílení, zrušení, odmítnutí, nepodporované API a chybu schránky. Testuje čisté adresy, klávesnicové spuštění, návrat fokusu, ručně označenou adresu, ZIP, správný tag, návod a SHA-256 v CZ/EN při 390 px i desktopu; ukládá snímky do `test-results/0.0.6`. Nativní dialog telefonu a doručení do jiné aplikace je nutné ověřit na skutečném zařízení. Pro sdílení a Clipboard API je potřeba zabezpečený kontext (HTTPS nebo lokální náhled).
 
-Verze 0.0.6 je připravována v PR. Podle aktuálního zadání vlastníka vyžaduje sloučení do `main` výslovný souhlas; náhled větve není produkční zveřejnění. Před sloučením zkontroluj PR, snímky a Cloudflare kontrolu, po schváleném sloučení ověř produkční web.
+Verze 0.0.6 byla po výslovném souhlasu vlastníka sloučena přes PR #4 a ověřena na produkci. Podle zadání vlastníka vyžaduje zveřejnění přes `main` jeho souhlas; náhled větve není produkční zveřejnění. Pro změnu přímých odkazů musí souhlas výslovně zahrnovat konkrétní herní tag. Po schváleném sloučení ověř produkční web.
 
 ## Schválení konkrétního vydání a sociální profily
 

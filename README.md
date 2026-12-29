@@ -44,10 +44,10 @@ Pokud je jméno volné, vznikne **https://bohemian-drive.pages.dev** bez registr
 
 ## Obsah a vydání
 
-- Hra: **0.2.0 DEV**, vzdálená větev `main`, commit `c5160864411d6a6e3fc1e2ec84ee9b3bd462cc95`. Místní nepushnutý obsah se nepoužívá.
-- Novinky (23 verzí) pocházejí z `assets/news`. Statistiky mapy jsou automaticky načtené z README hry: 5 × 3 km, 47,7 km asfaltu, 20,2 km lesních/polních cest, 2,9 km pěších tras a 211 budov Javorova.
+- Hra: **0.2.1 DEV**, vzdálená větev `main`, commit `b0b30b71c39597c21958792f947c69670201f721`. Místní nepushnutý obsah se nepoužívá.
+- Novinky (24 verzí) pocházejí z `assets/news`. Statistiky mapy jsou automaticky načtené z README hry: 5 × 3 km, 47,7 km asfaltu, 20,2 km lesních/polních cest, 2,9 km pěších tras a 211 budov Javorova.
 - Sedmnáct autentických snímků z verze 0.2.0, původ je v `content/images.json`. Zdrojový kód hry se nekopíruje.
-- Instalátor a ZIP 0.2.0 jsou anonymně stažené a ověřené proti přesné velikosti a SHA-256 z GitHub Releases. Schválení přímých odkazů se řídí přesným tagem v `downloadRightsApproval`; technické ověření jej nemění. Web nepřidává tvrzení o licencích konkrétních firem.
+- Instalátor a ZIP 0.2.1 jsou anonymně stažené a ověřené proti přesné velikosti a SHA-256 z GitHub Releases. Vlastník dne 29. 12. 2026 výslovně schválil přímé odkazy pro `v0.2.1`. Schválení v `downloadRightsApproval` platí pouze pro tento tag; technické ověření jej nemění.
 
 Aktualizace obsahu probíhá lokálně u vývojáře a následným commitem:
 
@@ -77,7 +77,7 @@ Na úvodu a stránce Stažení se při šířce do 600 px s JavaScriptem nabíz�
 
 Viditelně uvádí Windows PC, přímý ZIP zůstává vedlejší odkaz. Desktop a prohlížeč bez JavaScriptu dál dostávají přímý schválený instalátor. Žádné e-maily, parametry kampaní ani externí služba se nepřidávají. Stránka Stažení obsahuje návod ke spuštění, pravdivé upozornění na nepodepsaný program, příkaz `Get-FileHash`, skutečný otisk instalátoru a odkaz na formulář hlášení chyby hry.
 
-Schválené vydání zůstává `v0.2.0`; dostupná `v0.2.1` nebyla synchronizována bez nového výslovného schválení tagu. `site.config.mjs` ani veřejná release metadata se touto aktualizací nemění. Podrobnosti testů, limity ověření telefonu a snímky jsou v [docs/QA-0.0.6.md](docs/QA-0.0.6.md). Novou cílenou kontrolu spustíš příkazem `npm run test:mobile` nad běžícím náhledem.
+Web 0.0.6 byl původně zveřejněný s `v0.2.0`. Po samostatném výslovném schválení vlastníka dne 29. 12. 2026 jsou novinky i veřejné soubory synchronizované s `v0.2.1`; ověření je v [docs/QA-game-0.2.1.md](docs/QA-game-0.2.1.md). Podrobnosti mobilních testů, limity ověření telefonu a původní snímky jsou v [docs/QA-0.0.6.md](docs/QA-0.0.6.md). Cílenou kontrolu spustíš příkazem `npm run test:mobile` nad běžícím náhledem.
 
 ## Web 0.0.4 — Our Fictional Region
 
