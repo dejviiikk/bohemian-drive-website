@@ -1,5 +1,41 @@
 [
   {
+    "version": "0.1.12",
+    "date": "2026-12-29",
+    "name": {
+      "cs": "Oprava obrazu",
+      "en": "Visual Fix"
+    },
+    "notes": {
+      "cs": {
+        "new": [],
+        "improved": [
+          "Stromy v noci nejsou černé siluety: v korunách je vidět struktura listí a jehličí, noc přitom zůstává tmavá.",
+          "Přechody mezi podrobnými a jednoduššími modely domů, stromů a aut jsou delší a méně nápadné."
+        ],
+        "fixed": [
+          "Garážová vrata, dveře, výlohy a fasády už neproblikávají tam, kde ležely dvě plochy přesně v jedné rovině. Opraveno je přes padesát modelů.",
+          "Keře, ploty a další drobné věci v dálce už při příjezdu nezmizí, aby se o chvíli později zase objevily. Vzdálené skupiny se ztrácejí plynule.",
+          "Tyto chyby nahlásili hráči na TikToku. Děkujeme."
+        ],
+        "optimized": []
+      },
+      "en": {
+        "new": [],
+        "improved": [
+          "Trees are no longer black silhouettes at night: leaves and needles show their structure, while the night stays dark.",
+          "Houses, trees and cars change between detailed and simpler models over a longer distance, so the change is less visible."
+        ],
+        "fixed": [
+          "Garage gates, doors, shop windows and facades no longer flicker where two surfaces lay in exactly the same plane. More than fifty models are repaired.",
+          "Bushes, fences and other small things in the distance no longer vanish on approach only to return a moment later. Distant groups fade out smoothly.",
+          "These problems were reported by players on TikTok. Thank you."
+        ],
+        "optimized": []
+      }
+    }
+  },
+  {
     "version": "0.1.11",
     "date": "2026-12-28",
     "name": {

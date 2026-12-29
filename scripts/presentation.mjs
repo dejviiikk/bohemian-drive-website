@@ -70,7 +70,7 @@ export function homePage(ctx) {
     <div class="front-launch wrap"><div><p class="front-tagline">${c.tagline}</p><p class="front-platform">${t.free}</p></div><div class="front-download">${primary}${link(r.download, c.endLink, "front-release-link")}</div></div>
     <div class="front-release wrap"><span class="hero-status">${source.version} DEV</span>${verifiedInstaller ? `<span class="hero-release">${c.published}: ${date(release.publishedAt, lang)} / ${number(verifiedInstaller.size, lang)} ${c.bytes}</span>` : ""}<span>${c.mobilePlatform}</span></div>
   </section>
-  <section class="front-intro wrap"><h2>${t.about}</h2><div><p>${t.intro}</p>${link(r.about, t.see, "text-link")}</div></section>
+  <section class="front-intro wrap"><h2>${t.about}</h2><div><p>${c.regionText}</p>${link(r.about, t.see, "text-link")}</div></section>
   <section class="front-places wrap" aria-label="${t.world}"><div class="front-location front-location-town">${photo("town", lang)}<div><h2>${t.city}</h2><p>${c.cityIntro}</p></div></div><div class="front-location front-location-forest">${photo("forest", lang)}<div><h2>${t.forest}</h2><p>${c.countryIntro}</p></div></div><div class="front-location front-location-drive">${photo("cockpit", lang)}<div><h2>${t.drive}</h2><p>${c.carsText}</p></div></div></section>
   <section class="front-activities wrap"><dl>${c.activities.map(([title, text]) => `<div><dt>${title}</dt><dd>${text}</dd></div>`).join("")}</dl><p>${c.prototype}</p></section>
   <section class="front-news"><div class="wrap"><div class="front-section-head"><h2>${t.news}</h2>${link(r.news, t.all, "text-link")}</div><div class="front-news-list">${news
@@ -101,7 +101,7 @@ export function supportPage(ctx) {
         ([q, a], i) =>
           `<details class="faq" ${i === 0 ? "open" : ""}><summary>${q}<span aria-hidden="true">+</span></summary><p>${esc(a)}</p></details>`,
       )
-      .join("")}</div></section>
+      .join("")}</div><details class="faq region-faq"><summary>${c.regionQuestion}<span aria-hidden="true">+</span></summary><p>${esc(c.regionText)}</p></details></section>
     <section id="diagnostics" class="help-section"><h2>${c.diagnosticsTitle}</h2><ol class="diagnostic-steps">${c.diagnosticSteps.map((text) => `<li>${esc(text)}</li>`).join("")}</ol><code class="data-path">%APPDATA%\\BohemianDrive</code><p>${c.savesHelp}</p></section>
     <section id="report" class="help-section"><h2>${c.reportLink}</h2><p>${c.reportIntro}</p>${link(config.gameIssuesUrl, c.reportLink, "button secondary")}<h3>${c.suggestionTitle}</h3><p>${c.suggestionText}</p>${link(config.suggestionsUrl, c.suggestionLink, "text-link")}<p class="fine-print">${link(config.issuesUrl, lang === "cs" ? "Problém se samotným webem" : "A problem with this website")} · ${link(r.rights, c.rightsShort)}</p></section>
   </div></div>`;

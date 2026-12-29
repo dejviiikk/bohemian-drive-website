@@ -2,8 +2,11 @@ import { chromium } from "@playwright/test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import config from "../site.config.mjs";
+import { downloadsEnabled } from "../scripts/release-policy.mjs";
+import { editorial } from "../content/editorial.mjs";
 const base = process.env.TEST_URL || "http://127.0.0.1:4173";
 const media = JSON.parse(await readFile("content/media.json", "utf8"));
+const release = JSON.parse(await readFile("public/release.json", "utf8"));
 const browser = await chromium.launch({ channel: "chromium", headless: true });
 try {
   const context = await browser.newContext({
@@ -68,10 +71,34 @@ try {
   assert.equal(await page.locator("iframe").count(), 0);
   assert.equal(
     await page.locator(".front-download a.button").getAttribute("href"),
-    JSON.parse(await readFile("public/release.json", "utf8")).files.find(
+    downloadsEnabled(release, config) ? release.files.find(
       (file) => file.name === config.installerName,
-    ).url,
+    ).url : "/stazeni/",
   );
+  for (const [lang, home, support, download] of [
+    ["cs", "/", "/podpora/", "/stazeni/"],
+    ["en", "/en/", "/en/support/", "/en/download/"],
+  ]) {
+    for (const width of [320, 375, 600]) {
+      await page.setViewportSize({ width, height: 667 });
+      await page.goto(base + home);
+      await page.evaluate(() => document.fonts.ready);
+      assert.equal(await page.locator(".front-intro p").textContent(), editorial[lang].regionText);
+      const cta = await page.locator(".front-download .button").boundingBox();
+      const scene = await page.locator(".front-scene").boundingBox();
+      assert.ok(cta.y >= 0 && cta.y + cta.height < 667, `Download above fold: ${lang} ${width}`);
+      assert.ok(cta.height >= 44 && cta.width >= width - 40, `Full-width touch target: ${lang} ${width}`);
+      assert.ok(cta.y + cta.height <= scene.y, `Download before screenshot: ${lang} ${width}`);
+    }
+    await page.goto(base + support);
+    await page.locator(".region-faq summary").click();
+    assert.equal(await page.locator(".region-faq p").textContent(), editorial[lang].regionText);
+    assert.ok(await page.locator(".region-faq p").isVisible());
+    await page.goto(base + home);
+    await page.locator(".front-release-link").click();
+    assert.ok(page.url().endsWith(download));
+  }
+  await page.goto(base + "/");
   await page.locator('[data-scene="night"]').click();
   assert.equal(
     await page.locator('[data-scene="night"]').getAttribute("aria-pressed"),
@@ -94,7 +121,7 @@ try {
   );
   await browser.close();
   console.log(
-    "PASS: 14 pages at 320px, diagnostics path and anchor, suggestions vs bug report, Windows mobile notice, verified video link without iframe, direct approved installer CTA.",
+    "PASS: 14 pages at 320px, diagnostics, separate contacts, verified video, release-gated CTA; CZ/EN fictional-region home and FAQ, above-fold full-width download at 320/375/600px and localized release links.",
   );
 } finally {
   await browser.close();

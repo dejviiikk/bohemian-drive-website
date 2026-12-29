@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.1.12 DEV - Visual Fix (2026-12-29)
+
+### Fixed
+- Surfaces of two materials in exactly one plane, which flickered (z-fighting): gates of garages, the fire station and the paint shop, doors in the socles of houses,
+  shop windows, facades and balconies, 57 models. The surface behind stepped back by 15 mm in the Blender sources, only where the surfaces overlap and can be seen
+  (`tools/blender/separate_faces.py`). The export refuses such surfaces from now on.
+- Bushes, fences, hedges and other small objects vanished when their sector came nearer than 165 m and returned a moment later, because the joined piece of a
+  sector showed them farther than their own distance. The last model of a joined object now stays as long as the joined piece.
+- Joined pieces of distant sectors fade out instead of vanishing in one picture.
+
+### Changed
+- The cross-fade between models of houses, plants and cars begins at 85 % of the distance instead of 92 %. The distances themselves are the same.
+- Leaves and needles get a little light of the night sky, so that trees at night are not black shapes.
+
 ## 0.1.11 DEV - First Journey (2026-12-28)
 
 ### Added
