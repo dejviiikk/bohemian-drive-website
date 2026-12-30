@@ -24,26 +24,27 @@ export const editorial = {
       "Ne. Od verze 0.2.0 jsou všechny firmy, automobilky i auta vymyšlené pro tuto hru. Uložená jízda ze starší verze zůstane: auto dostane nové jméno a podobu, peníze, kilometry i objevená místa se nemění.",
     lineupTitle: "Dvě automobilky, které jinde nenajdeš.",
     lineupIntro:
-      "Dravan a Karvela existují jen v Javorovsku. Každé z pěti aut má vlastní motor, zvuk, převodovku a poháněná kola.",
+      "Dravan a Karvela existují jen v Javorovsku. Každé ze šesti aut má vlastní motor, zvuk, převodovku a poháněná kola.",
     lineup: {
       raroh: "Rodinný kombík s naftovým motorem.",
       postolka: "Malé auto do města i na okresky.",
       nerio: "Hatchback, který rád vytáčí motor.",
       lunak: "Liftback z konce devadesátých let. Střešní okno se otevírá klávesou N.",
       bresna: "Terénní kombík na polní cesty.",
+      kane: "Starší sedan z první poloviny osmdesátých let s pohonem zadních kol.",
     },
     cityHeading: "Javorov a cesty kolem něj.",
     cityIntro:
-      "Staré Město, sídliště Na Stráni i nové domy Za Parkem. Z města je to jen pár zatáček do Dolan, Lesné, Kamenice nebo Hrádku a kousek dál do Úpice.",
+      "Staré Město, sídliště Na Stráni, domy Za Parkem a nová čtvrť U Nádraží s hlavním nádražím. Z města je to jen pár zatáček do Dolan, Lesné nebo Kamenice, dál přes Hrádek do Zádolí a do Úpice.",
     countryHeading: "Z asfaltu mezi stromy.",
     countryIntro:
-      "Lesní cesty, pole, kopce a údolí Javorové. Změní se povrch, počasí i světlo. Kam pojedeš dál, je na tobě.",
+      "Lesní cesty, pole, kopce a údolí Javorové. Změní se povrch, světlo i počasí, od slunce až po sníh. Kam pojedeš dál, je na tobě.",
     drivingHeading: "Vyber si auto. Vydej se po svém.",
     carsText:
-      "Pět aut dvou smyšlených automobilek, Dravan a Karvela. Automatická i manuální převodovka, pohled ze sedadla řidiče a možnost kdykoli vystoupit.",
+      "Šest aut dvou smyšlených automobilek, Dravan a Karvela. Automatická i manuální převodovka, pohled ze sedadla řidiče a možnost kdykoli vystoupit.",
     activities: [
       ["Volná jízda", "Vlastní trasa, navigace nebo jen další odbočka."],
-      ["Práce a tankování", "Rozvážej zásilky, vydělej koruny a doplň palivo."],
+      ["Práce a tankování", "Rozvážej zásilky nebo voz lidi taxíkem. Vydělej koruny a doplň palivo."],
       [
         "Výlety a První cesta",
         "Vydej se po zastávkách nebo začni nepovinnou projížďkou pro nové hráče.",
@@ -53,7 +54,7 @@ export const editorial = {
     mediaIntro:
       "Krátká ukázka ze hry. Další videa a záběry z vývoje najdeš na oficiálních profilech.",
     watchVideo: "Přehrát na YouTube",
-    videoImageNote: "Doprovodný snímek ze hry, verze 0.2.0 DEV. Není z tohoto videa.",
+    videoImageNote: "Doprovodný snímek ze hry, verze 0.2.2 DEV. Není z tohoto videa.",
     socialDescriptions: {
       youtube: "Herní videa",
       instagram: "Obrázky a záběry",
@@ -135,28 +136,29 @@ export const editorial = {
       "No. Since version 0.2.0 every company, car maker and car is invented for this game. A drive saved in an older version stays: the car gets a new name and look, while money, kilometres and discovered places do not change.",
     lineupTitle: "Two car makers you will not find elsewhere.",
     lineupIntro:
-      "Dravan and Karvela exist only in Javorovsko. Each of the five cars has its own engine, sound, gearbox and driven wheels.",
+      "Dravan and Karvela exist only in Javorovsko. Each of the six cars has its own engine, sound, gearbox and driven wheels.",
     lineup: {
       raroh: "A family estate with a diesel engine.",
       postolka: "A small car for the town and country roads.",
       nerio: "A hatchback that likes high revs.",
       lunak: "A liftback of the late nineties. The N key opens its sunroof.",
       bresna: "An off-road estate for field roads.",
+      kane: "An older saloon of the early eighties with rear-wheel drive.",
     },
     cityHeading: "Javorov and the roads around it.",
     cityIntro:
-      "The Old Town, Na Stráni estate and new houses in Za Parkem. A few bends take you out of town towards Dolany, Lesná, Kamenice or Hrádek, and a little further to Úpice.",
+      "The Old Town, Na Stráni estate, the houses of Za Parkem and the new U Nádraží quarter with the main station. A few bends take you out of town towards Dolany, Lesná or Kamenice, and on past Hrádek to Zádolí and Úpice.",
     countryHeading: "From asphalt to forest roads.",
     countryIntro:
-      "Forest tracks, fields, hills and the Javorová valley. The road surface, weather and light change along the way. Where you go next is up to you.",
+      "Forest tracks, fields, hills and the Javorová valley. The road surface, the light and the weather change along the way, from sunshine to snow. Where you go next is up to you.",
     drivingHeading: "Choose a car. Take your own route.",
     carsText:
-      "Five cars of two invented makers, Dravan and Karvela. Automatic or manual transmission, a view from the driver’s seat, and the freedom to get out.",
+      "Six cars of two invented makers, Dravan and Karvela. Automatic or manual transmission, a view from the driver’s seat, and the freedom to get out.",
     activities: [
       ["Free driving", "Your own route, navigation or just the next turn."],
       [
         "Jobs and refuelling",
-        "Deliver shipments, earn Czech crowns and fill the tank.",
+        "Deliver shipments or drive people around in a taxi. Earn Czech crowns and fill the tank.",
       ],
       [
         "Trips and First journey",
@@ -167,7 +169,7 @@ export const editorial = {
     mediaIntro:
       "A short look at the game. Find more videos and development footage on the official profiles.",
     watchVideo: "Watch on YouTube",
-    videoImageNote: "Accompanying in-game screenshot, version 0.2.0 DEV. It is not from this video.",
+    videoImageNote: "Accompanying in-game screenshot, version 0.2.2 DEV. It is not from this video.",
     socialDescriptions: {
       youtube: "Gameplay videos",
       instagram: "Screenshots and footage",

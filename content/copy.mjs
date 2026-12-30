@@ -53,6 +53,12 @@ export const copy = {
       nerio: "Karvela Nerio 1.6",
       lunak: "Dravan Luňák 1.6 Sezóna",
       bresna: "Karvela Bresna 2.0 D",
+      kane: "Dravan Káně 1.2 L",
+      station: "Hlavní nádraží v Javorově",
+      train: "Motorový vlak na trati Javorovskem",
+      crossing: "Zavřené závory na železničním přejezdu",
+      zadoli: "Náves v Zádolí",
+      winter: "Sníh před hlavním nádražím v Javorově",
     },
     screenshot: "Snímek ze hry",
     enlarge: "Zvětšit snímek",
@@ -63,19 +69,23 @@ export const copy = {
     features: [
       [
         "Volná jízda",
-        "Vyber si z pěti vozidel. Jezdi s automatickou nebo manuální převodovkou, sleduj navigaci nebo si najdi vlastní trasu.",
+        "Vyber si ze šesti vozidel. Jezdi s automatickou nebo manuální převodovkou, sleduj navigaci nebo si najdi vlastní trasu.",
       ],
       [
         "Města a vesnice",
-        "Javorov, Úpice, Dolany, Lesná, Kamenice, Hrádek a Luby. Náměstí, sídliště, obchody i malé návsi jsou propojené jednou silniční sítí.",
+        "Javorov, Úpice, Dolany, Lesná, Kamenice, Hrádek, Zádolí a Luby. Náměstí, sídliště, obchody i malé návsi jsou propojené jednou silniční sítí.",
       ],
       [
         "Příroda a terén",
-        "Kopce, řeka Javorová, lesy a polní cesty. Asfalt, štěrk, tráva i bláto mají rozdílnou přilnavost. Den, noc, déšť a mlha mění podmínky jízdy.",
+        "Kopce, řeka Javorová, lesy a polní cesty. Asfalt, štěrk, tráva i bláto mají rozdílnou přilnavost. Den, noc, déšť, mlha a sníh mění podmínky jízdy.",
       ],
       [
         "Dopravní provoz",
-        "Osobní auta, dodávky, náklaďáky, autobusy na zastávkách i traktory. Chodci, křižovatky a přechody. Práce na silnici, poruchy a uzavírky se mezi jízdami mění.",
+        "Osobní auta, dodávky, náklaďáky, autobusy na zastávkách i traktory. Chodci, přechody a semafory na rušných křižovatkách. Práce na silnici, poruchy a uzavírky se mezi jízdami mění.",
+      ],
+      [
+        "Železnice",
+        "Po trati jezdí vlak a staví v Javorově a v Kamenici. Závory se před ním zavřou a auta počkají.",
       ],
       [
         "Vlastní postava",
@@ -83,7 +93,7 @@ export const copy = {
       ],
       [
         "Zakázky a ekonomika",
-        "Přijmi dobrovolnou rozvážku u firmy, vyzvedni zásilku a doruč ji. Odměna v korunách a průběh jízdy se ukládají.",
+        "Přijmi dobrovolnou rozvážku u firmy, vyzvedni zásilku a doruč ji, nebo odvez člověka taxíkem. Odměna v korunách a průběh jízdy se ukládají.",
       ],
       [
         "Obchod",
@@ -94,8 +104,8 @@ export const copy = {
         "V Momentce změníš kola, pneumatiky, podvozek, brzdy i výkon motoru. Každý díl mění jízdu.",
       ],
       [
-        "Zrcátka a fotorežim",
-        "Zrcátka ukazují dění za autem a dají se vypnout. Klávesa Q zastaví svět a pustí tě do něj s kamerou.",
+        "Zrcátka, fotorežim a filmový režim",
+        "Zrcátka ukazují dění za autem a dají se vypnout. Klávesa Q zastaví svět a pustí tě do něj s kamerou. Klávesa F6 natáčí jízdu zepředu, z boku, od kola, shora i z krajnice.",
       ],
       [
         "Tankování",
@@ -103,7 +113,7 @@ export const copy = {
       ],
       [
         "Turistické výlety",
-        "Pět dobrovolných tras: úvodní jízda, do kopců, lesem, kolem Javorova a do Úpice s Luby. Navigace vede mezi zastávkami, bez časového limitu a trestů.",
+        "Šest dobrovolných tras: úvodní jízda, do kopců, lesem, kolem Javorova, do Úpice s Luby a za výhledy. Navigace vede mezi zastávkami, bez časového limitu a trestů.",
       ],
     ],
     regionTitle: "Javorovsko v číslech",
@@ -129,7 +139,7 @@ export const copy = {
     socialTitle: "Sleduj Bohemian Drive",
     districtTitle: "Javorov – Za Parkem",
     districtText:
-      "Na svahu za městským parkem přibyly ulice Za Parkem, Slunečná a Sadová: 14 rodinných domů se zahradami, 3 bytové domy, hřiště, dvě parkoviště a autobusová zastávka. Na Stráni pokračuje až na silnici II/187. Javorov má podle aktuálních dat {buildings} budov.",
+      "Na svahu za městským parkem přibyly ulice Za Parkem, Slunečná a Sadová: 14 rodinných domů se zahradami, 3 bytové domy, hřiště, dvě parkoviště a autobusová zastávka. Na Stráni pokračuje až na silnici II/187. Na západě přibyla čtvrť U Nádraží s náměstím a hlavním nádražím. Javorov má podle aktuálních dat {buildings} budov.",
     releaseVersion: "Veřejná verze",
     releaseDate: "Datum vydání",
     installerSize: "Velikost instalátoru",
@@ -199,11 +209,23 @@ export const copy = {
         "Kde jsou logy a uložená data?",
         "Výchozí složka je %APPDATA%\\BohemianDrive. startup.log popisuje poslední spuštění, crash.log pády, settings.json nastavení a save.json uloženou jízdu. Snímky obrazovky jsou ve složce screenshots. Před změnami si uloženou jízdu zálohuj.",
       ],
-      ["Je to na mobil?", "Ne. Bohemian Drive je nyní jen pro Windows PC."],
-      ["Funguje volant?", "Hra podporuje volant, pedály a řadicí páku. Se skutečným volantem ale nebyla testována a nemá silovou odezvu (force feedback)."],
+      ["Na čem hra běží?", "Jen na počítači s Windows 10 nebo 11 (64bitová verze). Na mobil, konzole, macOS ani Linux hra není."],
+      ["Funguje volant?", "Hra podporuje volant, pedály a řadicí páku. Na skutečném volantu ale vyzkoušená není, jen se simulovanými signály, a nemá silovou odezvu (force feedback)."],
       ["Je hra na Steamu nebo v prohlížeči?", "Ne. Hru si stáhneš z tohoto webu a spustíš ve Windows."],
       ["Kolik hra stojí?", "Současná vývojová verze je zdarma."],
       ["Kde nahlásit chybu?", "Herní chybu nahlas přes formulář v GitHub Issues. Přilož verzi hry a postup, jak chybu zopakovat.", "gameIssuesUrl"],
+    ],
+    shortFaqTitle: "Krátce o hře",
+    shortFaqNav: "Krátce o hře",
+    controlsNav: "Auto nereaguje",
+    controlsTitle: "Auto nereaguje nebo motor vytáčí",
+    controlsIntro:
+      "Auto nejede na plyn ani na brzdu, nebo motor sám drží otáčky? Příčinu u hráčů zatím neznáme. Nejdřív aktualizuj na verzi 0.3.0: ovladač bez kalibrace v ní už nedrží plyn ani brzdu, hra na něj upozorní a klávesnice řídí vždy. Když potíž trvá, zkus tenhle postup a napiš nám, jak dopadl.",
+    controlsSteps: [
+      "Ukonči hru a odpoj od počítače volanty, pedály, joysticky, gamepady a další herní ovladače.",
+      "Spusť hru znovu jen s klávesnicí a zkus se rozjet klávesou W.",
+      "Pokud auto reaguje, připojuj ovladače po jednom a zapiš si, u kterého se potíž vrátí.",
+      "Ať to pomůže, nebo ne, nahlas chybu. Přilož startup.log, verzi hry a názvy připojených ovladačů. Z logu předtím odstraň osobní údaje.",
     ],
     reportTitle: "Nenašel jsi řešení?",
     reportText:
@@ -247,7 +269,7 @@ export const copy = {
     rightsShort: "Ochranné známky a práva",
     privacyShort: "Soukromí",
     madeBy: "Hru i její svět tvoří Dejvax.",
-    websiteVersion: "Web 0.0.7",
+    websiteVersion: "Web 0.0.8",
   },
   en: {
     nav: ["Home", "About", "Download", "News", "Support"],
@@ -304,6 +326,12 @@ export const copy = {
       nerio: "Karvela Nerio 1.6",
       lunak: "Dravan Luňák 1.6 Sezóna",
       bresna: "Karvela Bresna 2.0 D",
+      kane: "Dravan Káně 1.2 L",
+      station: "The main station in Javorov",
+      train: "A railcar on the line through Javorovsko",
+      crossing: "Closed barriers at a level crossing",
+      zadoli: "The village green in Zádolí",
+      winter: "Snow in front of the main station in Javorov",
     },
     screenshot: "In-game screenshot",
     enlarge: "Enlarge screenshot",
@@ -314,19 +342,23 @@ export const copy = {
     features: [
       [
         "Free driving",
-        "Choose from five vehicles. Use automatic or manual transmission, follow navigation or take your own route.",
+        "Choose from six vehicles. Use automatic or manual transmission, follow navigation or take your own route.",
       ],
       [
         "Towns and villages",
-        "Javorov, Úpice, Dolany, Lesná, Kamenice, Hrádek and Luby. Town squares, housing estates, shops and village greens connected by one road network.",
+        "Javorov, Úpice, Dolany, Lesná, Kamenice, Hrádek, Zádolí and Luby. Town squares, housing estates, shops and village greens connected by one road network.",
       ],
       [
         "Nature and terrain",
-        "Hills, the Javorová river, forests and dirt roads. Asphalt, gravel, grass and mud have different grip. Day, night, rain and fog change driving conditions.",
+        "Hills, the Javorová river, forests and dirt roads. Asphalt, gravel, grass and mud have different grip. Day, night, rain, fog and snow change driving conditions.",
       ],
       [
         "Traffic",
-        "Cars, vans, lorries, buses at their stops and tractors. Pedestrians, junctions and crossings. Road works, breakdowns and closures change between drives.",
+        "Cars, vans, lorries, buses at their stops and tractors. Pedestrians, crossings and traffic lights at busy junctions. Road works, breakdowns and closures change between drives.",
+      ],
+      [
+        "Railway",
+        "A train runs on the line and stops in Javorov and Kamenice. The barriers close before it and the cars wait.",
       ],
       [
         "Your character",
@@ -334,7 +366,7 @@ export const copy = {
       ],
       [
         "Jobs and economy",
-        "Accept an optional delivery at a company, collect the shipment and deliver it. Your earnings in Czech crowns and drive progress are saved.",
+        "Accept an optional delivery at a company, collect the shipment and deliver it, or take somebody where they want to go in a taxi. Your earnings in Czech crowns and drive progress are saved.",
       ],
       [
         "Shopping",
@@ -345,8 +377,8 @@ export const copy = {
         "Momentka changes wheels, tyres, suspension, brakes and engine power. Every part changes the drive.",
       ],
       [
-        "Mirrors and photo mode",
-        "Mirrors show what is behind the car and can be switched off. The Q key stops the world and lets you walk through it with a camera.",
+        "Mirrors, photo mode and film mode",
+        "Mirrors show what is behind the car and can be switched off. The Q key stops the world and lets you walk through it with a camera. The F6 key films your drive from the front, the side, a wheel, above or the roadside.",
       ],
       [
         "Refuelling",
@@ -354,7 +386,7 @@ export const copy = {
       ],
       [
         "Leisure trips",
-        "Five optional routes: an introduction, into the hills, through the forest, around Javorov and to Úpice and Luby. Navigation takes you between stops, with no time limit or penalties.",
+        "Six optional routes: an introduction, into the hills, through the forest, around Javorov, to Úpice and Luby, and to the viewpoints. Navigation takes you between stops, with no time limit or penalties.",
       ],
     ],
     regionTitle: "Javorovsko in numbers",
@@ -380,7 +412,7 @@ export const copy = {
     socialTitle: "Follow Bohemian Drive",
     districtTitle: "Javorov – Za Parkem",
     districtText:
-      "On the slope behind the town park, Za Parkem, Slunečná and Sadová streets add 14 family houses with gardens, 3 blocks of flats, a playground, two car parks and a bus stop. Na Stráni now continues to road II/187. Current data lists {buildings} buildings in Javorov.",
+      "On the slope behind the town park, Za Parkem, Slunečná and Sadová streets add 14 family houses with gardens, 3 blocks of flats, a playground, two car parks and a bus stop. Na Stráni now continues to road II/187. The U Nádraží quarter with a square and the main station was added in the west. Current data lists {buildings} buildings in Javorov.",
     releaseVersion: "Public version",
     releaseDate: "Release date",
     installerSize: "Installer size",
@@ -450,11 +482,23 @@ export const copy = {
         "Where are logs and saved data?",
         "The default folder is %APPDATA%\\BohemianDrive. startup.log describes the last launch, crash.log records crashes, settings.json holds settings and save.json holds the saved drive. Screenshots are in the screenshots folder. Back up your saved drive before making changes.",
       ],
-      ["Is it available on mobile?", "No. Bohemian Drive is currently only available for Windows PCs."],
-      ["Does it support a steering wheel?", "The game supports a steering wheel, pedals and a gear lever. It has not been tested with a real wheel and has no force feedback."],
+      ["What does the game run on?", "Only a PC with 64-bit Windows 10 or 11. There is no version for phones, consoles, macOS or Linux."],
+      ["Does it support a steering wheel?", "The game supports a steering wheel, pedals and a gear lever. It has not been tried with a real wheel, only with simulated signals, and has no force feedback."],
       ["Is the game on Steam or playable in a browser?", "No. Download the game from this website and run it on Windows."],
       ["How much does the game cost?", "The current development version is free."],
       ["Where can I report a bug?", "Report game bugs using the GitHub Issues form. Include the game version and steps to reproduce the bug.", "gameIssuesUrl"],
+    ],
+    shortFaqTitle: "The game in short",
+    shortFaqNav: "The game in short",
+    controlsNav: "Car does not respond",
+    controlsTitle: "The car does not respond or the engine keeps revving",
+    controlsIntro:
+      "Does the car ignore the throttle and the brake, or does the engine hold its revs by itself? We do not know yet what causes it for players. First update to version 0.3.0: a controller without a calibration no longer holds the throttle or the brake there, the game tells you about it and the keyboard always drives. If the problem stays, try these steps and tell us how it went.",
+    controlsSteps: [
+      "Quit the game and unplug wheels, pedals, joysticks, gamepads and other game controllers.",
+      "Start the game again with only the keyboard and try to drive off with the W key.",
+      "If the car responds, connect the controllers one by one and note which one brings the problem back.",
+      "Whether it helps or not, report the bug. Attach startup.log, the game version and the names of the connected controllers. Remove personal data from the log first.",
     ],
     reportTitle: "Still need help?",
     reportText:
@@ -498,6 +542,6 @@ export const copy = {
     rightsShort: "Trademarks and rights",
     privacyShort: "Privacy",
     madeBy: "Game and world created by Dejvax.",
-    websiteVersion: "Website 0.0.7",
+    websiteVersion: "Website 0.0.8",
   },
 };

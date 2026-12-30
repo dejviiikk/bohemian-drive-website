@@ -91,7 +91,7 @@ export function homePage(ctx) {
   <section class="front-media wrap"><div class="front-video"><h2>${t.watch}</h2>${media.videos.map((video) => `<a class="front-video-link" href="${esc(video.url)}">${image("landscape", lang)}<span>${c.watchVideo}${arrow}</span></a><p class="front-video-title">${esc(video.title)}</p><p class="fine-print">${c.videoImageNote}</p>`).join("")}</div><div class="front-social"><p>${c.mediaIntro}</p><nav aria-label="${c.socialTitle}">${socialLinks.map(([key, url]) => `<a href="${esc(url)}">${socialNames[key]}${arrow}</a>`).join("")}</nav><div class="front-help"><h2>${t.support}</h2><p>${t.help}</p>${link(r.support, c.supportTitle, "text-link")}</div></div></section>`;
 }
 
-const CARS = ["raroh", "postolka", "nerio", "lunak", "bresna"];
+const CARS = ["raroh", "postolka", "nerio", "lunak", "bresna", "kane"];
 
 function lineupSection({ c, lang, photo }) {
   return `<section class="front-lineup section wrap" id="cars" aria-labelledby="lineup-title"><div class="section-heading"><h2 id="lineup-title">${c.lineupTitle}</h2><p>${c.lineupIntro}</p></div><div class="lineup">${CARS.map((name) => `<div class="lineup-car">${photo(name, lang)}<p>${c.lineup[name]}</p></div>`).join("")}</div></section>`;
@@ -102,20 +102,24 @@ export function aboutPage(ctx) {
   return `${pageHead(c.aboutTitle, c.aboutLead, c.aboutIntro)}<div class="wrap about-opener">${photo("upice", lang)}<p class="fine-print">${c.prototype}</p></div>
   <section class="section wrap about-spread"><div class="about-summary"><h2>${c.cityHeading}</h2><p>${c.worldText}</p><p>${c.districtText.replace("{buildings}", source.stats.javorovBuildings)}</p></div><div class="about-facts"><h2>${c.regionTitle}</h2>${stats(lang)}<p class="fine-print">${c.statsNote.replace("{version}", source.version + " DEV")}</p></div></section>
   <section class="about-driving section"><div class="wrap"><div class="about-driving-heading"><h2>${c.drivingHeading}</h2><p>${c.carsText}</p></div>${photo("cockpit", lang)}<div class="feature-grid">${c.features.map(([title, text]) => `<article class="feature"><h3>${title}</h3><p>${text}</p></article>`).join("")}</div></div></section>
-  <section class="section wrap" id="gallery"><div class="section-heading"><h2>${c.gallery}</h2><p>${c.gameplayText}</p></div><div class="gallery">${["town", "upice", "village", "motorway", "shop", "service", "forest", "character", "night", "map"].map((name) => photo(name, lang)).join("")}</div><p class="technology">${c.technology}</p><div class="actions">${link(r.download, c.download, "button primary")}</div></section>`;
+  <section class="section wrap" id="gallery"><div class="section-heading"><h2>${c.gallery}</h2><p>${c.gameplayText}</p></div><div class="gallery">${["station", "train", "zadoli", "winter", "crossing", "town", "upice", "motorway", "shop", "service", "forest", "character", "night", "map"].map((name) => photo(name, lang)).join("")}</div><p class="technology">${c.technology}</p><div class="actions">${link(r.download, c.download, "button primary")}</div></section>`;
 }
 
 export function supportPage(ctx) {
   const { c, r, lang, config, pageHead, link, esc } = ctx;
-  return `${pageHead(c.supportTitle, c.supportLead, c.supportIntro)}<div class="wrap support-guide"><nav class="help-index" aria-label="${c.supportTitle}">${["install", "launch", "diagnostics", "report"].map((id, i) => link("#" + id, c.helpNav[i])).join("")}</nav><div class="help-content">
-    <section id="install" class="help-section"><h2>${c.installHelpTitle}</h2><ol class="guide-steps">${c.installHelp.map(([title, text]) => `<li><h3>${title}</h3><p>${text}</p></li>`).join("")}</ol>${link(r.download, c.download, "button primary")}<p class="help-note">${c.zipHelp}</p><h3>${c.updatesTitle}</h3><p>${c.updatesHelp}</p></section>
-    <section id="launch" class="help-section"><h2>${c.helpNav[1]}</h2><aside class="known-issue"><h3>${c.knownTitle}</h3><p>${c.knownText}</p></aside><div class="faq-list">${c.faqs
-      .filter((_, i) => i !== 5) // Log locations are already covered by diagnostics below.
+  // The first five questions are about launching, the sixth (logs) is covered by diagnostics, the rest is about the game.
+  const faqs = (list, open = false) =>
+    list
       .map(
         ([q, a, destination], i) =>
-          `<details class="faq" ${i === 0 ? "open" : ""}><summary>${esc(q)}<span aria-hidden="true">+</span></summary><p>${esc(a)}${destination === "gameIssuesUrl" ? " " + link(config.gameIssuesUrl, c.reportLink) : ""}</p></details>`,
+          `<details class="faq" ${open && i === 0 ? "open" : ""}><summary>${esc(q)}<span aria-hidden="true">+</span></summary><p>${esc(a)}${destination === "gameIssuesUrl" ? " " + link(config.gameIssuesUrl, c.reportLink) : ""}</p></details>`,
       )
-      .join("")}</div><details class="faq region-faq"><summary>${c.regionQuestion}<span aria-hidden="true">+</span></summary><p>${esc(c.regionText)}</p></details><details class="faq brands-faq"><summary>${c.brandsQuestion}<span aria-hidden="true">+</span></summary><p>${esc(c.brandsText)}</p></details></section>
+      .join("");
+  return `${pageHead(c.supportTitle, c.supportLead, c.supportIntro)}<div class="wrap support-guide"><nav class="help-index" aria-label="${c.supportTitle}">${["install", "launch", "controls", "faq", "diagnostics", "report"].map((id, i) => link("#" + id, [c.helpNav[0], c.helpNav[1], c.controlsNav, c.shortFaqNav, c.helpNav[2], c.helpNav[3]][i])).join("")}</nav><div class="help-content">
+    <section id="install" class="help-section"><h2>${c.installHelpTitle}</h2><ol class="guide-steps">${c.installHelp.map(([title, text]) => `<li><h3>${title}</h3><p>${text}</p></li>`).join("")}</ol>${link(r.download, c.download, "button primary")}<p class="help-note">${c.zipHelp}</p><h3>${c.updatesTitle}</h3><p>${c.updatesHelp}</p></section>
+    <section id="launch" class="help-section"><h2>${c.helpNav[1]}</h2><aside class="known-issue"><h3>${c.knownTitle}</h3><p>${c.knownText}</p></aside><div class="faq-list">${faqs(c.faqs.slice(0, 5), true)}</div></section>
+    <section id="controls" class="help-section"><h2>${c.controlsTitle}</h2><p>${esc(c.controlsIntro)}</p><ol class="diagnostic-steps">${c.controlsSteps.map((text) => `<li>${esc(text)}</li>`).join("")}</ol>${link("#report", c.reportLink, "text-link")}</section>
+    <section id="faq" class="help-section"><h2>${c.shortFaqTitle}</h2><div class="faq-list">${faqs(c.faqs.slice(6))}</div><details class="faq region-faq"><summary>${c.regionQuestion}<span aria-hidden="true">+</span></summary><p>${esc(c.regionText)}</p></details><details class="faq brands-faq"><summary>${c.brandsQuestion}<span aria-hidden="true">+</span></summary><p>${esc(c.brandsText)}</p></details></section>
     <section id="diagnostics" class="help-section"><h2>${c.diagnosticsTitle}</h2><ol class="diagnostic-steps">${c.diagnosticSteps.map((text) => `<li>${esc(text)}</li>`).join("")}</ol><code class="data-path">%APPDATA%\\BohemianDrive</code><p>${c.savesHelp}</p></section>
     <section id="report" class="help-section"><h2>${c.reportLink}</h2><p>${c.reportIntro}</p>${link(config.gameIssuesUrl, c.reportLink, "button secondary")}<h3>${c.suggestionTitle}</h3><p>${c.suggestionText}</p>${link(config.suggestionsUrl, c.suggestionLink, "text-link")}<p class="fine-print">${link(config.issuesUrl, lang === "cs" ? "Problém se samotným webem" : "A problem with this website")} · ${link(r.rights, c.rightsShort)}</p></section>
   </div></div>`;

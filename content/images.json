@@ -2,86 +2,116 @@
   "landscape": {
     "source": "assets/textures/loading_1.jpg",
     "version": "0.2.2",
-    "commit": "63af992651d4dbc982f600fb02f6616a85436a4f"
+    "commit": "f202ed3515b5ccf86c74011fcbb6d18a38836437"
   },
   "village": {
     "source": "assets/textures/loading_4.jpg",
     "version": "0.2.2",
-    "commit": "63af992651d4dbc982f600fb02f6616a85436a4f"
+    "commit": "f202ed3515b5ccf86c74011fcbb6d18a38836437"
   },
   "forest": {
     "source": "docs/images/0.2.0/forest.jpg",
     "version": "0.2.0",
-    "commit": "63af992651d4dbc982f600fb02f6616a85436a4f"
+    "commit": "f202ed3515b5ccf86c74011fcbb6d18a38836437"
   },
   "town": {
     "source": "assets/textures/loading_2.jpg",
     "version": "0.2.2",
-    "commit": "63af992651d4dbc982f600fb02f6616a85436a4f"
+    "commit": "f202ed3515b5ccf86c74011fcbb6d18a38836437"
   },
   "character": {
     "source": "docs/images/0.2.0/character.jpg",
     "version": "0.2.0",
-    "commit": "63af992651d4dbc982f600fb02f6616a85436a4f"
+    "commit": "f202ed3515b5ccf86c74011fcbb6d18a38836437"
   },
   "cockpit": {
     "source": "docs/images/0.2.0/cockpit.jpg",
     "version": "0.2.0",
-    "commit": "63af992651d4dbc982f600fb02f6616a85436a4f"
+    "commit": "f202ed3515b5ccf86c74011fcbb6d18a38836437"
   },
   "night": {
     "source": "docs/images/0.2.0/night.jpg",
     "version": "0.2.0",
-    "commit": "63af992651d4dbc982f600fb02f6616a85436a4f"
+    "commit": "f202ed3515b5ccf86c74011fcbb6d18a38836437"
   },
   "map": {
-    "source": "docs/images/0.2.0/map.jpg",
-    "version": "0.2.0",
-    "commit": "63af992651d4dbc982f600fb02f6616a85436a4f"
+    "source": "docs/images/0.3.0/map.jpg",
+    "version": "0.3.0",
+    "commit": "f202ed3515b5ccf86c74011fcbb6d18a38836437"
   },
   "upice": {
     "source": "docs/images/0.2.0/upice.jpg",
     "version": "0.2.0",
-    "commit": "63af992651d4dbc982f600fb02f6616a85436a4f"
+    "commit": "f202ed3515b5ccf86c74011fcbb6d18a38836437"
   },
   "service": {
     "source": "docs/images/0.2.0/service.jpg",
     "version": "0.2.0",
-    "commit": "63af992651d4dbc982f600fb02f6616a85436a4f"
+    "commit": "f202ed3515b5ccf86c74011fcbb6d18a38836437"
   },
   "shop": {
     "source": "docs/images/0.2.0/shop.jpg",
     "version": "0.2.0",
-    "commit": "63af992651d4dbc982f600fb02f6616a85436a4f"
+    "commit": "f202ed3515b5ccf86c74011fcbb6d18a38836437"
   },
   "motorway": {
     "source": "docs/images/0.2.0/motorway.jpg",
     "version": "0.2.0",
-    "commit": "63af992651d4dbc982f600fb02f6616a85436a4f"
+    "commit": "f202ed3515b5ccf86c74011fcbb6d18a38836437"
   },
   "raroh": {
     "source": "docs/images/0.2.0/raroh.jpg",
     "version": "0.2.0",
-    "commit": "63af992651d4dbc982f600fb02f6616a85436a4f"
+    "commit": "f202ed3515b5ccf86c74011fcbb6d18a38836437"
   },
   "postolka": {
     "source": "docs/images/0.2.0/postolka.jpg",
     "version": "0.2.0",
-    "commit": "63af992651d4dbc982f600fb02f6616a85436a4f"
+    "commit": "f202ed3515b5ccf86c74011fcbb6d18a38836437"
   },
   "nerio": {
     "source": "docs/images/0.2.0/nerio.jpg",
     "version": "0.2.0",
-    "commit": "63af992651d4dbc982f600fb02f6616a85436a4f"
+    "commit": "f202ed3515b5ccf86c74011fcbb6d18a38836437"
   },
   "lunak": {
     "source": "assets/textures/loading_3.jpg",
     "version": "0.2.2",
-    "commit": "63af992651d4dbc982f600fb02f6616a85436a4f"
+    "commit": "f202ed3515b5ccf86c74011fcbb6d18a38836437"
   },
   "bresna": {
     "source": "docs/images/0.2.0/bresna.jpg",
     "version": "0.2.0",
-    "commit": "63af992651d4dbc982f600fb02f6616a85436a4f"
+    "commit": "f202ed3515b5ccf86c74011fcbb6d18a38836437"
+  },
+  "kane": {
+    "source": "docs/images/0.3.0/kane.jpg",
+    "version": "0.3.0",
+    "commit": "f202ed3515b5ccf86c74011fcbb6d18a38836437"
+  },
+  "station": {
+    "source": "docs/images/0.3.0/station.jpg",
+    "version": "0.3.0",
+    "commit": "f202ed3515b5ccf86c74011fcbb6d18a38836437"
+  },
+  "train": {
+    "source": "docs/images/0.3.0/train.jpg",
+    "version": "0.3.0",
+    "commit": "f202ed3515b5ccf86c74011fcbb6d18a38836437"
+  },
+  "crossing": {
+    "source": "docs/images/0.3.0/crossing.jpg",
+    "version": "0.3.0",
+    "commit": "f202ed3515b5ccf86c74011fcbb6d18a38836437"
+  },
+  "zadoli": {
+    "source": "docs/images/0.3.0/zadoli.jpg",
+    "version": "0.3.0",
+    "commit": "f202ed3515b5ccf86c74011fcbb6d18a38836437"
+  },
+  "winter": {
+    "source": "docs/images/0.3.0/winter.jpg",
+    "version": "0.3.0",
+    "commit": "f202ed3515b5ccf86c74011fcbb6d18a38836437"
   }
 }

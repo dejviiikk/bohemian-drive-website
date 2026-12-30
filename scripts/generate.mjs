@@ -99,7 +99,7 @@ function stats(lang) {
   const n = (value) =>
     new Intl.NumberFormat(lang === "cs" ? "cs-CZ" : "en-GB").format(value);
   const s = source.stats;
-  return `<div class="stats">${[`${s.regionWidthKm * s.regionHeightKm}<small> km²</small>`, `${n(s.pavedRoadKm)}<small> km</small>`, `${n(s.tracksKm)}<small> km</small>`, `${n(s.footpathsKm)}<small> km</small>`].map((v, i) => `<div><strong>${v}</strong><span>${c.statsLabels[i]}</span></div>`).join("")}</div>`;
+  return `<div class="stats">${[`${n(Math.round(s.regionWidthKm * s.regionHeightKm * 10) / 10)}<small> km²</small>`, `${n(s.pavedRoadKm)}<small> km</small>`, `${n(s.tracksKm)}<small> km</small>`, `${n(s.footpathsKm)}<small> km</small>`].map((v, i) => `<div><strong>${v}</strong><span>${c.statsLabels[i]}</span></div>`).join("")}</div>`;
 }
 // News of a version that players cannot download yet are always marked.
 const unreleased = (entry) =>

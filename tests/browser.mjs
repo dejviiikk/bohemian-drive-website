@@ -134,12 +134,17 @@ try {
   await page.locator('[data-lang="cs"]').click();
   await page.waitForURL(base + "/");
   await page.goto(base + "/stazeni/");
-  if (!downloadsEnabled(release, config))
+  if (!downloadsEnabled(release, config)) {
+    // Phones hide this button behind the one for sharing.
+    const size = page.viewportSize();
+    await page.setViewportSize({ width: 1440, height: 900 });
     assert.ok(
       await page
         .getByRole("button", { name: "Stáhnout pro Windows" })
         .isDisabled(),
     );
+    await page.setViewportSize(size);
+  }
   assert.equal(
     await page
       .locator(

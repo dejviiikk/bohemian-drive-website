@@ -113,9 +113,6 @@
   .lineup-car {
     grid-column: span 2;
   }
-  .lineup-car:nth-child(-n + 2) {
-    grid-column: span 3;
-  }
 }
 .site-header .main-nav a:hover,
 .site-header .language-switch a:hover {
