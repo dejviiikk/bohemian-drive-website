@@ -39,12 +39,14 @@ const readme = (await file("README.md")).toString("utf8");
 const version = readme.match(/Current version: ([\d.]+) DEV/)[1];
 if (version !== news[0].version)
   throw new Error("README and news versions disagree.");
-const region = readme.match(/region of (\d+) x (\d+) km/);
+const region = readme.match(/region of ([\d.]+) x ([\d.]+) km/);
 const paved = readme.match(/([\d.]+) km of paved/);
 const tracks = readme.match(/([\d.]+) km of forest and field roads/);
 const paths = readme.match(/([\d.]+) km of footpaths/);
+const cars = readme.match(/(five|six|seven|eight|nine|ten) cars of the makers/);
+const count = { five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10 };
 const buildings = readme.match(/Javorov with (\d+) buildings/);
-if (!region || !paved || !tracks || !paths || !buildings)
+if (!region || !paved || !tracks || !paths || !buildings || !cars)
   throw new Error(
     "Map statistics need manual review: README structure changed.",
   );
@@ -66,8 +68,9 @@ await writeFile(
         tracksKm: Number(tracks[1]),
         footpathsKm: Number(paths[1]),
         javorovBuildings: Number(buildings[1]),
-        cars: 5,
-        tours: 5,
+        cars: count[cars[1]],
+        // Counted in src/core/tours.rs of the game by hand.
+        tours: 6,
       },
       statsSource:
         "README.md (manually reviewed; review these values when syncing a new source version)",
@@ -93,7 +96,7 @@ const pictures = {
   character: "0.2.0/character.jpg",
   cockpit: "0.2.0/cockpit.jpg",
   night: "0.2.0/night.jpg",
-  map: "0.2.0/map.jpg",
+  map: "0.3.0/map.jpg",
   upice: "0.2.0/upice.jpg",
   service: "0.2.0/service.jpg",
   shop: "0.2.0/shop.jpg",
@@ -103,6 +106,12 @@ const pictures = {
   nerio: "0.2.0/nerio.jpg",
   lunak: "assets/textures/loading_3.jpg",
   bresna: "0.2.0/bresna.jpg",
+  kane: "0.3.0/kane.jpg",
+  station: "0.3.0/station.jpg",
+  train: "0.3.0/train.jpg",
+  crossing: "0.3.0/crossing.jpg",
+  zadoli: "0.3.0/zadoli.jpg",
+  winter: "0.3.0/winter.jpg",
 };
 // Pin new loading photographs to the commit recorded in the released ZIP's VERSION.txt.
 const imageRefIndex = process.argv.indexOf("--image-ref");

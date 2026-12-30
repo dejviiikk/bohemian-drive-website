@@ -1,5 +1,73 @@
 [
   {
+    "version": "0.3.0",
+    "date": "2026-12-30",
+    "name": {
+      "cs": "Před kamerou",
+      "en": "On Camera"
+    },
+    "notes": {
+      "cs": {
+        "new": [
+          "Filmový režim na klávese F6: jízdu natočíš zepředu, z boku, od kola, shora i z krajnice, bez panelů a klidně na výšku. S cílem na mapě auto jede samo.",
+          "Pro náročné: v nastavení jízdy jde k ručnímu řazení zapnout i spojka a zhasínání motoru.",
+          "Javorov se rozrostl na západ: nová čtvrť U Nádraží s náměstím a hlavním nádražím.",
+          "Po kolejích jezdí vlak. Staví v Javorově a v Kamenici, závory se před ním zavírají a auta na něj čekají.",
+          "Nová obec Zádolí mezi Hrádkem a Luby: náves, kaplička, statek, hospoda a sady.",
+          "Nové starší auto Dravan Káně 1.2 L.",
+          "Taxi: vyzvedneš člověka, odvezeš ho a dostaneš zaplaceno.",
+          "Zima: sníh jako další počasí. Vozovka je bílá a klouže.",
+          "Rozhledna, na kterou se dá vylézt. Výhled si musíš vyšlapat.",
+          "Obecní rozhlas: gong a hlášení ze života vesnic.",
+          "Semafory na rušných křižovatkách."
+        ],
+        "improved": [
+          "Klávesy A a D natáčejí volant plynule. Krátké ťuknutí auto jen srovná, místo aby s ním škublo.",
+          "Ruční řazení má neutrál i zpátečku a hra ti řekne, kterými klávesami řadíš. Volba zůstane uložená v nastavení jízdy.",
+          "Přejezdy na polních a lesních cestách mají dřevěné trámy a povrch cesty místo šedé desky.",
+          "Ostatní auta dodržují přednost v jízdě.",
+          "Přechody pro chodce mají dopravní značky.",
+          "U zakázek hned vidíš, kde balík leží a jak ho naložit. Náklad pak vezeš viditelně v autě."
+        ],
+        "fixed": [
+          "Připojený volant, joystick nebo ovladač, který ještě nemá kalibraci, už nedrží plyn a brzdu. Hra řekne, že na kalibraci čeká, a klávesnice řídí vždy.",
+          "Ruce řidiče na volantu už neblikají ani se nekříží, při větším otočení přehmatávají jedna po druhé.",
+          "Hlava řidiče už neprochází střechou a ruka při gestu jde oknem, ne skrz auto."
+        ],
+        "optimized": []
+      },
+      "en": {
+        "new": [
+          "Film mode on F6: film your drive from the front, the side, a wheel, above or the roadside, without panels and also as a vertical picture. With a goal on the map the car drives by itself.",
+          "For a challenge: the driving settings can add a clutch and stalling to the manual gearbox.",
+          "Javorov grew to the west: a new quarter with a square and the main station.",
+          "A train runs on the railway. It stops in Javorov and Kamenice, the barriers close before it and the cars wait.",
+          "A new village, Zádolí, between Hrádek and Luby: a green, a chapel, a farm, a pub and orchards.",
+          "A new older car, the Dravan Káně 1.2 L.",
+          "Taxi: pick somebody up, take them where they want to go and get paid.",
+          "Winter: snow as another weather. The road is white and slippery.",
+          "A lookout tower that you can climb. You have to walk up for the view.",
+          "Village loudspeakers: a gong and news from village life.",
+          "Traffic lights at busy junctions."
+        ],
+        "improved": [
+          "The keys A and D turn the wheel smoothly. A short tap only corrects the car instead of jerking it.",
+          "The manual gearbox has neutral and reverse, and the game tells you which keys shift. The choice stays in the driving settings.",
+          "Level crossings on field and forest roads have wooden beams and the ground of the road instead of a grey plate.",
+          "Other cars give way as the rules say.",
+          "Pedestrian crossings have road signs.",
+          "Jobs show where the parcel lies and how to load it. The load is then visible in the car."
+        ],
+        "fixed": [
+          "A connected wheel, joystick or pad without a calibration no longer holds the throttle and the brake. The game says that it waits for its calibration, and the keyboard always drives.",
+          "The hands of the driver no longer flicker or cross; in a longer turn they take a new hold one after the other.",
+          "The head of the driver no longer goes through the roof and the gesture goes through the window, not the car."
+        ],
+        "optimized": []
+      }
+    }
+  },
+  {
     "version": "0.2.2",
     "date": "2026-12-29",
     "name": {

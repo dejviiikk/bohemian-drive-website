@@ -107,7 +107,7 @@ try {
     assert.equal(await page.locator(".brands-faq p").textContent(), editorial[lang].brandsText);
     await page.goto(base + home + "#cars");
     const cars = page.locator(".lineup-car");
-    assert.equal(await cars.count(), 5);
+    assert.equal(await cars.count(), 6);
     const first = cars.first().locator("button");
     await first.click();
     assert.ok(await page.locator("dialog").isVisible());
@@ -140,7 +140,7 @@ try {
   );
   await browser.close();
   console.log(
-    "PASS: 14 pages at 320px, diagnostics, separate contacts, verified video, release-gated CTA; CZ/EN region home and FAQ, mobile download, release links, five cars, question about brands, lightbox and focus return.",
+    "PASS: 14 pages at 320px, diagnostics, separate contacts, verified video, release-gated CTA; CZ/EN region home and FAQ, mobile download, release links, six cars, question about brands, lightbox and focus return.",
   );
 } finally {
   await browser.close();

@@ -44,10 +44,10 @@ Pokud je jméno volné, vznikne **https://bohemian-drive.pages.dev** bez registr
 
 ## Obsah a vydání
 
-- Hra: **0.2.2 DEV**, vzdálená větev `main`, commit `4d14ea45ad3260a00332881cc8b4f6963a8f3682`. Místní nepushnutý obsah se nepoužívá.
-- Novinky (25 verzí) pocházejí z `assets/news`. Statistiky mapy jsou automaticky načtené z README hry: 5 × 3 km, 47,7 km asfaltu, 20,2 km lesních/polních cest, 2,9 km pěších tras a 211 budov Javorova.
-- Sedmnáct autentických snímků: čtyři nové z 0.2.2 (úvodní jízda Luňákem, město, obec a Luňák), třináct původních z 0.2.0. Každý snímek uvádí svou verzi; původ a zdrojový commit jsou v `content/images.json`. Zdrojový kód hry se nekopíruje.
-- Instalátor a ZIP 0.2.2 jsou anonymně stažené a ověřené proti přesné velikosti a SHA-256 z GitHub Releases. Vlastník dne 29. 12. 2026 výslovně schválil přímé odkazy pro `v0.2.2`. Schválení v `downloadRightsApproval` platí pouze pro tento tag; technické ověření jej nemění.
+- Hra: **0.3.0 DEV**, vzdálená větev `docs/0.3.0-published`, commit `f202ed3515b5ccf86c74011fcbb6d18a38836437`. Místní nepushnutý obsah se nepoužívá.
+- Novinky (26 verzí) pocházejí z `assets/news`. Statistiky mapy jsou automaticky načtené z README hry: 5,6 × 3 km, 50,8 km asfaltu, 20,2 km lesních/polních cest, 2,9 km pěších tras a 303 budov Javorova.
+- Dvacet tři autentických snímků: sedm z 0.3.0 (hlavní nádraží, vlak, přejezd, Zádolí, sníh, Dravan Káně a mapa) z `docs/images/0.3.0`, čtyři z 0.2.2 a dvanáct z 0.2.0. Každý snímek uvádí svou verzi; původ a zdrojový commit jsou v `content/images.json`. Zdrojový kód hry se nekopíruje.
+- Instalátor a ZIP 0.3.0 jsou anonymně stažené a ověřené proti přesné velikosti a SHA-256 z GitHub Releases. Přímé odkazy pro `v0.3.0` **čekají na výslovné potvrzení vlastníka**: `downloadRightsApproval` v `site.config.mjs` je zatím pro `v0.2.2`, takže tlačítka ke stažení jsou do té doby vypnutá.
 
 Aktualizace obsahu probíhá lokálně u vývojáře a následným commitem:
 
@@ -71,9 +71,9 @@ Podrobné postupy, zdroje, pravidla ověřování a struktura jsou v [docs/MAINT
 
 © 2026 Dejvax. Všechna práva vyhrazena. Cizí ochranné známky patří příslušným vlastníkům; jejich souhlas ani sponzorství se nedeklarují. Písma Manrope a Barlow Condensed jsou distribuována s přiloženými SIL OFL licencemi.
 
-## Web 0.0.8 — Auto nereaguje, krátké FAQ
+## Web 0.0.8 — Hra 0.3.0, Auto nereaguje, krátké FAQ
 
-Podpora má v češtině i angličtině nový oddíl „Auto nereaguje nebo motor vytáčí“ a otázky o hře oddělené od potíží se spuštěním. Web dál ukazuje veřejnou hru 0.2.2.
+Web ukazuje veřejnou hru 0.3.0: novinky, čísla mapy, šest aut, železnici, Zádolí, taxi, sníh a filmový režim. Podpora má v češtině i angličtině nový oddíl „Auto nereaguje nebo motor vytáčí“ a otázky o hře oddělené od potíží se spuštěním.
 
 Ověření a omezení: [docs/QA-0.0.8.md](docs/QA-0.0.8.md).
 

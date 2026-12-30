@@ -91,7 +91,7 @@ export function homePage(ctx) {
   <section class="front-media wrap"><div class="front-video"><h2>${t.watch}</h2>${media.videos.map((video) => `<a class="front-video-link" href="${esc(video.url)}">${image("landscape", lang)}<span>${c.watchVideo}${arrow}</span></a><p class="front-video-title">${esc(video.title)}</p><p class="fine-print">${c.videoImageNote}</p>`).join("")}</div><div class="front-social"><p>${c.mediaIntro}</p><nav aria-label="${c.socialTitle}">${socialLinks.map(([key, url]) => `<a href="${esc(url)}">${socialNames[key]}${arrow}</a>`).join("")}</nav><div class="front-help"><h2>${t.support}</h2><p>${t.help}</p>${link(r.support, c.supportTitle, "text-link")}</div></div></section>`;
 }
 
-const CARS = ["raroh", "postolka", "nerio", "lunak", "bresna"];
+const CARS = ["raroh", "postolka", "nerio", "lunak", "bresna", "kane"];
 
 function lineupSection({ c, lang, photo }) {
   return `<section class="front-lineup section wrap" id="cars" aria-labelledby="lineup-title"><div class="section-heading"><h2 id="lineup-title">${c.lineupTitle}</h2><p>${c.lineupIntro}</p></div><div class="lineup">${CARS.map((name) => `<div class="lineup-car">${photo(name, lang)}<p>${c.lineup[name]}</p></div>`).join("")}</div></section>`;
@@ -102,7 +102,7 @@ export function aboutPage(ctx) {
   return `${pageHead(c.aboutTitle, c.aboutLead, c.aboutIntro)}<div class="wrap about-opener">${photo("upice", lang)}<p class="fine-print">${c.prototype}</p></div>
   <section class="section wrap about-spread"><div class="about-summary"><h2>${c.cityHeading}</h2><p>${c.worldText}</p><p>${c.districtText.replace("{buildings}", source.stats.javorovBuildings)}</p></div><div class="about-facts"><h2>${c.regionTitle}</h2>${stats(lang)}<p class="fine-print">${c.statsNote.replace("{version}", source.version + " DEV")}</p></div></section>
   <section class="about-driving section"><div class="wrap"><div class="about-driving-heading"><h2>${c.drivingHeading}</h2><p>${c.carsText}</p></div>${photo("cockpit", lang)}<div class="feature-grid">${c.features.map(([title, text]) => `<article class="feature"><h3>${title}</h3><p>${text}</p></article>`).join("")}</div></div></section>
-  <section class="section wrap" id="gallery"><div class="section-heading"><h2>${c.gallery}</h2><p>${c.gameplayText}</p></div><div class="gallery">${["town", "upice", "village", "motorway", "shop", "service", "forest", "character", "night", "map"].map((name) => photo(name, lang)).join("")}</div><p class="technology">${c.technology}</p><div class="actions">${link(r.download, c.download, "button primary")}</div></section>`;
+  <section class="section wrap" id="gallery"><div class="section-heading"><h2>${c.gallery}</h2><p>${c.gameplayText}</p></div><div class="gallery">${["station", "train", "zadoli", "winter", "crossing", "town", "upice", "motorway", "shop", "service", "forest", "character", "night", "map"].map((name) => photo(name, lang)).join("")}</div><p class="technology">${c.technology}</p><div class="actions">${link(r.download, c.download, "button primary")}</div></section>`;
 }
 
 export function supportPage(ctx) {
