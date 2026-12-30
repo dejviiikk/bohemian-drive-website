@@ -54,6 +54,11 @@ export const copy = {
       lunak: "Dravan Luňák 1.6 Sezóna",
       bresna: "Karvela Bresna 2.0 D",
       kane: "Dravan Káně 1.2 L",
+      orlovec: "Dravan Orlovec 2.0 D",
+      parcels: "Balíky v dodávce Dravan Orlovec",
+      restaurant: "Vyzvednutí jídla u pultu restaurace",
+      taxi: "Dravan Raroh s nálepkami taxi",
+      tuning: "Upravená Karvela Nerio v dílně Vačkárna",
       station: "Hlavní nádraží v Javorově",
       train: "Motorový vlak na trati Javorovskem",
       crossing: "Zavřené závory na železničním přejezdu",
@@ -69,7 +74,7 @@ export const copy = {
     features: [
       [
         "Volná jízda",
-        "Vyber si ze šesti vozidel. Jezdi s automatickou nebo manuální převodovkou, sleduj navigaci nebo si najdi vlastní trasu.",
+        "Vyber si ze sedmi vozidel včetně dodávky. Jezdi s automatickou nebo manuální převodovkou, sleduj navigaci nebo si najdi vlastní trasu.",
       ],
       [
         "Města a vesnice",
@@ -93,15 +98,15 @@ export const copy = {
       ],
       [
         "Zakázky a ekonomika",
-        "Přijmi dobrovolnou rozvážku u firmy, vyzvedni zásilku a doruč ji, nebo odvez člověka taxíkem. Odměna v korunách a průběh jízdy se ukládají.",
+        "Rozvážej balíky dodávkou, vyzvedni v restauraci jídlo nebo voz lidi jako taxi. Každá zakázka je náhodná a platí podle vzdálenosti a počtu zastávek. Peníze i rozdělaná práce se ukládají.",
       ],
       [
         "Obchod",
         "Do Haléřovky v Úpici můžeš vejít, vybrat si a zaplatit u pokladny.",
       ],
       [
-        "Autoservis",
-        "V Momentce změníš kola, pneumatiky, podvozek, brzdy i výkon motoru. Každý díl mění jízdu.",
+        "Servis, tuning a lakovna",
+        "V Momentce změníš kola, pneumatiky, podvozek a brzdy. Vačkárna v Javorově a v Kamenici přidá motor, výfuk, převodovku a křídlo. Změnu hned vidíš na autě. Lakovna má barvy, nálepky a vlastní registrační značku.",
       ],
       [
         "Zrcátka, fotorežim a filmový režim",
@@ -220,7 +225,7 @@ export const copy = {
     controlsNav: "Auto nereaguje",
     controlsTitle: "Auto nereaguje nebo motor vytáčí",
     controlsIntro:
-      "Auto nejede na plyn ani na brzdu, nebo motor sám drží otáčky? Příčinu u hráčů zatím neznáme. Nejdřív aktualizuj na verzi 0.3.0: ovladač bez kalibrace v ní už nedrží plyn ani brzdu, hra na něj upozorní a klávesnice řídí vždy. Když potíž trvá, zkus tenhle postup a napiš nám, jak dopadl.",
+      "Auto nejede na plyn ani na brzdu, nebo motor sám drží otáčky? Příčinu u hráčů zatím neznáme. Nejdřív aktualizuj na nejnovější verzi: ovladač bez kalibrace už od 0.3.0 nedrží plyn ani brzdu, hra na něj upozorní a klávesnice řídí vždy. Když potíž trvá, zkus tenhle postup a napiš nám, jak dopadl.",
     controlsSteps: [
       "Ukonči hru a odpoj od počítače volanty, pedály, joysticky, gamepady a další herní ovladače.",
       "Spusť hru znovu jen s klávesnicí a zkus se rozjet klávesou W.",
@@ -269,7 +274,7 @@ export const copy = {
     rightsShort: "Ochranné známky a práva",
     privacyShort: "Soukromí",
     madeBy: "Hru i její svět tvoří Dejvax.",
-    websiteVersion: "Web 0.0.8",
+    websiteVersion: "Web 0.0.9",
   },
   en: {
     nav: ["Home", "About", "Download", "News", "Support"],
@@ -327,6 +332,11 @@ export const copy = {
       lunak: "Dravan Luňák 1.6 Sezóna",
       bresna: "Karvela Bresna 2.0 D",
       kane: "Dravan Káně 1.2 L",
+      orlovec: "Dravan Orlovec 2.0 D",
+      parcels: "Parcels in the van Dravan Orlovec",
+      restaurant: "Collecting a meal at the counter of a restaurant",
+      taxi: "Dravan Raroh with taxi stickers",
+      tuning: "A tuned Karvela Nerio in the workshop Vačkárna",
       station: "The main station in Javorov",
       train: "A railcar on the line through Javorovsko",
       crossing: "Closed barriers at a level crossing",
@@ -342,7 +352,7 @@ export const copy = {
     features: [
       [
         "Free driving",
-        "Choose from six vehicles. Use automatic or manual transmission, follow navigation or take your own route.",
+        "Choose from seven vehicles, a van among them. Use automatic or manual transmission, follow navigation or take your own route.",
       ],
       [
         "Towns and villages",
@@ -366,15 +376,15 @@ export const copy = {
       ],
       [
         "Jobs and economy",
-        "Accept an optional delivery at a company, collect the shipment and deliver it, or take somebody where they want to go in a taxi. Your earnings in Czech crowns and drive progress are saved.",
+        "Deliver parcels with a van, collect meals at a restaurant or drive people as a taxi. Every job is random and pays by distance and stops. Your money and a job in progress are saved.",
       ],
       [
         "Shopping",
         "Walk into Haléřovka in Úpice, choose something and pay at the till.",
       ],
       [
-        "Car service",
-        "Momentka changes wheels, tyres, suspension, brakes and engine power. Every part changes the drive.",
+        "Service, tuning and paint",
+        "Momentka changes wheels, tyres, suspension and brakes. Vačkárna in Javorov and Kamenice adds engines, exhausts, gearboxes and a wing. You see the change on the car at once. The paint shop has colours, stickers and your own number plate.",
       ],
       [
         "Mirrors, photo mode and film mode",
@@ -493,7 +503,7 @@ export const copy = {
     controlsNav: "Car does not respond",
     controlsTitle: "The car does not respond or the engine keeps revving",
     controlsIntro:
-      "Does the car ignore the throttle and the brake, or does the engine hold its revs by itself? We do not know yet what causes it for players. First update to version 0.3.0: a controller without a calibration no longer holds the throttle or the brake there, the game tells you about it and the keyboard always drives. If the problem stays, try these steps and tell us how it went.",
+      "Does the car ignore the throttle and the brake, or does the engine hold its revs by itself? We do not know yet what causes it for players. First update to the newest version: since 0.3.0 a controller without a calibration no longer holds the throttle or the brake, the game tells you about it and the keyboard always drives. If the problem stays, try these steps and tell us how it went.",
     controlsSteps: [
       "Quit the game and unplug wheels, pedals, joysticks, gamepads and other game controllers.",
       "Start the game again with only the keyboard and try to drive off with the W key.",
@@ -542,6 +552,6 @@ export const copy = {
     rightsShort: "Trademarks and rights",
     privacyShort: "Privacy",
     madeBy: "Game and world created by Dejvax.",
-    websiteVersion: "Website 0.0.8",
+    websiteVersion: "Website 0.0.9",
   },
 };

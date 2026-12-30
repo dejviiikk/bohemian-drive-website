@@ -24,7 +24,7 @@ export const editorial = {
       "Ne. Od verze 0.2.0 jsou všechny firmy, automobilky i auta vymyšlené pro tuto hru. Uložená jízda ze starší verze zůstane: auto dostane nové jméno a podobu, peníze, kilometry i objevená místa se nemění.",
     lineupTitle: "Dvě automobilky, které jinde nenajdeš.",
     lineupIntro:
-      "Dravan a Karvela existují jen v Javorovsku. Každé ze šesti aut má vlastní motor, zvuk, převodovku a poháněná kola.",
+      "Dravan a Karvela existují jen v Javorovsku. Každé ze sedmi aut má vlastní motor, zvuk, převodovku a poháněná kola.",
     lineup: {
       raroh: "Rodinný kombík s naftovým motorem.",
       postolka: "Malé auto do města i na okresky.",
@@ -32,6 +32,7 @@ export const editorial = {
       lunak: "Liftback z konce devadesátých let. Střešní okno se otevírá klávesou N.",
       bresna: "Terénní kombík na polní cesty.",
       kane: "Starší sedan z první poloviny osmdesátých let s pohonem zadních kol.",
+      orlovec: "Dodávka na balíky s dvoukřídlými zadními dveřmi.",
     },
     cityHeading: "Javorov a cesty kolem něj.",
     cityIntro:
@@ -41,10 +42,10 @@ export const editorial = {
       "Lesní cesty, pole, kopce a údolí Javorové. Změní se povrch, světlo i počasí, od slunce až po sníh. Kam pojedeš dál, je na tobě.",
     drivingHeading: "Vyber si auto. Vydej se po svém.",
     carsText:
-      "Šest aut dvou smyšlených automobilek, Dravan a Karvela. Automatická i manuální převodovka, pohled ze sedadla řidiče a možnost kdykoli vystoupit.",
+      "Sedm aut dvou smyšlených automobilek, Dravan a Karvela. Automatická i manuální převodovka, pohled ze sedadla řidiče a možnost kdykoli vystoupit.",
     activities: [
       ["Volná jízda", "Vlastní trasa, navigace nebo jen další odbočka."],
-      ["Práce a tankování", "Rozvážej zásilky nebo voz lidi taxíkem. Vydělej koruny a doplň palivo."],
+      ["Práce a tankování", "Rozvážej balíky a jídlo nebo voz lidi taxíkem. Pokaždé jiná práce."],
       [
         "Výlety a První cesta",
         "Vydej se po zastávkách nebo začni nepovinnou projížďkou pro nové hráče.",
@@ -136,7 +137,7 @@ export const editorial = {
       "No. Since version 0.2.0 every company, car maker and car is invented for this game. A drive saved in an older version stays: the car gets a new name and look, while money, kilometres and discovered places do not change.",
     lineupTitle: "Two car makers you will not find elsewhere.",
     lineupIntro:
-      "Dravan and Karvela exist only in Javorovsko. Each of the six cars has its own engine, sound, gearbox and driven wheels.",
+      "Dravan and Karvela exist only in Javorovsko. Each of the seven cars has its own engine, sound, gearbox and driven wheels.",
     lineup: {
       raroh: "A family estate with a diesel engine.",
       postolka: "A small car for the town and country roads.",
@@ -144,6 +145,7 @@ export const editorial = {
       lunak: "A liftback of the late nineties. The N key opens its sunroof.",
       bresna: "An off-road estate for field roads.",
       kane: "An older saloon of the early eighties with rear-wheel drive.",
+      orlovec: "A van for parcels with two rear doors.",
     },
     cityHeading: "Javorov and the roads around it.",
     cityIntro:
@@ -153,12 +155,12 @@ export const editorial = {
       "Forest tracks, fields, hills and the Javorová valley. The road surface, the light and the weather change along the way, from sunshine to snow. Where you go next is up to you.",
     drivingHeading: "Choose a car. Take your own route.",
     carsText:
-      "Six cars of two invented makers, Dravan and Karvela. Automatic or manual transmission, a view from the driver’s seat, and the freedom to get out.",
+      "Seven cars of two invented makers, Dravan and Karvela. Automatic or manual transmission, a view from the driver’s seat, and the freedom to get out.",
     activities: [
       ["Free driving", "Your own route, navigation or just the next turn."],
       [
         "Jobs and refuelling",
-        "Deliver shipments or drive people around in a taxi. Earn Czech crowns and fill the tank.",
+        "Deliver parcels and meals or drive people in a taxi. Different work every time.",
       ],
       [
         "Trips and First journey",

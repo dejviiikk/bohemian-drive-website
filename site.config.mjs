@@ -19,7 +19,7 @@ export default {
   suggestionsUrl:
     "https://github.com/dejviiikk/bohemian-drive-downloads/issues/new?title=N%C3%A1vrh%20%2F%20Suggestion%3A%20",
   // Explicit approval applies only to this exact public release tag.
-  downloadRightsApproval: { tag: "v0.3.0", confirmedAt: "2026-12-30" },
+  downloadRightsApproval: { tag: "v0.4.0", confirmedAt: "2026-12-30" },
   social: {
     youtube: "https://www.youtube.com/channel/UCBF6-xyccgWNuhYjcy7Zbfw",
     instagram: "https://www.instagram.com/bohemian_drive/",

@@ -112,6 +112,11 @@ const pictures = {
   crossing: "0.3.0/crossing.jpg",
   zadoli: "0.3.0/zadoli.jpg",
   winter: "0.3.0/winter.jpg",
+  orlovec: "0.4.0/orlovec.jpg",
+  parcels: "0.4.0/parcels.jpg",
+  restaurant: "0.4.0/restaurant.jpg",
+  taxi: "0.4.0/taxi.jpg",
+  tuning: "0.4.0/tuning.jpg",
 };
 // Pin new loading photographs to the commit recorded in the released ZIP's VERSION.txt.
 const imageRefIndex = process.argv.indexOf("--image-ref");

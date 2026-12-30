@@ -2,116 +2,141 @@
   "landscape": {
     "source": "assets/textures/loading_1.jpg",
     "version": "0.2.2",
-    "commit": "f202ed3515b5ccf86c74011fcbb6d18a38836437"
+    "commit": "a89c78d662060e56a8a037cd8c634d8351b333cf"
   },
   "village": {
     "source": "assets/textures/loading_4.jpg",
     "version": "0.2.2",
-    "commit": "f202ed3515b5ccf86c74011fcbb6d18a38836437"
+    "commit": "a89c78d662060e56a8a037cd8c634d8351b333cf"
   },
   "forest": {
     "source": "docs/images/0.2.0/forest.jpg",
     "version": "0.2.0",
-    "commit": "f202ed3515b5ccf86c74011fcbb6d18a38836437"
+    "commit": "a89c78d662060e56a8a037cd8c634d8351b333cf"
   },
   "town": {
     "source": "assets/textures/loading_2.jpg",
     "version": "0.2.2",
-    "commit": "f202ed3515b5ccf86c74011fcbb6d18a38836437"
+    "commit": "a89c78d662060e56a8a037cd8c634d8351b333cf"
   },
   "character": {
     "source": "docs/images/0.2.0/character.jpg",
     "version": "0.2.0",
-    "commit": "f202ed3515b5ccf86c74011fcbb6d18a38836437"
+    "commit": "a89c78d662060e56a8a037cd8c634d8351b333cf"
   },
   "cockpit": {
     "source": "docs/images/0.2.0/cockpit.jpg",
     "version": "0.2.0",
-    "commit": "f202ed3515b5ccf86c74011fcbb6d18a38836437"
+    "commit": "a89c78d662060e56a8a037cd8c634d8351b333cf"
   },
   "night": {
     "source": "docs/images/0.2.0/night.jpg",
     "version": "0.2.0",
-    "commit": "f202ed3515b5ccf86c74011fcbb6d18a38836437"
+    "commit": "a89c78d662060e56a8a037cd8c634d8351b333cf"
   },
   "map": {
     "source": "docs/images/0.3.0/map.jpg",
     "version": "0.3.0",
-    "commit": "f202ed3515b5ccf86c74011fcbb6d18a38836437"
+    "commit": "a89c78d662060e56a8a037cd8c634d8351b333cf"
   },
   "upice": {
     "source": "docs/images/0.2.0/upice.jpg",
     "version": "0.2.0",
-    "commit": "f202ed3515b5ccf86c74011fcbb6d18a38836437"
+    "commit": "a89c78d662060e56a8a037cd8c634d8351b333cf"
   },
   "service": {
     "source": "docs/images/0.2.0/service.jpg",
     "version": "0.2.0",
-    "commit": "f202ed3515b5ccf86c74011fcbb6d18a38836437"
+    "commit": "a89c78d662060e56a8a037cd8c634d8351b333cf"
   },
   "shop": {
     "source": "docs/images/0.2.0/shop.jpg",
     "version": "0.2.0",
-    "commit": "f202ed3515b5ccf86c74011fcbb6d18a38836437"
+    "commit": "a89c78d662060e56a8a037cd8c634d8351b333cf"
   },
   "motorway": {
     "source": "docs/images/0.2.0/motorway.jpg",
     "version": "0.2.0",
-    "commit": "f202ed3515b5ccf86c74011fcbb6d18a38836437"
+    "commit": "a89c78d662060e56a8a037cd8c634d8351b333cf"
   },
   "raroh": {
     "source": "docs/images/0.2.0/raroh.jpg",
     "version": "0.2.0",
-    "commit": "f202ed3515b5ccf86c74011fcbb6d18a38836437"
+    "commit": "a89c78d662060e56a8a037cd8c634d8351b333cf"
   },
   "postolka": {
     "source": "docs/images/0.2.0/postolka.jpg",
     "version": "0.2.0",
-    "commit": "f202ed3515b5ccf86c74011fcbb6d18a38836437"
+    "commit": "a89c78d662060e56a8a037cd8c634d8351b333cf"
   },
   "nerio": {
     "source": "docs/images/0.2.0/nerio.jpg",
     "version": "0.2.0",
-    "commit": "f202ed3515b5ccf86c74011fcbb6d18a38836437"
+    "commit": "a89c78d662060e56a8a037cd8c634d8351b333cf"
   },
   "lunak": {
     "source": "assets/textures/loading_3.jpg",
     "version": "0.2.2",
-    "commit": "f202ed3515b5ccf86c74011fcbb6d18a38836437"
+    "commit": "a89c78d662060e56a8a037cd8c634d8351b333cf"
   },
   "bresna": {
     "source": "docs/images/0.2.0/bresna.jpg",
     "version": "0.2.0",
-    "commit": "f202ed3515b5ccf86c74011fcbb6d18a38836437"
+    "commit": "a89c78d662060e56a8a037cd8c634d8351b333cf"
   },
   "kane": {
     "source": "docs/images/0.3.0/kane.jpg",
     "version": "0.3.0",
-    "commit": "f202ed3515b5ccf86c74011fcbb6d18a38836437"
+    "commit": "a89c78d662060e56a8a037cd8c634d8351b333cf"
   },
   "station": {
     "source": "docs/images/0.3.0/station.jpg",
     "version": "0.3.0",
-    "commit": "f202ed3515b5ccf86c74011fcbb6d18a38836437"
+    "commit": "a89c78d662060e56a8a037cd8c634d8351b333cf"
   },
   "train": {
     "source": "docs/images/0.3.0/train.jpg",
     "version": "0.3.0",
-    "commit": "f202ed3515b5ccf86c74011fcbb6d18a38836437"
+    "commit": "a89c78d662060e56a8a037cd8c634d8351b333cf"
   },
   "crossing": {
     "source": "docs/images/0.3.0/crossing.jpg",
     "version": "0.3.0",
-    "commit": "f202ed3515b5ccf86c74011fcbb6d18a38836437"
+    "commit": "a89c78d662060e56a8a037cd8c634d8351b333cf"
   },
   "zadoli": {
     "source": "docs/images/0.3.0/zadoli.jpg",
     "version": "0.3.0",
-    "commit": "f202ed3515b5ccf86c74011fcbb6d18a38836437"
+    "commit": "a89c78d662060e56a8a037cd8c634d8351b333cf"
   },
   "winter": {
     "source": "docs/images/0.3.0/winter.jpg",
     "version": "0.3.0",
-    "commit": "f202ed3515b5ccf86c74011fcbb6d18a38836437"
+    "commit": "a89c78d662060e56a8a037cd8c634d8351b333cf"
+  },
+  "orlovec": {
+    "source": "docs/images/0.4.0/orlovec.jpg",
+    "version": "0.4.0",
+    "commit": "a89c78d662060e56a8a037cd8c634d8351b333cf"
+  },
+  "parcels": {
+    "source": "docs/images/0.4.0/parcels.jpg",
+    "version": "0.4.0",
+    "commit": "a89c78d662060e56a8a037cd8c634d8351b333cf"
+  },
+  "restaurant": {
+    "source": "docs/images/0.4.0/restaurant.jpg",
+    "version": "0.4.0",
+    "commit": "a89c78d662060e56a8a037cd8c634d8351b333cf"
+  },
+  "taxi": {
+    "source": "docs/images/0.4.0/taxi.jpg",
+    "version": "0.4.0",
+    "commit": "a89c78d662060e56a8a037cd8c634d8351b333cf"
+  },
+  "tuning": {
+    "source": "docs/images/0.4.0/tuning.jpg",
+    "version": "0.4.0",
+    "commit": "a89c78d662060e56a8a037cd8c634d8351b333cf"
   }
 }
