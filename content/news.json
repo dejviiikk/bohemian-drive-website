@@ -1,5 +1,67 @@
 [
   {
+    "version": "0.4.0",
+    "date": "2026-12-30",
+    "name": {
+      "cs": "Na zakázku",
+      "en": "Made to Order"
+    },
+    "notes": {
+      "cs": {
+        "new": [
+          "Zakázky jsou nově náhodné. Pokaždé dostaneš jinou práci a dá se vylosovat další.",
+          "Balíky: dodávkou Dravan Orlovec naložíš na poště 6 až 13 balíků, objedeš adresy, zazvoníš a někdo si balík převezme.",
+          "Rozvoz jídla: v restauraci dojdeš k pultu, vezmeš tašku a doručíš ji, dokud je teplá.",
+          "Taxi: lidi vozíš mezi náhodnými místy na mapě. Dojdou k autu, nasednou a po příjezdu odejdou.",
+          "Do restaurací, ze kterých se rozváží, se dá vejít.",
+          "Tuningové dílny Vačkárna v Javorově a v Kamenici: motor, výfuk, převodovka, podvozek, kola a křídlo.",
+          "Při nákupu dílu vidíš přímo na autě, jak se změní.",
+          "Lakovna umí nálepky: taxi, pruhy, závodní číslo, kurýr a plameny.",
+          "Vlastní registrační značka až s 8 znaky, zvlášť pro každé auto.",
+          "Řazení myší do H: v nastavení jízdy ho zapneš a pak podržíš pravé tlačítko myši. Dosavadní řazení zůstává."
+        ],
+        "improved": [
+          "Lepší grafika: stébla trávy kolem cest, stíny sahají dál a plynule doznívají, listí v protisvětle prosvítá. Střední a vysoké efekty přidávají měkké stíny v koutech.",
+          "V noci je venku mnohem méně lidí než ve dne.",
+          "Auto, do kterého narazíš, dojede ke kraji, zapne výstražná světla a po chvíli jede dál. Po tvrdé ráně chvíli stojí."
+        ],
+        "fixed": [
+          "Zapnutí volné kamery za jízdy už auto nepošle do smyku. Auto klidně zastaví ve svém pruhu.",
+          "Značky u stavby už nestojí uprostřed vedlejší silnice.",
+          "Budovám a regálům už neproblikávají plochy, které ležely přes sebe.",
+          "Noc na středních a vysokých efektech už není černá."
+        ],
+        "optimized": []
+      },
+      "en": {
+        "new": [
+          "Jobs are now drawn at random. You get different work every time and can ask for another one.",
+          "Parcels: load 6 to 13 parcels at the post office into the Dravan Orlovec van, drive round the addresses, ring the bell and hand them over.",
+          "Meals: walk to the counter of a restaurant, take the bag and deliver it while it is warm.",
+          "Taxi: take people between random places of the map. They walk to the car, get in and leave at the end.",
+          "Restaurants that send meals out can be entered.",
+          "Tuning shops Vačkárna in Javorov and Kamenice: engine, exhaust, gearbox, suspension, wheels and a wing.",
+          "When you buy a part, you see on the car how it changes.",
+          "The paint shop has stickers: taxi, stripes, racing number, courier and flames.",
+          "Your own number plate with up to 8 characters, one for every car.",
+          "Shifting with the mouse in an H pattern: turn it on in the driving settings and hold the right mouse button. The present shifting stays."
+        ],
+        "improved": [
+          "Better graphics: blades of grass along the roads, shadows that reach farther and fade out, light through leaves. Medium and high effects add soft shade in corners.",
+          "Far fewer people are outside at night than by day.",
+          "A car that you hit rolls to the kerb, turns its hazard lights on and goes on after a while. After a hard blow it stands first."
+        ],
+        "fixed": [
+          "Turning on the free camera while driving no longer sends the car into a skid. It stops calmly in its lane.",
+          "Signs of building sites no longer stand in the middle of a side road.",
+          "Surfaces of buildings and shelves that lay in one place no longer flicker.",
+          "Nights with medium and high effects are no longer black."
+        ],
+        "optimized": []
+      }
+    }
+  },
+  {
     "version": "0.3.0",
     "date": "2026-12-30",
     "name": {
