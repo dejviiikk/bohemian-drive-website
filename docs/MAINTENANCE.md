@@ -49,7 +49,7 @@ Alternativa Workers Static Assets: použij tentýž `dist/` jako assets director
 - Mapa a obsah jsou ověřené proti README/changelogu, nikoli odhadnuté z obrázků. Neuvádíme neověřený výkon ani smyšlené minimální HW požadavky.
 - Dvacet tři autentických snímků: sedm z 0.3.0 (hlavní nádraží, vlak, přejezd, Zádolí, sníh, Dravan Káně a mapa) z `docs/images/0.3.0`, čtyři z 0.2.2 a dvanáct z 0.2.0. Každý snímek uvádí svou verzi; původ a zdrojový commit jsou v `content/images.json`. Převod WebP mění pouze kompresi a rozlišení.
 - Vlastník dne 28. 12. 2026 schválil zveřejnění vybraných screenshotů a informací ze soukromého repozitáře. Zdrojový kód hry se nekopíruje.
-- Veřejný repozitář `bohemian-drive-downloads` obsahuje ověřené vydání 0.3.0. SHA-256 a velikosti jsou v `public/release.json`. Soukromé release se nepoužívají. Přímé odkazy pro `v0.3.0` **čekají na výslovné potvrzení vlastníka**: `downloadRightsApproval` v `site.config.mjs` je zatím pro `v0.2.2`, takže tlačítka ke stažení jsou do té doby vypnutá.
+- Veřejný repozitář `bohemian-drive-downloads` obsahuje ověřené vydání 0.3.0. SHA-256 a velikosti jsou v `public/release.json`. Soukromé release se nepoužívají. Vlastník dne 30. 12. 2026 výslovně schválil přímé odkazy pro `v0.3.0`. Schválení v `downloadRightsApproval` platí pouze pro tento tag.
 
 ## Synchronizace novinek při aktualizaci hry
 
