@@ -1,4 +1,4 @@
-# Bohemian Drive — Official Website 0.0.7
+# Bohemian Drive — Official Website 0.0.8
 
 Oficiální web hry od Dejvax. Čeština i angličtina, 14 statických stránek, skutečné herní screenshoty a novinky z ověřeného zdrojového commitu. Nová obrazová kompozice, oranžový akcent a tmavý režim jako výchozí s volitelným světlým motivem. TypeScript + Vite, bez backendu, trackerů, cookies a GitHub Actions.
 
@@ -70,6 +70,12 @@ Open Graph používá přibalený obrázek `/images/og.jpg` (1200 × 630), přip
 Podrobné postupy, zdroje, pravidla ověřování a struktura jsou v [docs/MAINTENANCE.md](docs/MAINTENANCE.md).
 
 © 2026 Dejvax. Všechna práva vyhrazena. Cizí ochranné známky patří příslušným vlastníkům; jejich souhlas ani sponzorství se nedeklarují. Písma Manrope a Barlow Condensed jsou distribuována s přiloženými SIL OFL licencemi.
+
+## Web 0.0.8 — Auto nereaguje, krátké FAQ
+
+Podpora má v češtině i angličtině nový oddíl „Auto nereaguje nebo motor vytáčí“ a otázky o hře oddělené od potíží se spuštěním. Web dál ukazuje veřejnou hru 0.2.2.
+
+Ověření a omezení: [docs/QA-0.0.8.md](docs/QA-0.0.8.md).
 
 ## Web 0.0.7 — FAQ a snímky 0.2.2
 

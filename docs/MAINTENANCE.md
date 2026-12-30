@@ -1,4 +1,4 @@
-# Bohemian Drive — Official Website 0.0.7
+# Bohemian Drive — Official Website 0.0.8
 
 Oficiální statický web hry od Dejvax. Čeština a angličtina, 14 předgenerovaných stránek, TypeScript a Vite. Bez backendu, analytiky, cookies a GitHub Actions. Cloudflare Pages je propojené s GitHubem. Push do main spouští automatické produkční nasazení; jeho výsledek se ověřuje přes Cloudflare Pages check v GitHubu a veřejný web.
 
@@ -44,7 +44,7 @@ Alternativa Workers Static Assets: použij tentýž `dist/` jako assets director
 
 ## Co je skutečně ověřené
 
-- Snapshot hry a jeho commit jsou v `content/source.json`. Web 0.0.7 navazuje na web 0.0.6; novinky a metadata odpovídají veřejné hře 0.2.2. Čtyři nové snímky jsou z 0.2.2, zbývající z 0.2.0; každý má uvedenou skutečnou verzi.
+- Snapshot hry a jeho commit jsou v `content/source.json`. Web 0.0.8 navazuje na web 0.0.7; novinky a metadata odpovídají veřejné hře 0.2.2. Čtyři nové snímky jsou z 0.2.2, zbývající z 0.2.0; každý má uvedenou skutečnou verzi.
 - Novinky pochází přímo z dvojjazyčných `assets/news/*.json`. Úplný changelog hry se nezveřejňuje, protože ve starších verzích jmenuje skutečné značky.
 - Mapa a obsah jsou ověřené proti README/changelogu, nikoli odhadnuté z obrázků. Neuvádíme neověřený výkon ani smyšlené minimální HW požadavky.
 - Čtyři ze 17 screenshotů pocházejí z `assets/textures/loading_1.jpg` až `loading_4.jpg` verze 0.2.2. Třináct snímků zůstává z `docs/images/0.2.0`. Verze je uvedená u každého snímku. Převod WebP mění pouze kompresi a rozlišení.

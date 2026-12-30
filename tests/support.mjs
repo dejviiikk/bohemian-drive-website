@@ -91,6 +91,11 @@ try {
       assert.ok(cta.y + cta.height <= scene.y, `Download before screenshot: ${lang} ${width}`);
     }
     await page.goto(base + support);
+    await page.locator('.help-index a[href="#controls"]').click();
+    assert.ok(await page.locator("#controls h2").isVisible());
+    assert.equal(await page.locator("#controls li").count(), 4);
+    assert.ok((await page.locator("#controls").innerText()).includes("startup.log"));
+    assert.ok((await page.locator("#faq details").count()) >= 5);
     await page.locator(".region-faq summary").click();
     assert.equal(await page.locator(".region-faq p").textContent(), editorial[lang].regionText);
     assert.ok(await page.locator(".region-faq p").isVisible());
