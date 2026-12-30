@@ -17,6 +17,6 @@ Ověřeno 30. 12. 2026 na Windows. Nasazení čeká na souhlas vlastníka.
 | `npm test` | 5 z 5 |
 | `test:browser`, `test:launch`, `test:support`, `test:theme`, `test:mobile` | prošly, bez porušení axe |
 
-Testy běžely se zablokovaným přímým stažením, protože 0.4.0 není veřejná a není pro ni schválený tag. Po vydání hry: `npm run sync:release`, schválený tag v `downloadRightsApproval`, nové sestavení a testy.
+Testy běžely s veřejnou verzí 0.3.0 a jejími schválenými přímými odkazy. Web proto nenasazuj před vydáním 0.4.0: ukazoval by novou hru a stahoval starou. Po vydání: `npm run sync:release`, tag `v0.4.0` v `downloadRightsApproval` po souhlasu vlastníka, nové sestavení a testy.
 
 Nezkoušeno: skutečný telefon, Safari a Firefox.
