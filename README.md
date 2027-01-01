@@ -1,5 +1,14 @@
 # Bohemian Drive — Official Website 0.0.9
 
+## Neveřejný kandidát 0.4.1
+
+Při lokálním ověřování lze před existujícím `npm run build` nastavit proměnnou
+`BD_PRIVATE_CANDIDATE` na absolutní cestu k `content/candidate-0.4.1.json`.
+Generátor potom přidá kandidátní novinky, viditelné označení neveřejného náhledu
+a `noindex,nofollow`; robots.txt zakáže indexaci. Bez této proměnné se kandidát
+do běžného webu nepřidává. Veřejný `release.json`, jeho hashe a odkazy ke stažení
+zůstávají na skutečně vydané verzi 0.4.0. Kandidátní sestavení nenasazovat.
+
 Oficiální web hry od Dejvax. Čeština i angličtina, 14 statických stránek, skutečné herní screenshoty a novinky z ověřeného zdrojového commitu. Nová obrazová kompozice, oranžový akcent a tmavý režim jako výchozí s volitelným světlým motivem. TypeScript + Vite, bez backendu, trackerů, cookies a GitHub Actions.
 
 ## Lokální spuštění

@@ -9,7 +9,7 @@ const media = JSON.parse(await readFile("content/media.json", "utf8"));
 import { validateRelease, downloadsEnabled } from "./release-policy.mjs";
 
 const json = async (path) => JSON.parse(await readFile(path, "utf8"));
-const [news, source, images, release] = await Promise.all(
+const [publishedNews, source, images, release] = await Promise.all(
   [
     "content/news.json",
     "content/source.json",
@@ -17,6 +17,12 @@ const [news, source, images, release] = await Promise.all(
     "public/release.json",
   ].map(json),
 );
+const candidatePath = process.env.BD_PRIVATE_CANDIDATE;
+const candidate = candidatePath ? JSON.parse(await readFile(candidatePath, "utf8")) : null;
+if (candidate && (candidate.visibility !== "private" || !/^\d+\.\d+\.\d+$/.test(candidate.entry?.version) || !candidate.entry?.notes?.cs || !candidate.entry?.notes?.en)) {
+  throw new Error("Invalid private candidate content");
+}
+const news = candidate ? [candidate.entry, ...publishedNews.filter((x) => x.version !== candidate.entry.version)] : publishedNews;
 validateRelease(release, config);
 const canDownload = downloadsEnabled(release, config);
 const verifiedInstaller = release.files.find(
@@ -201,6 +207,11 @@ function layout(lang, page, body) {
             ? c.privacySections[0][1]
             : c.intro));
   const canonical = config.siteUrl + r[page];
+  if (candidate) {
+    const heading = lang === "cs" ? "NEVEŘEJNÝ NÁHLED" : "PRIVATE PREVIEW";
+    const notice = lang === "cs" ? "Tato verze není vydaná. Odkazy ke stažení stále vedou na poslední veřejnou verzi." : "This version is not released. Download links still refer to the latest public release.";
+    body = `<aside class="wrap release-notice" aria-label="${heading}"><p><strong>${heading} · ${esc(candidate.entry.version)}</strong></p><p>${notice}</p></aside>` + body;
+  }
   const nav = ["home", "about", "download", "news", "support"];
   return `<!doctype html><html lang="${lang}" data-page="${page}" data-theme="dark"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#202321"><title>${esc(title)}</title><meta name="description" content="${esc(description)}"><meta name="robots" content="index,follow"><link rel="canonical" href="${canonical}"><link rel="alternate" hreflang="cs" href="${config.siteUrl + routes.cs[page]}"><link rel="alternate" hreflang="en" href="${config.siteUrl + routes.en[page]}"><link rel="alternate" hreflang="x-default" href="${config.siteUrl + routes.cs[page]}"><meta property="og:type" content="website"><meta property="og:site_name" content="Bohemian Drive"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${canonical}"><meta property="og:locale" content="${lang === "cs" ? "cs_CZ" : "en_GB"}"><meta property="og:image" content="${config.siteUrl}/images/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Bohemian Drive — ${c.dev}"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/game-icon.ico" type="image/x-icon"><link rel="preload" href="/fonts/barlow-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin><script src="/theme.js"></script><link rel="stylesheet" href="/src/style.css"><script type="module" src="/src/main.ts"></script></head><body><a class="skip-link" href="#main">${c.skip}</a><header class="site-header"><div class="nav-wrap wrap"><a class="brand" href="${r.home}" aria-label="Bohemian Drive — ${c.nav[0]}">${mark}<span>BOHEMIAN DRIVE</span></a><button class="theme-toggle" aria-pressed="true" aria-label="${lang === "cs" ? "Přepnout na světlý režim" : "Switch to light mode"}" data-label-light="${lang === "cs" ? "Přepnout na světlý režim" : "Switch to light mode"}" data-label-dark="${lang === "cs" ? "Přepnout na tmavý režim" : "Switch to dark mode"}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></svg></button><button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="${c.menu}"><span></span><span></span></button><nav id="main-nav" class="main-nav" aria-label="${lang === "cs" ? "Hlavní navigace" : "Main navigation"}">${nav.map((key, i) => `<a href="${r[key]}"${page === key ? ' aria-current="page"' : ""}>${c.nav[i]}</a>`).join("")}</nav><div class="language-switch" aria-label="${lang === "cs" ? "Jazyk" : "Language"}"><a href="${routes.cs[page]}" lang="cs" hreflang="cs" data-lang="cs"${lang === "cs" ? ' aria-current="true"' : ""}>CZ</a><span>/</span><a href="${routes.en[page]}" lang="en" hreflang="en" data-lang="en"${lang === "en" ? ' aria-current="true"' : ""}>EN</a></div></div></header><main id="main" tabindex="-1">${body}</main><footer class="site-footer"><div class="wrap footer-top"><div><a class="brand" href="${r.home}">${mark}<span>BOHEMIAN DRIVE</span></a><p>${c.footerText}</p>${socialLinks.length ? `<nav class="social-links" aria-label="${c.socialTitle}">${socialLinks.map(([key, url]) => link(esc(url), socialNames[key])).join("")}</nav>` : ""}</div><nav aria-label="${lang === "cs" ? "Další odkazy" : "More links"}">${link(r.rights, c.rightsShort)}${link(r.privacy, c.privacyShort)}${link(config.websiteRepo, "GitHub")}${link(r.support, c.supportTitle)}</nav></div><div class="wrap footer-bottom"><span>© 2026 Dejvax. ${c.madeBy}</span><span>${c.websiteVersion}</span></div></footer><dialog class="lightbox" aria-label="${c.gallery}"><button class="lightbox-close" aria-label="${c.close}">×</button><img width="1280" height="720" alt=""><p></p></dialog></body></html>`;
 }
@@ -226,13 +237,16 @@ for (const lang of ["cs", "en"]) {
     await mkdir(path, { recursive: true });
     await writeFile(
       `${path}/index.html`,
-      layout(lang, page, renderers[page](lang)),
+      layout(lang, page, renderers[page](lang)).replace(
+        '<meta name="robots" content="index,follow">',
+        `<meta name="robots" content="${candidate ? "noindex,nofollow" : "index,follow"}">`,
+      ),
     );
   }
 }
 await writeFile(
   "public/robots.txt",
-  `User-agent: *\nAllow: /\nSitemap: ${config.siteUrl}/sitemap.xml\n`,
+  candidate ? "User-agent: *\nDisallow: /\n" : `User-agent: *\nAllow: /\nSitemap: ${config.siteUrl}/sitemap.xml\n`,
 );
 await writeFile(
   "public/sitemap.xml",
