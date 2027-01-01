@@ -44,12 +44,12 @@ Alternativa Workers Static Assets: použij tentýž `dist/` jako assets director
 
 ## Co je skutečně ověřené
 
-- Snapshot hry a jeho commit jsou v `content/source.json`. Web 0.0.9 navazuje na web 0.0.8; novinky a metadata odpovídají hře 0.4.0.
+- Snapshot hry a jeho commit jsou v `content/source.json`. Web 0.0.9 navazuje na web 0.0.8; novinky a metadata odpovídají vydané hře 0.4.2.
 - Novinky pochází přímo z dvojjazyčných `assets/news/*.json`. Úplný changelog hry se nezveřejňuje, protože ve starších verzích jmenuje skutečné značky.
 - Mapa a obsah jsou ověřené proti README/changelogu, nikoli odhadnuté z obrázků. Neuvádíme neověřený výkon ani smyšlené minimální HW požadavky.
-- Dvacet osm autentických snímků: pět z 0.4.0 (dodávka, balíky, restaurace, taxi a tuning), sedm z 0.3.0 (hlavní nádraží, vlak, přejezd, Zádolí, sníh, Dravan Káně a mapa), čtyři z 0.2.2 a dvanáct z 0.2.0. Každý snímek uvádí svou verzi; původ a zdrojový commit jsou v `content/images.json`. Převod WebP mění pouze kompresi a rozlišení.
+- Třicet autentických snímků: dva z 0.4.2 (policejní stanice a radar), pět z 0.4.0 (dodávka, balíky, restaurace, taxi a tuning), sedm z 0.3.0 (hlavní nádraží, vlak, přejezd, Zádolí, sníh, Dravan Káně a mapa), čtyři z 0.2.2 a dvanáct z 0.2.0. Každý snímek uvádí svou verzi; původ a zdrojový commit jsou v `content/images.json`. Převod WebP mění pouze kompresi a rozlišení.
 - Vlastník dne 28. 12. 2026 schválil zveřejnění vybraných screenshotů a informací ze soukromého repozitáře. Zdrojový kód hry se nekopíruje.
-- Veřejný repozitář `bohemian-drive-downloads` obsahuje ověřené vydání 0.3.0. SHA-256 a velikosti jsou v `public/release.json`. Soukromé release se nepoužívají. Vlastník dne 30. 12. 2026 výslovně schválil přímé odkazy pro `v0.3.0`. Schválení v `downloadRightsApproval` platí pouze pro tento tag.
+- Veřejný repozitář `bohemian-drive-downloads` obsahuje ověřené vydání 0.4.2. SHA-256 a velikosti jsou v `public/release.json`. Soukromé release se nepoužívají. Aktuální produkční cyklus má oprávnění ke zveřejnění hry a nasazení webu pro `v0.4.2`. Schválení v `downloadRightsApproval` platí pouze pro tento tag.
 
 ## Synchronizace novinek při aktualizaci hry
 
