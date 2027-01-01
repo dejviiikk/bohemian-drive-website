@@ -1,13 +1,14 @@
 # Bohemian Drive — Official Website 0.0.9
 
-## Neveřejný kandidát 0.4.1
+## Veřejná hra 0.4.2
 
-Při lokálním ověřování lze před existujícím `npm run build` nastavit proměnnou
-`BD_PRIVATE_CANDIDATE` na absolutní cestu k `content/candidate-0.4.1.json`.
-Generátor potom přidá kandidátní novinky, viditelné označení neveřejného náhledu
-a `noindex,nofollow`; robots.txt zakáže indexaci. Bez této proměnné se kandidát
-do běžného webu nepřidává. Veřejný `release.json`, jeho hashe a odkazy ke stažení
-zůstávají na skutečně vydané verzi 0.4.0. Kandidátní sestavení nenasazovat.
+Novinky a veřejné soubory odpovídají vydání 0.4.2 DEV. Instalátor a ZIP byly
+anonymně stažené a ověřené podle SHA-256. Galerie obsahuje dva nové autentické
+snímky policejní stanice a radaru z vydaného balíčku; ostatní snímky zachovávají
+své skutečné verze. Copyright je 2027. Výsledky kontrol: `docs/QA-game-0.4.2.md`.
+
+Volitelná proměnná `BD_PRIVATE_CANDIDATE` dál slouží jen pro označené neveřejné
+náhledy s `noindex,nofollow`; pro produkční build se nenastavuje.
 
 Oficiální web hry od Dejvax. Čeština i angličtina, 14 statických stránek, skutečné herní screenshoty a novinky z ověřeného zdrojového commitu. Nová obrazová kompozice, oranžový akcent a tmavý režim jako výchozí s volitelným světlým motivem. TypeScript + Vite, bez backendu, trackerů, cookies a GitHub Actions.
 
@@ -78,7 +79,7 @@ Open Graph používá přibalený obrázek `/images/og.jpg` (1200 × 630), přip
 
 Podrobné postupy, zdroje, pravidla ověřování a struktura jsou v [docs/MAINTENANCE.md](docs/MAINTENANCE.md).
 
-© 2026 Dejvax. Všechna práva vyhrazena. Cizí ochranné známky patří příslušným vlastníkům; jejich souhlas ani sponzorství se nedeklarují. Písma Manrope a Barlow Condensed jsou distribuována s přiloženými SIL OFL licencemi.
+© 2027 Dejvax. Všechna práva vyhrazena. Cizí ochranné známky patří příslušným vlastníkům; jejich souhlas ani sponzorství se nedeklarují. Písma Manrope a Barlow Condensed jsou distribuována s přiloženými SIL OFL licencemi.
 
 ## Web 0.0.9 — Hra 0.4.0
 

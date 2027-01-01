@@ -60,6 +60,8 @@ export const copy = {
       taxi: "Dravan Raroh s nálepkami taxi",
       tuning: "Upravená Karvela Nerio v dílně Vačkárna",
       station: "Hlavní nádraží v Javorově",
+      police_station: "Policejní stanice v Javorově",
+      speed_camera: "Radar a přechod v Javorově",
       train: "Motorový vlak na trati Javorovskem",
       crossing: "Zavřené závory na železničním přejezdu",
       zadoli: "Náves v Zádolí",
@@ -248,7 +250,7 @@ export const copy = {
     noPrivateContact: "Neveřejný kontakt zatím není zveřejněný.",
     rightsLink: "Předat žádost přes GitHub",
     copyright:
-      "Texty, značka Bohemian Drive a herní snímky: © 2026 Dejvax. Všechna práva vyhrazena. Snímky pocházejí ze skutečných vývojových verzí a jsou zveřejněné se souhlasem vývojáře. Licence použitých písem jsou součástí webu.",
+      "Texty, značka Bohemian Drive a herní snímky: © 2027 Dejvax. Všechna práva vyhrazena. Snímky pocházejí ze skutečných vývojových verzí a jsou zveřejněné se souhlasem vývojáře. Licence použitých písem jsou součástí webu.",
     privacyLead: "Minimum dat, žádná reklama.",
     privacySections: [
       [
@@ -338,6 +340,8 @@ export const copy = {
       taxi: "Dravan Raroh with taxi stickers",
       tuning: "A tuned Karvela Nerio in the workshop Vačkárna",
       station: "The main station in Javorov",
+      police_station: "Police station in Javorov",
+      speed_camera: "Speed camera and crossing in Javorov",
       train: "A railcar on the line through Javorovsko",
       crossing: "Closed barriers at a level crossing",
       zadoli: "The village green in Zádolí",
@@ -526,7 +530,7 @@ export const copy = {
     noPrivateContact: "A private contact channel has not been published yet.",
     rightsLink: "Submit a request on GitHub",
     copyright:
-      "Text, the Bohemian Drive brand and in-game screenshots: © 2026 Dejvax. All rights reserved. Screenshots come from actual development builds and are published with the developer’s permission. Font licences are included with the website.",
+      "Text, the Bohemian Drive brand and in-game screenshots: © 2027 Dejvax. All rights reserved. Screenshots come from actual development builds and are published with the developer’s permission. Font licences are included with the website.",
     privacyLead: "Minimal data. No advertising.",
     privacySections: [
       [

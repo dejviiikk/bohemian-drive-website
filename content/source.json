@@ -1,8 +1,8 @@
 {
   "repository": "dejviiikk/bohemian-drive",
-  "commit": "5e56fdfb63d6c5cc673a9399a93d8fc5d3705deb",
-  "version": "0.4.1",
-  "checkedAt": "2027-01-01T01:36:03.516Z",
+  "commit": "a2db1a13d86cb7482456cac8443e82cff9356251",
+  "version": "0.4.2",
+  "checkedAt": "2027-01-01T21:59:13.418Z",
   "status": "development-prototype",
   "stats": {
     "regionWidthKm": 5.6,

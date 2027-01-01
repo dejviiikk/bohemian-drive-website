@@ -138,5 +138,19 @@
     "source": "docs/images/0.4.0/tuning.jpg",
     "version": "0.4.0",
     "commit": "a89c78d662060e56a8a037cd8c634d8351b333cf"
+  },
+  "police_station": {
+    "source": "Actual game screenshot: smoke-views/station.png",
+    "version": "0.4.2",
+    "commit": "8ea91cbaf807a6379bc4b824ea94a305ec3d344b",
+    "source_sha256": "34688005cc765945645223949594e4b783308793030963c16c78b28e2fde0ddd",
+    "game_exe_sha256": "d60c571c421c7d33597a73aea949d73debe68f0470f70b5cb71e2035238e4a18"
+  },
+  "speed_camera": {
+    "source": "Actual game screenshot: smoke-views/camera.png",
+    "version": "0.4.2",
+    "commit": "8ea91cbaf807a6379bc4b824ea94a305ec3d344b",
+    "source_sha256": "dbb1468a1b2a4956589d5d8eea7cb60922c06bca586790fdd9f5ed708765300b",
+    "game_exe_sha256": "d60c571c421c7d33597a73aea949d73debe68f0470f70b5cb71e2035238e4a18"
   }
 }

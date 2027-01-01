@@ -1,5 +1,49 @@
 [
   {
+    "version": "0.4.2",
+    "date": "2027-01-01",
+    "name": {
+      "cs": "Podél silnice",
+      "en": "Along the Road"
+    },
+    "notes": {
+      "cs": {
+        "new": [
+          "Radary, úsekové měření rychlosti a policejní hlídky s výzvou k bezpečnému zastavení.",
+          "Policejní stanice v Javorově, Orlovec v běžné dopravě a zvonek při doručování balíků."
+        ],
+        "improved": [
+          "Dostupnější úpravy v dílně, filtrování vzdálených textur a dosah detailů i stínů.",
+          "Značky podle současných hranic obcí, další přechody, úpravy napojení silnic a viditelnější práce na dálnici."
+        ],
+        "fixed": [
+          "Po zrušení odbočky navigace obnoví cíl zakázky nebo výletu. Na úzké silnici nejprve hledá cestu vpřed.",
+          "Umístění balíků mimo vozovku, správný dům příjemce a bezpečnější reakce chodců.",
+          "Respektování stojícího auta s výstražnými světly, přijímání bezpečných mezer na křižovatkách a ořez obrazu zrcátek.",
+          "Uzavřený střed hladiny rybníků a sníh dostupný v proměnlivém počasí."
+        ],
+        "optimized": []
+      },
+      "en": {
+        "new": [
+          "Speed cameras, average-speed sections and police patrols asking you to pull over safely.",
+          "Javorov police station, Orlovec in ordinary traffic and a doorbell for parcel deliveries."
+        ],
+        "improved": [
+          "More affordable workshop upgrades, distant texture filtering and longer detail and shadow reach.",
+          "Signs based on current settlement boundaries, more crossings, improved road joins and more visible motorway works."
+        ],
+        "fixed": [
+          "Cancelling a detour restores the job or trip destination. On narrow roads, navigation first looks for an onward route.",
+          "Parcel pickups outside the carriageway, recipients at the correct house and safer pedestrian reactions.",
+          "Courtesy around stopped hazard-light vehicles, safe gap acceptance at junctions and mirror camera clipping.",
+          "Closed pond centres and snow available in variable weather."
+        ],
+        "optimized": []
+      }
+    }
+  },
+  {
     "version": "0.4.1",
     "date": "2026-12-31",
     "name": {
