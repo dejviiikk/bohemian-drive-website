@@ -1,5 +1,37 @@
 [
   {
+    "version": "0.4.1",
+    "date": "2026-12-31",
+    "name": {
+      "cs": "Pevně v ruce",
+      "en": "In Your Hands"
+    },
+    "notes": {
+      "cs": {
+        "new": [],
+        "improved": [
+          "Páka řazení myší po puštění lehce zapruží směrem k neutrálu. Zařazená rychlost se tím nemění."
+        ],
+        "fixed": [
+          "Změna rychlosti myší vyžaduje sešlápnutou spojku i bez zapnutého zhasínání motoru. Klávesa spojky v tomto režimu funguje i se starším nastavením.",
+          "Nápověda rozlišuje spojku pro řazení myší a volitelný režim zhasínání motoru. Asistované řazení klávesami a fyzická páka zůstávají zachované."
+        ],
+        "optimized": []
+      },
+      "en": {
+        "new": [],
+        "improved": [
+          "The mouse gear lever springs back slightly towards neutral when released. The selected gear stays engaged."
+        ],
+        "fixed": [
+          "Changing gear with the mouse requires the clutch even with engine stalling disabled. The clutch key works in this mode with existing settings.",
+          "Help distinguishes the mouse-shifting clutch from optional engine stalling. Assisted sequential keys and physical shifters keep their existing behaviour."
+        ],
+        "optimized": []
+      }
+    }
+  },
+  {
     "version": "0.4.0",
     "date": "2026-12-30",
     "name": {
