@@ -1,3 +1,2 @@
 User-agent: *
-Allow: /
-Sitemap: https://bohemian-drive.pages.dev/sitemap.xml
+Disallow: /

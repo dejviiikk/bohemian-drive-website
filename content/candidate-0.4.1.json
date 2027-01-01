@@ -1,0 +1,25 @@
+{
+  "visibility": "private",
+  "entry": {
+    "version": "0.4.1",
+    "date": "2026-12-31",
+    "name": {
+      "cs": "Pevně v ruce",
+      "en": "In Your Hands"
+    },
+    "notes": {
+      "cs": {
+        "new": [],
+        "improved": ["Po uvolnění myši se vizuální páka vrací do klidové polohy. Zařazený převodový stupeň se tím nemění."],
+        "fixed": ["Ruční řazení myší vyžaduje sešlápnutou spojku i při dříve zapnuté asistenci. Asistence pro řazení klávesnicí zůstává dostupná."],
+        "optimized": []
+      },
+      "en": {
+        "new": [],
+        "improved": ["After releasing the mouse, the visual lever returns to its resting position. The selected gear remains unchanged."],
+        "fixed": ["Manual mouse shifting requires the clutch even when assistance was enabled previously. Keyboard shifting assistance remains available."],
+        "optimized": []
+      }
+    }
+  }
+}
