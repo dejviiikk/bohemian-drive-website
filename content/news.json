@@ -1,5 +1,33 @@
 [
   {
+    "version": "0.4.3",
+    "date": "2027-01-02",
+    "name": {
+      "cs": "Policejní hlídky",
+      "en": "Police Patrols"
+    },
+    "notes": {
+      "cs": {
+        "new": [],
+        "improved": [],
+        "fixed": [
+          "Policejní majáky jsou správně na střeše místo pod autem.",
+          "Hlídky používají vlastní bílo-modrý policejní model s nápisy POLICIE."
+        ],
+        "optimized": []
+      },
+      "en": {
+        "new": [],
+        "improved": [],
+        "fixed": [
+          "Police lightbars sit on the roof instead of below the car.",
+          "Patrols use a dedicated white and blue police model with POLICIE lettering."
+        ],
+        "optimized": []
+      }
+    }
+  },
+  {
     "version": "0.4.2",
     "date": "2027-01-01",
     "name": {

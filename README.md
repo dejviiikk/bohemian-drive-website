@@ -1,11 +1,8 @@
 # Bohemian Drive — Official Website 0.0.9
 
-## Veřejná hra 0.4.2
+## Veřejná hra 0.4.3
 
-Novinky a veřejné soubory odpovídají vydání 0.4.2 DEV. Instalátor a ZIP byly
-anonymně stažené a ověřené podle SHA-256. Galerie obsahuje dva nové autentické
-snímky policejní stanice a radaru z vydaného balíčku; ostatní snímky zachovávají
-své skutečné verze. Copyright je 2027. Výsledky kontrol: `docs/QA-game-0.4.2.md`.
+Novinky a odkazy ke stažení odpovídají vydání 0.4.3 DEV: oprava policejních majáků a vlastní policejní model. Stávající obrázky zachovávají své skutečné verze. Testy a spouštění hry byly na výslovnou žádost autora vynechány. Viz docs/QA-game-0.4.3.md.
 
 Volitelná proměnná `BD_PRIVATE_CANDIDATE` dál slouží jen pro označené neveřejné
 náhledy s `noindex,nofollow`; pro produkční build se nenastavuje.

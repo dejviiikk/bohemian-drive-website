@@ -1,23 +1,23 @@
 {
   "available": true,
   "repository": "dejviiikk/bohemian-drive-downloads",
-  "version": "v0.4.2",
-  "tag": "v0.4.2",
-  "publishedAt": "2027-01-01T21:58:08Z",
-  "verifiedAt": "2027-01-01T21:59:23.816Z",
+  "version": "v0.4.3",
+  "tag": "v0.4.3",
+  "publishedAt": "2027-01-02T07:37:57Z",
+  "verifiedAt": "2027-01-02T07:38:10.924Z",
   "prerelease": false,
   "files": [
     {
-      "name": "BohemianDrive-0.4.2-DEV-Windows-x64.zip",
-      "size": 158847093,
-      "sha256": "28ce7d6688ed69ae7d12fe57a09b4b12a55a5d6408a8ca332faa2d3fbb4aed65",
-      "url": "https://github.com/dejviiikk/bohemian-drive-downloads/releases/download/v0.4.2/BohemianDrive-0.4.2-DEV-Windows-x64.zip"
+      "name": "BohemianDrive-0.4.3-DEV-Windows-x64.zip",
+      "size": 158908309,
+      "sha256": "e5ef7b06854369296d19f9bbac660033a745a6e2cb9b9c223fd31f106ef8c359",
+      "url": "https://github.com/dejviiikk/bohemian-drive-downloads/releases/download/v0.4.3/BohemianDrive-0.4.3-DEV-Windows-x64.zip"
     },
     {
       "name": "BohemianDrive-Setup.exe",
-      "size": 104337425,
-      "sha256": "c781371d798d7c1f89d1ee47ea9da38ba19f0783bfae2c7b23706665bf28c1c6",
-      "url": "https://github.com/dejviiikk/bohemian-drive-downloads/releases/download/v0.4.2/BohemianDrive-Setup.exe"
+      "size": 104332341,
+      "sha256": "a72d0a1bb0bfd6ec9af4a48b5b546c0f94e9e1cdcb66353e57685b6c49a6304b",
+      "url": "https://github.com/dejviiikk/bohemian-drive-downloads/releases/download/v0.4.3/BohemianDrive-Setup.exe"
     }
   ]
 }
